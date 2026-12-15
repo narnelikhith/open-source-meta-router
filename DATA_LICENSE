@@ -1,0 +1,37 @@
+# Dataset License
+
+Copyright (c) 2026 [Your Name] and contributors.
+
+Unless otherwise stated, the original datasets created for the Open-Source Meta Router for LLMs project are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+## You are free to
+
+- **Share:** copy and redistribute the dataset in any medium or format, including commercially.
+- **Adapt:** remix, transform, and build upon the dataset for any purpose, including commercial use.
+
+## Under the following terms
+
+- **Attribution:** You must give appropriate credit to the original project, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in a way that suggests the licensor endorses you or your use.
+- **No additional restrictions:** You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+
+## Third-Party Data
+
+Third-party datasets and external materials keep their original licenses and terms of use. Those licenses must be respected separately. Their sources and licenses are listed in the `source_license` field of the dataset and in `data/README.md`.
+
+## Contributions
+
+Prompts and annotations contributed by others are released under the same license, as described in `CONTRIBUTING.md`.
+
+## Generated Model Outputs
+
+Model outputs collected during experiments (in `data/outputs/`) are not covered by this license unless stated. They may be subject to the terms of service and usage policies of the respective model providers.
+
+## Disclaimer
+
+No warranties are given. The license may not give you all the permissions necessary for your intended use. For example, publicity, privacy, or moral rights may limit how you use the material.
+
+## License Reference
+
+Full license: [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+
+This license applies to original project dataset contributions unless a different license is explicitly specified.
