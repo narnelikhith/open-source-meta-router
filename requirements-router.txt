@@ -1,0 +1,2 @@
+sentence-transformers
+indic-transliteration

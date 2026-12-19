@@ -1,13 +1,53 @@
 
 import argparse
 import json
+import math
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean, median
 
+from run_sweep import acquire_run_lock
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = ROOT / "data" / "outputs"
+
+
+REQUIRED_FIELDS = {'raw_output', 'input_tokens', 'cost_usd', 'error_code', 'retry_count', 'model_name', 'model_version', 'temperature', 'max_output_tokens', 'time_to_first_token_ms', 'finish_reason', 'run_id', 'latency_ms', 'repeat_index', 'settings_hash', 'prompt_id', 'output_tokens', 'provider', 'timestamp'}
+
+
+def validate_record(record, line_number):
+    if not isinstance(record, dict):
+        raise SystemExit(f'Invalid result object at line {line_number}')
+    missing = REQUIRED_FIELDS - record.keys()
+    if missing:
+        raise SystemExit(f'Missing required fields at line {line_number}: {sorted(missing)}')
+
+
+    for field in ('run_id', 'prompt_id', 'model_name', 'provider', 'timestamp', 'settings_hash'):
+        value = record[field]
+        if not isinstance(value, str) or not value.strip():
+            raise SystemExit(f'Invalid {field} at line {line_number}')
+
+    for field in ('model_version', 'finish_reason', 'error_code', 'raw_output'):
+        value = record[field]
+        if value is not None and not isinstance(value, str):
+            raise SystemExit(f'Invalid {field} at line {line_number}')
+
+    for field in ('repeat_index', 'retry_count', 'max_output_tokens', 'input_tokens', 'output_tokens'):
+        value = record[field]
+        if value is None and field in ('input_tokens', 'output_tokens'):
+            continue
+        minimum = 1 if field == 'max_output_tokens' else 0
+        if type(value) is not int or value < minimum:
+            raise SystemExit(f'Invalid {field} at line {line_number}')
+
+    for field in ('temperature', 'cost_usd', 'latency_ms', 'time_to_first_token_ms'):
+        value = record[field]
+        if value is None and field != 'temperature':
+            continue
+        if type(value) not in (int, float) or value < 0 or (type(value) is float and not math.isfinite(value)):
+            raise SystemExit(f'Invalid {field} at line {line_number}')
 
 
 def load_records(path):
@@ -19,7 +59,9 @@ def load_records(path):
                 continue
 
             try:
-                records.append(json.loads(line))
+                record = json.loads(line)
+                validate_record(record, line_number)
+                records.append(record)
             except json.JSONDecodeError:
                 raise SystemExit(
                     f"Invalid JSON at line {line_number}"
@@ -104,13 +146,13 @@ def summarize(records):
         rate = len(successful) / len(records) * 100
         print(f"Success rate: {rate:.2f}%")
 
-    print(f"Average input tokens: {average(input_tokens)}")
-    print(f"Average output tokens: {average(output_tokens)}")
-    print(f"Average latency (ms): {average(latency)}")
-    print(f"Median latency (ms): {middle(latency)}")
+    print(f"Average input tokens (successful): {average(input_tokens)}")
+    print(f"Average output tokens (successful): {average(output_tokens)}")
+    print(f"Average final-attempt latency (successful, ms): {average(latency)}")
+    print(f"Median final-attempt latency (successful, ms): {middle(latency)}")
 
-    print(f"Total reported input tokens: {sum(input_tokens)}")
-    print(f"Total reported output tokens: {sum(output_tokens)}")
+    print(f"Total reported input tokens: {sum(values(records, 'input_tokens'))}")
+    print(f"Total reported output tokens: {sum(values(records, 'output_tokens'))}")
 
     print(f"Known cost records: {len(costs)}/{len(records)}")
 
@@ -161,7 +203,8 @@ def main():
     if not path.exists():
         raise SystemExit(f"Run file not found: {path}")
 
-    records = load_records(path)
+    with acquire_run_lock(path):
+        records = load_records(path)
 
     if not records:
         raise SystemExit("No result records found.")
@@ -234,7 +277,7 @@ def main():
 
     truncated = [
         record for record in records
-        if is_truncated(record)
+        if is_success(record) and is_truncated(record)
     ]
 
     if not truncated:

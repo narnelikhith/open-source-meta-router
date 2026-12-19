@@ -183,7 +183,7 @@ Stored in `data/outputs/`. One record per prompt, model, and repeat.
 | input_tokens | integer or null | Input tokens reported by the model provider |
 | output_tokens | integer or null | Output tokens reported by the model provider |
 | cost_usd | number or null | Cost computed using the dated price table in `configs/` |
-| latency_ms | number | Total response time in milliseconds |
+| latency_ms | number | Duration of the final request attempt in milliseconds, excluding previous attempts and retry delays|
 | time_to_first_token_ms | number or null | Time to first token, if measured |
 | finish_reason | string or null | Why generation stopped |
 | retry_count | integer | Number of retries |
@@ -201,6 +201,12 @@ Stored in `data/outputs/`. One record per prompt, model, and repeat.
 - Cached results must not be reused when relevant generation settings have changed.
 - Cached results must correspond to the same prompt content and model configuration.
 - Experiment results must not contain API keys or private credentials.
+- Duplicate result keys within the same run are rejected.
+- Resuming an existing run skips all previously recorded requests, including failed requests.
+- Failed requests may be retried in a separate recovery run using `--retry-failed-from`.
+- Original failed records must be preserved.
+- A response with `finish_reason = length` is considered truncated.
+- Technical success does not guarantee response quality or completeness.
 
 ### 2.2 Cost Calculation
 
@@ -222,6 +228,14 @@ Local Ollama models have `cost_usd` set to `0` for direct API charges unless an 
 A zero API cost does not mean local inference has no hardware or electricity cost.
 
 Latency for local and API models is reported separately, using the `provider` field to tell them apart.
+#### Current Implementation (Runner 3.0)
+
+- Gemini API cost is recorded as `null` because automated pricing calculation is not implemented yet.
+- Local Ollama inference records a direct API cost of 0.0 USD.
+- Local hardware and electricity costs are not included.
+- Automated cost calculation using dated pricing tables is planned.
+- Time-to-first-token measurement is not implemented yet.
+
 
 ## 3. Quality Scores
 
@@ -292,13 +306,13 @@ One record per answer and scoring event, kept separate from model results becaus
   "repeat_index": 0,
   "timestamp": "2026-12-15T10:40:00+05:30",
   "temperature": 0,
-  "max_output_tokens": 512,
+  "max_output_tokens": 1024,
   "settings_hash": "abc123",
   "input_tokens": 15,
   "output_tokens": 8,
-  "cost_usd": 0.0001,
+  "cost_usd": null,
   "latency_ms": 850,
-  "time_to_first_token_ms": 200,
+  "time_to_first_token_ms": null,
   "finish_reason": "stop",
   "retry_count": 0,
   "error_code": null,
@@ -349,7 +363,9 @@ In JSONL files, each complete JSON object must occupy a single line.
 - `data/prompts/pilot.jsonl` - Initial multilingual pilot dataset.
 - `src/validate_data.py` - Prompt dataset validation implementation.
 - `tests/test_validate_data.py` - Automated validator tests.
-- `configs/models.yaml` - Planned model configuration.
-- `docs/judge_rubric.md` - Planned quality evaluation rubric.
+- `configs/models.yaml` - Active model configuration.
+- `src/run_sweep.py` - Experiment runner.
+- `src/inspect_run.py` - Results inspection.
+- `docs/judge_rubric.md` - Planned quality evaluation rubric (not yet created).
 - `DATA_LICENSE` - Dataset licensing information.
 - `CONTRIBUTING.md` - Contribution guidelines.

@@ -6,6 +6,7 @@ import os
 import subprocess
 import sys
 import time
+from contextlib import ExitStack
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -32,6 +33,23 @@ GEMINI_PAUSE_SECONDS = 4
 RUNNER_VERSION = "3.0"
 
 _gemini_clients = {}
+
+
+def acquire_run_lock(path):
+    lock_path = path.with_name(path.name + '.lock')
+    file = lock_path.open('a+b')
+    try:
+        file.seek(0)
+        if os.name == 'nt':
+            import msvcrt
+            msvcrt.locking(file.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(file.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError as error:
+        file.close()
+        raise SystemExit(f'Cannot acquire run lock: {lock_path}') from error
+    return file
 
 
 def timestamp():
@@ -399,24 +417,67 @@ def valid_run_id(value):
     )
 
 
-def load_run(path, run_id):
-    records = {}
+def read_run_records(path):
+    data = path.read_bytes()
+    lines = data.splitlines(keepends=True)
+    records = []
+    offset = 0
+    damaged = None
+    for index, line in enumerate(lines):
+        if not line.strip():
+            offset += len(line)
+            continue
+        try:
+            record = json.loads(line.decode('utf-8'))
+        except (json.JSONDecodeError, UnicodeDecodeError) as error:
+            if index != len(lines) - 1 or line.endswith(bytes([10])):
+                raise SystemExit(f'Corrupted result record at line {index + 1}: {path}') from error
+            damaged = data[offset:]
+            break
+        records.append(record)
+        offset += len(line)
+    return records, offset, damaged
 
+
+def load_run(path, run_id, repair=True):
+    records = {}
     if not path.exists():
         return records
 
-    for record in read_jsonl(path):
-        if record["run_id"] != run_id:
-            raise SystemExit("Run ID mismatch.")
-
+    rows, offset, damaged = read_run_records(path)
+    for record in rows:
+        if not isinstance(record, dict):
+            raise SystemExit('Invalid result record.')
+        if record['run_id'] != run_id:
+            raise SystemExit('Run ID mismatch.')
         key = record_key(record)
-
         if key in records:
-            raise SystemExit(
-                "Duplicate result records detected."
-            )
-
+            raise SystemExit('Duplicate result records detected.')
         records[key] = record
+
+    if damaged is not None:
+        if not repair:
+            raise SystemExit('Source run contains an incomplete record.')
+        index = 1
+        while True:
+            backup = path.with_name(f'{path.name}.damaged.{index}')
+            try:
+                with backup.open('xb') as file:
+                    file.write(damaged)
+                    file.flush()
+                    os.fsync(file.fileno())
+                break
+            except FileExistsError:
+                index += 1
+        with path.open('r+b') as file:
+            file.truncate(offset)
+        print(f'Incomplete record preserved in: {backup}')
+
+    if repair and path.stat().st_size:
+        with path.open('r+b') as file:
+            file.seek(-1, 2)
+            if file.read(1) != bytes([10]):
+                file.write(bytes([10]))
 
     return records
 
@@ -534,117 +595,86 @@ def main():
         OUTPUT_DIR / f"{args.run_id}.jsonl"
     )
 
-    recovery_records = None
+    with ExitStack() as locks:
+        locks.enter_context(acquire_run_lock(output_file))
 
-    if args.retry_failed_from:
-        source_file = (
-            OUTPUT_DIR
-            / f"{args.retry_failed_from}.jsonl"
-        )
+        recovery_records = None
 
-        if not source_file.exists():
-            raise SystemExit(
-                "Source run file does not exist."
+        if args.retry_failed_from:
+            source_file = (
+                OUTPUT_DIR
+                / f"{args.retry_failed_from}.jsonl"
             )
 
-        source_records = load_run(
-            source_file,
-            args.retry_failed_from
-        )
-
-        recovery_records = {
-            request_key(record): record
-            for record in source_records.values()
-            if record["error_code"] is not None
-        }
-
-        if not recovery_records:
-            print("No failed records to retry.")
-            return
-
-    completed = load_run(
-        output_file,
-        args.run_id
-    )
-
-    jobs = []
-
-    for prompt in prompts:
-        for model in models:
-            for repeat in range(experiment["repeats"]):
-                key = (
-                    prompt["prompt_id"],
-                    model["name"],
-                    repeat
-                )
-
-                if recovery_records is not None:
-                    if key not in recovery_records:
-                        continue
-
-                expected_hash = build_hash(
-                    model,
-                    defaults,
-                    prompt
-                )
-
-                if recovery_records is not None:
-                    if (
-                        recovery_records[key]["settings_hash"]
-                        != expected_hash
-                    ):
-                        raise SystemExit(
-                            "Recovery settings differ from "
-                            "the original experiment."
-                        )
-
-                jobs.append(
-                    (prompt, model, repeat, expected_hash)
-                )
-
-    if recovery_records is not None:
-        if len(jobs) != len(recovery_records):
-            raise SystemExit(
-                "Some recovery records do not match "
-                "the current dataset or models."
-            )
-
-    for prompt, model, repeat, expected_hash in jobs:
-        key = (
-            args.run_id,
-            prompt["prompt_id"],
-            model["name"],
-            repeat
-        )
-
-        if key in completed:
-            if completed[key]["settings_hash"] != expected_hash:
+            if not source_file.exists():
                 raise SystemExit(
-                    "Settings changed. Use a new run ID."
+                    "Source run file does not exist."
                 )
 
-    print(f"Runner version: {RUNNER_VERSION}")
-    print(f"Run ID: {args.run_id}")
-    print(f"Prompts: {len(prompts)}")
-    print(f"Models: {len(models)}")
-    print(f"Planned requests: {len(jobs)}")
+            locks.enter_context(acquire_run_lock(source_file))
 
-    if args.retry_failed_from:
-        print(
-            f"Recovery source: {args.retry_failed_from}"
+            source_records = load_run(
+                source_file,
+                args.retry_failed_from,
+                repair=False
+            )
+
+            recovery_records = {
+                request_key(record): record
+                for record in source_records.values()
+                if record["error_code"] is not None
+            }
+
+            if not recovery_records:
+                print("No failed records to retry.")
+                return
+
+        completed = load_run(
+            output_file,
+            args.run_id
         )
 
-    success = 0
-    failed = 0
-    skipped = 0
-    truncated = 0
+        jobs = []
 
-    warmed_models = set()
+        for prompt in prompts:
+            for model in models:
+                for repeat in range(experiment["repeats"]):
+                    key = (
+                        prompt["prompt_id"],
+                        model["name"],
+                        repeat
+                    )
 
-    with output_file.open(
-        "a",
-        encoding="utf-8"
-    ) as file:
+                    if recovery_records is not None:
+                        if key not in recovery_records:
+                            continue
+
+                    expected_hash = build_hash(
+                        model,
+                        defaults,
+                        prompt
+                    )
+
+                    if recovery_records is not None:
+                        if (
+                            recovery_records[key]["settings_hash"]
+                            != expected_hash
+                        ):
+                            raise SystemExit(
+                                "Recovery settings differ from "
+                                "the original experiment."
+                            )
+
+                    jobs.append(
+                        (prompt, model, repeat, expected_hash)
+                    )
+
+        if recovery_records is not None:
+            if len(jobs) != len(recovery_records):
+                raise SystemExit(
+                    "Some recovery records do not match "
+                    "the current dataset or models."
+                )
 
         for prompt, model, repeat, expected_hash in jobs:
             key = (
@@ -655,79 +685,116 @@ def main():
             )
 
             if key in completed:
-                skipped += 1
-                continue
+                if completed[key]["settings_hash"] != expected_hash:
+                    raise SystemExit(
+                        "Settings changed. Use a new run ID."
+                    )
 
-            if model["provider"] == "ollama":
-                if model["name"] not in warmed_models:
-                    if not warm_up_ollama(model, defaults):
-                        raise SystemExit(
-                            "Ollama warm-up failed. "
-                            "Check the local model and resume."
-                        )
+        print(f"Runner version: {RUNNER_VERSION}")
+        print(f"Run ID: {args.run_id}")
+        print(f"Prompts: {len(prompts)}")
+        print(f"Models: {len(models)}")
+        print(f"Planned requests: {len(jobs)}")
 
-                    warmed_models.add(model["name"])
-
+        if args.retry_failed_from:
             print(
-                f"Running {prompt['prompt_id']} "
-                f"on {model['name']}...",
-                flush=True
+                f"Recovery source: {args.retry_failed_from}"
             )
 
-            record = execute(
-                model,
-                defaults,
-                prompt,
-                args.run_id,
-                repeat
-            )
+        success = 0
+        failed = 0
+        skipped = 0
+        truncated = 0
 
-            file.write(
-                json.dumps(
-                    record,
-                    ensure_ascii=False
-                ) + "\n"
-            )
+        warmed_models = set()
 
-            file.flush()
+        with output_file.open(
+            "a",
+            encoding="utf-8"
+        ) as file:
 
-            completed[key] = record
+            for prompt, model, repeat, expected_hash in jobs:
+                key = (
+                    args.run_id,
+                    prompt["prompt_id"],
+                    model["name"],
+                    repeat
+                )
 
-            if record["error_code"] is not None:
-                failed += 1
+                if key in completed:
+                    skipped += 1
+                    continue
+
+                if model["provider"] == "ollama":
+                    if model["name"] not in warmed_models:
+                        if not warm_up_ollama(model, defaults):
+                            raise SystemExit(
+                                "Ollama warm-up failed. "
+                                "Check the local model and resume."
+                            )
+
+                        warmed_models.add(model["name"])
 
                 print(
-                    f"FAILED | {record['error_code']}",
+                    f"Running {prompt['prompt_id']} "
+                    f"on {model['name']}...",
                     flush=True
                 )
 
-            else:
-                success += 1
+                record = execute(
+                    model,
+                    defaults,
+                    prompt,
+                    args.run_id,
+                    repeat
+                )
 
-                if record["finish_reason"] == "length":
-                    truncated += 1
+                file.write(
+                    json.dumps(
+                        record,
+                        ensure_ascii=False
+                    ) + "\n"
+                )
+
+                file.flush()
+
+                completed[key] = record
+
+                if record["error_code"] is not None:
+                    failed += 1
 
                     print(
-                        f"TRUNCATED | "
-                        f"{record['latency_ms']} ms",
+                        f"FAILED | {record['error_code']}",
                         flush=True
                     )
 
                 else:
-                    print(
-                        f"OK | {record['latency_ms']} ms",
-                        flush=True
-                    )
+                    success += 1
 
-            if model["provider"] == "google":
-                time.sleep(GEMINI_PAUSE_SECONDS)
+                    if record["finish_reason"] == "length":
+                        truncated += 1
 
-    print("\nExperiment finished")
-    print(f"Successful: {success}")
-    print(f"Failed: {failed}")
-    print(f"Truncated (subset of successful): {truncated}")
-    print(f"Skipped: {skipped}")
-    print(f"Results saved to: {output_file}")
+                        print(
+                            f"TRUNCATED | "
+                            f"{record['latency_ms']} ms",
+                            flush=True
+                        )
+
+                    else:
+                        print(
+                            f"OK | {record['latency_ms']} ms",
+                            flush=True
+                        )
+
+                if model["provider"] == "google":
+                    time.sleep(GEMINI_PAUSE_SECONDS)
+
+        print("\nExperiment finished")
+        print(f"Successful: {success}")
+        print(f"Failed: {failed}")
+        print(f"Truncated (subset of successful): {truncated}")
+        print(f"Skipped: {skipped}")
+        print(f"Results saved to: {output_file}")
 
 
 if __name__ == "__main__":

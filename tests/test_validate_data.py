@@ -34,10 +34,10 @@ def test_valid_records_pass(tmp_path):
 
 
 def test_pilot_file_is_valid_and_complete():
-    if not PILOT.exists():
-        return
+    assert PILOT.exists(), f"Pilot dataset missing: {PILOT}"
     n, errors = v.validate(str(PILOT), full_matrix=True)
-    assert errors == [] and n == 50
+    assert errors == []
+    assert n == 50
 
 
 def test_bad_enum_fails(tmp_path):
@@ -78,3 +78,72 @@ def test_invalid_json_line(tmp_path):
     p = tmp_path / "bad.jsonl"
     p.write_text("{not json}\n", encoding="utf-8")
     assert v.validate(str(p))[1]
+
+
+def test_empty_dataset_fails(tmp_path):
+    p = tmp_path / "empty.jsonl"
+    p.write_text("", encoding="utf-8")
+
+    n, errors = v.validate(str(p), full_matrix=True)
+
+    assert n == 0
+    assert "Dataset contains no valid records" in errors
+
+def test_source_must_be_same_intent_english(tmp_path):
+    bad = dict(GOOD, source_prompt_id="INT002_en_english")
+    other = dict(
+        EN,
+        intent_id="INT002",
+        prompt_id="INT002_en_english",
+        text="Name the largest planet.",
+        reference="Jupiter",
+    )
+    errors = run(tmp_path, [bad, EN, other])
+    assert any("same intent" in e for e in errors)
+
+
+def test_source_must_not_reference_non_english(tmp_path):
+    bad = dict(GOOD, source_prompt_id=GOOD["prompt_id"])
+    errors = run(tmp_path, [bad, EN])
+    assert any("same intent" in e for e in errors)
+def test_non_object_json_fails(tmp_path):
+    for value in ([], None, 42, True, "invalid"):
+        errors = run(tmp_path, [value])
+        assert any("JSON record must be an object" in e for e in errors)
+
+def test_whitespace_only_reference_fails(tmp_path):
+    for value in (" ", "   ", "\t", "\n"):
+        bad = dict(GOOD, reference=value)
+        errors = run(tmp_path, [bad, EN])
+        assert errors, "Whitespace-only reference must be rejected"
+
+
+def test_difficulty_must_match_within_intent(tmp_path):
+    errors = run(tmp_path, [GOOD, dict(EN, difficulty="hard")])
+    assert any("difficulty" in e for e in errors)
+
+
+def test_external_dataset_requires_license(tmp_path):
+    for value in (None, '', '   '):
+        bad = dict(GOOD, provenance='external_dataset', source_license=value)
+        assert any('source_license' in e for e in run(tmp_path, [bad, EN]))
+
+
+def test_external_dataset_with_license_passes(tmp_path):
+    good = dict(GOOD, provenance='external_dataset', source_license='CC-BY-4.0')
+    assert run(tmp_path, [good, EN]) == []
+
+
+def test_native_requires_script_letter(tmp_path):
+    bad = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C67))
+    assert any('native' in e for e in run(tmp_path, [bad, EN]))
+
+
+def test_native_rejects_other_indic_script(tmp_path):
+    bad = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C05)+chr(0x0905))
+    assert any('native' in e for e in run(tmp_path, [bad, EN]))
+
+
+def test_native_allows_technical_term(tmp_path):
+    good = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C05)+chr(32)+'Python')
+    assert run(tmp_path, [good, EN]) == []

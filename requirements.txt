@@ -1,34 +1,12 @@
 # Core
-pandas
-numpy
-scipy
-scikit-learn
 pydantic
-requests
 python-dotenv
-tqdm
-
-# NLP and models
-transformers
-sentence-transformers
-datasets
-tiktoken
-
-# Language and script detection
-langdetect
-fasttext-wheel
-
-# Transliteration
-indic-transliteration
+pyyaml
+httpx
 
 # Model access
-openai
-anthropic
 ollama
-
-# Plotting
-matplotlib
-seaborn
+google-genai
 
 # Testing
 pytest

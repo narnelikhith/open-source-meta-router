@@ -153,7 +153,7 @@ dmypy.json
 cython_debug/
 
 # PyCharm (uncomment to ignore the whole folder)
-# .idea/
+.idea/
 
 # Abstra
 .abstra/
@@ -195,3 +195,9 @@ __marimo__/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Local VS Code settings
+.vscode/
+
+# Experiment recovery artifacts
+data/outputs/*.jsonl.lock
+data/outputs/*.jsonl.damaged.*
