@@ -4,7 +4,7 @@ An open-source multilingual LLM routing framework and benchmark focused on Telug
 
 The project investigates whether intelligent model selection can improve response quality, reduce inference costs, and optimize latency. It also explores whether rewriting prompts between Romanized and native scripts can improve model performance or reduce token consumption.
 
-> **Status:** Active research and development. The dataset validation and experimental pipeline are operational. Intelligent routing, quality scoring, script rewriting, and the router auditor are planned components.
+> **Status:** Active research and development. The dataset validation and experimental pipeline are operational. The pilot experiment, offline rule-based router, replay evaluation and preliminary token analysis are completed. Learned routing, quality scoring, script rewriting and the full router auditor remain planned.
 
 ## Research Questions
 
@@ -57,12 +57,12 @@ The experiment runner records:
 - Language fidelity and response quality assessment.
 - Agreement analysis between automated judges and human reviewers.
 
-### 4. Token-Cost Study — Planned
+### 4. Token-Cost Study - Preliminary Analysis Completed
 
 - Token consumption by model, language, and input form.
-- Tokens per character and word.
+- Tokens per character and word (planned).
 - Token usage relative to matched English prompts.
-- Direct API cost per 1,000 prompts when pricing information is available.
+- Direct API cost per 1,000 prompts (planned).
 - Separate latency reporting for local and cloud models.
 
 ### 5. Intelligent Router — Planned
@@ -107,16 +107,18 @@ The monitoring system will reuse recorded request metadata. Actual provider quot
 | Dataset and results schema | Completed |
 | Initial 50-prompt dataset | Created; machine-generated; linguistic review pending |
 | Dataset validator | Structural validation implemented; linguistic correctness not verified |
-| Automated tests | Implemented for validator, runner and inspector; see verification log for test results |
+| Automated tests | 194 passing tests at the pilot checkpoint |
 | Gemini integration | Implemented |
 | Ollama integration | Implemented |
 | Experiment runner | Implemented |
 | Results inspector | Implemented |
 | Smoke test | Completed |
-| Resume mechanism | Verified for successful requests |
-| Full pilot experiment | Pending |
+| Resume mechanism | Recorded requests skipped, including failures; covered by automated tests |
+| Full pilot experiment | Completed; 100 recorded responses |
 | Quality evaluation | Planned |
-| Intelligent router | Planned |
+| Rule-based router | Implemented and evaluated offline |
+| Token analysis | Preliminary analysis completed |
+| ML-based intelligent router | Planned |
 | Script rewriting | Planned |
 | Router auditor | Planned |
 | Model usage monitoring | Planned |
@@ -131,11 +133,15 @@ open-source-meta-router/
 |-- data/
 |   |-- prompts/
 |   |   `-- pilot.jsonl
+|   |-- analysis/
+|   |   `-- pilot_run_001_v3/
 |   |-- outputs/
 |   |-- scores/
 |   `-- README.md
 |-- docs/
 |   |-- architecture.md
+|   |-- pilot_findings.md
+|   |-- verification_log.md
 |   `-- schema.md
 |-- notebooks/
 |-- runs/
@@ -144,11 +150,15 @@ open-source-meta-router/
 |-- src/
 |   |-- validate_data.py
 |   |-- run_sweep.py
-|   `-- inspect_run.py
+|   |-- inspect_run.py
+|   |-- router_proto.py
+|   `-- analyze_tokens.py
 |-- tests/
 |   |-- test_validate_data.py
 |   |-- test_run_sweep.py
-|   `-- test_inspect_run.py
+|   |-- test_inspect_run.py
+|   |-- test_router_proto.py
+|   `-- test_analyze_tokens.py
 |-- .env.example
 |-- .gitignore
 |-- .python-version
@@ -286,7 +296,7 @@ Run automated tests:
 python -m pytest -q
 ```
 
-The automated test suite covers dataset validation, experiment execution, recovery, run locking and result inspection. Run the full suite to verify the current test count.
+The automated test suite covers dataset validation, experiment execution, recovery, run locking, result inspection, offline routing and token analysis. Run the full suite to verify the current test count.
 
 Automated validation checks structural correctness. It does not establish linguistic or semantic correctness.
 
@@ -347,6 +357,12 @@ python src/run_sweep.py --run-id pilot_retry_001 --retry-failed-from pilot_run_0
 Original experimental records are preserved.
 
 Failed-request recovery is covered by mocked automated tests. Live end-to-end recovery verification remains pending.
+
+## Preliminary Pilot Findings
+
+The pilot recorded 100 technically successful responses across 50 prompts and two models, including eight truncated Qwen3 responses. See [pilot findings](docs/pilot_findings.md) for measurements and limitations.
+
+Corrected analysis reports are available in data/analysis/pilot_run_001_v3/. Raw response logs are retained locally and are not included in this checkpoint. Exact offline reproduction requires the original logs.
 
 ## Experimental Data Integrity
 
@@ -411,7 +427,7 @@ Incorrect terminal encoding can cause multilingual text to appear garbled even w
 | Cost saved | Cost reduction relative to the selected baseline |
 | Oracle gap | Difference between router performance and oracle performance |
 
-Quality-related and routing-related metrics are planned and are not yet implemented.
+Quality-related metrics and learned-router optimization remain planned. Technical success, truncation, latency, token consumption and offline replay metrics are implemented.
 
 ## Development Roadmap
 
@@ -433,14 +449,15 @@ Quality-related and routing-related metrics are planned and are not yet implemen
 - [ ] Live failed-request recovery verification
 - [x] Architecture documentation
 - [ ] Native-speaker dataset review
-- [ ] Full pilot experiment
-- [ ] Offline rule-based router prototype and replay evaluation
+- [x] Full pilot experiment
+- [x] Offline rule-based router prototype and replay evaluation
 - [x] Result record validation in the inspector
 - [ ] Quality score validation
 - [ ] Evaluation rubric
 - [ ] Automated LLM judge
 - [ ] Human quality evaluation
-- [ ] Token-cost analysis
+- [x] Preliminary token consumption analysis
+- [ ] Full monetary cost analysis
 - [ ] Language and script detection
 - [ ] Multilingual embeddings
 - [ ] Quality prediction model
@@ -491,6 +508,7 @@ Base paper selection remains subject to faculty approval. Research novelty has n
 - [Dataset and Results Schema](docs/schema.md)
 - [Project Verification Log](docs/verification_log.md)
 - [System Architecture](docs/architecture.md)
+- [Pilot Experiment and Preliminary Research Findings](docs/pilot_findings.md)
 - [Dataset License](DATA_LICENSE)
 - [Project License](LICENSE)
 

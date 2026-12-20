@@ -1,0 +1,9 @@
+﻿model,form,requests,successful,truncated,input_token_records,output_token_records,total_input_tokens,total_output_tokens,mean_input_tokens,mean_output_tokens,median_input_tokens,known_cost_usd,known_cost_records,unknown_cost_records,truncation_rate_pct
+gemini_flash_lite,codemixed,15,15,0,15,15,588,1441,39.2,96.07,24,,0,15,0.0
+gemini_flash_lite,english,5,5,0,5,5,139,534,27.8,106.8,16,,0,5,0.0
+gemini_flash_lite,native,15,15,0,15,15,601,1513,40.07,100.87,21,,0,15,0.0
+gemini_flash_lite,romanized,15,15,0,15,15,768,1493,51.2,99.53,29,,0,15,0.0
+qwen3_8b,codemixed,15,15,1,15,15,874,2225,58.27,148.33,40,0.0,15,0,6.67
+qwen3_8b,english,5,5,0,5,5,214,299,42.8,59.8,31,0.0,5,0,0.0
+qwen3_8b,native,15,15,1,15,15,2524,3776,168.27,251.73,111,0.0,15,0,6.67
+qwen3_8b,romanized,15,15,6,15,15,1108,8086,73.87,539.07,48,0.0,15,0,40.0

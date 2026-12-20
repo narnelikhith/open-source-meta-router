@@ -94,3 +94,17 @@ Warnings are not equivalent to failed automated tests. They identify limitations
 - Local commit at verification: 804edff.
 - Remote-tracking commit at verification: b82c197.
 - Documentation changes were uncommitted at the time of verification.
+
+## Pilot Experiment and Offline Router Checkpoint - December 20, 2026
+
+- Pilot dataset: 50 prompts across five intents.
+- Experimental requests: 100; successful: 100; failed: 0; truncated: 8.
+- Offline router prototype and replay completed.
+- Preliminary token analysis completed; six corrected V3 reports.
+- V2 and V3 reports verified byte-identical.
+- Research documentation corrections: 6/6 verified.
+- Automated tests: 194 passed.
+- Project audit: 79 PASS, 5 WARN, 0 FAIL.
+- Basic credential scan: 28 files passed.
+- Native-speaker review and response quality evaluation remain pending.
+- Raw experimental logs retained locally.
