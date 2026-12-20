@@ -20,7 +20,7 @@ Stored in `data/prompts/`. Each record has these fields.
 | reference_type | enum | `exact`, `short_answer`, `translation`, `none` |
 | provenance | enum | `human`, `machine`, `machine_human_edited`, `external_dataset` |
 | review_status | enum | `unreviewed`, `native_reviewed` |
-| source_prompt_id | string or null | Prompt from which this rendering was derived |
+| source_prompt_id | string or null | Corresponding English control prompt from the same intent; null for English prompts |
 | transliteration_tool | string or null | Tool used if the text was transliterated |
 | source_license | string or null | License of reused third-party material |
 | split | enum | `train`, `val`, `test` |
@@ -94,20 +94,25 @@ A record with `review_status = native_reviewed` must not have `provenance = mach
 The following structural rules are enforced by `src/validate_data.py`.
 
 - Every `prompt_id` must be unique and must equal `{intent_id}_{language}_{form}`, where `intent_id` consists of `INT` followed by at least three digits, e.g. `INT001`.
-- Every prompt must contain non-empty text.
-- All renderings of an intent must share the same task and split.
+- Every prompt must contain non-blank text.
+- All renderings of an intent must share the same task, difficulty, and split.
 - No intent may appear in more than one split.
 - English prompts must use `form = english`.
 - Non-English prompts must not use `form = english`.
 - English prompts must have `source_prompt_id = null`.
-- Non-English prompts must reference an existing source prompt.
-- Native prompts must contain characters from their corresponding native script and may contain at most three Latin words of three or more letters.
+- Non-English prompts must reference the existing English control prompt belonging to the same intent.
+- Native prompts must contain alphabetic characters from their corresponding native script.
+- Native prompts must not contain alphabetic characters from the other supported Indic scripts.
+- Native prompts may contain at most three Latin words of three or more letters.
 - Romanized, code-mixed, and English prompts must not contain non-ASCII alphabetic characters under the current validator.
 - Duplicate prompt text within the same language and form is not permitted.
 - If `reference_type = none`, the reference must be null.
-- Otherwise, a non-empty reference is required.
+- Otherwise, a non-blank reference is required; whitespace-only references are rejected.
 - A record with `review_status = native_reviewed` must not have `provenance = machine`.
 - Records must not contain fields that are not listed in this schema.
+- Records with external_dataset provenance must contain a non-blank source_license.
+- Non-object JSON records and malformed JSON records are rejected.
+- A dataset containing no valid prompt records fails validation.
 - With the `--full-matrix` option, every intent must contain all ten language and form combinations.
 - Without the `--full-matrix` option, partial intents may pass validation if all other validation rules are satisfied.
 
@@ -117,7 +122,8 @@ The following rules require additional linguistic or human review:
 
 - All prompts with the same meaning share one `intent_id`.
 - All renderings of an intent must preserve the original meaning.
-- Non-English renderings should reference the corresponding English source prompt from the same intent.
+- The source prompt reference identifies the English control for comparison but does not establish the actual translation or transliteration history.
+- The transliteration_tool field records the tool used when applicable; detailed native-to-romanized transformation history is not currently recorded.
 - Translation prompts belonging to the same intent should request equivalent translation tasks with the same target language.
 - References must be accurate and appropriate for the requested task.
 - Romanized prompts should use natural transliteration.
@@ -179,16 +185,16 @@ Stored in `data/outputs/`. One record per prompt, model, and repeat.
 | timestamp | string | ISO 8601 time of the call |
 | temperature | number | Sampling temperature |
 | max_output_tokens | integer | Output limit |
-| settings_hash | string | Hash of generation settings, used for caching |
+| settings_hash | string | Hash of relevant prompt content and generation settings, used to verify resume and recovery compatibility |
 | input_tokens | integer or null | Input tokens reported by the model provider |
-| output_tokens | integer or null | Output tokens reported by the model provider |
-| cost_usd | number or null | Cost computed using the dated price table in `configs/` |
+| output_tokens | integer or null | Output tokens reported by the provider for the recorded response |
+| cost_usd | number or null | Known direct API cost in USD; null when unavailable. Automated pricing tables are planned in `configs/` |
 | latency_ms | number | Duration of the final request attempt in milliseconds, excluding previous attempts and retry delays|
 | time_to_first_token_ms | number or null | Time to first token, if measured |
 | finish_reason | string or null | Why generation stopped |
-| retry_count | integer | Number of retries |
+| retry_count | integer | Number of retries performed before the final attempt |
 | error_code | string or null | Error identifier |
-| raw_output | string or null | Complete unmodified model response |
+| raw_output | string or null | Unmodified response text returned by the provider; may be incomplete or truncated |
 
 ### 2.1 Result Rules
 
@@ -197,20 +203,23 @@ Stored in `data/outputs/`. One record per prompt, model, and repeat.
 - Raw model outputs must not be modified after storage.
 - Failed model calls must be recorded with an appropriate error code.
 - Unavailable token counts and costs must be recorded as null rather than fabricated.
+- Token totals aggregate available reported values and do not necessarily include consumption from earlier retry attempts.
+- Known cost totals exclude unknown costs; unknown costs must not be interpreted as zero.
+- Recorded latency measures the final attempt rather than total request duration.
 - Model versions and generation settings must be recorded whenever available.
-- Cached results must not be reused when relevant generation settings have changed.
-- Cached results must correspond to the same prompt content and model configuration.
+- Resume and recovery operations must reject incompatible settings hashes.
+- Resume and recovery compatibility checks include relevant prompt content and model configuration. Cross-run response caching is not implemented.
 - Experiment results must not contain API keys or private credentials.
 - Duplicate result keys within the same run are rejected.
 - Resuming an existing run skips all previously recorded requests, including failed requests.
 - Failed requests may be retried in a separate recovery run using `--retry-failed-from`.
 - Original failed records must be preserved.
-- A response with `finish_reason = length` is considered truncated.
+- Technically successful responses with finish reasons length, max_tokens, or max_output_tokens are counted as truncated.
 - Technical success does not guarantee response quality or completeness.
 
 ### 2.2 Cost Calculation
 
-For models with standard input and output token pricing:
+The following formula is planned for models with standard input and output token pricing:
 
 ```text
 Cost in USD =
@@ -221,9 +230,9 @@ Cost in USD =
 
 Model-specific pricing rules, including cached tokens and other billable usage, must be applied when relevant.
 
-Prices must be taken from a dated configuration file.
+When automated pricing is implemented, prices must be taken from a dated configuration file.
 
-Local Ollama models have `cost_usd` set to `0` for direct API charges unless an estimated compute cost is defined in `configs/`.
+Local Ollama models currently record zero direct API charges. Estimated hardware and electricity costs are not implemented.
 
 A zero API cost does not mean local inference has no hardware or electricity cost.
 
@@ -234,10 +243,27 @@ Latency for local and API models is reported separately, using the `provider` fi
 - Local Ollama inference records a direct API cost of 0.0 USD.
 - Local hardware and electricity costs are not included.
 - Automated cost calculation using dated pricing tables is planned.
+- Cost summaries must report known-cost coverage alongside the known subtotal.
+- If no costs are available, the cost subtotal is reported as N/A rather than zero.
+- Recorded costs do not necessarily account for consumption during earlier retry attempts.
 - Time-to-first-token measurement is not implemented yet.
 
 
+### 2.3 Run Locking and Recovery
+
+- Each experiment run uses a persistent lock sidecar file to prevent concurrent access by cooperating runner and inspector processes.
+- Operating-system locks are released when the owning process closes the lock or terminates.
+- Lock sidecar files must not be manually deleted during active experiments.
+- Resuming a run may recover a malformed, unterminated final record by backing up the damaged bytes before removing them.
+- Malformed internal records and malformed complete final records are rejected rather than silently removed.
+- Recovery source runs remain unchanged when retrying failed requests into a separate destination run.
+- Valid stored response records are preserved during interrupted-write recovery.
+- The results inspector acquires the run lock while reading a consistent snapshot.
+- These mechanisms do not guarantee recovery from every possible power failure, storage failure, or external file modification.
+
 ## 3. Quality Scores
+
+Implementation status: Planned. The following schema defines the intended quality evaluation records. Automated judging, human-review agreement analysis, and quality-score validation are not yet implemented.
 
 Stored in `data/scores/`.
 
@@ -353,11 +379,35 @@ In JSONL files, each complete JSON object must occupy a single line.
 - Third-party data must comply with its original license.
 - API keys and private credentials must never be committed.
 - Prompt validation must be performed before every model sweep.
-- Validators for model results and quality scores are planned but do not exist yet.
+- Structural model-result validation is implemented in src/inspect_run.py.
+- The inspector checks required fields, supported value types, numeric constraints, run identifiers, and duplicate result keys.
+- Structural validation does not guarantee semantic correctness or complete cross-field consistency.
+- Automated quality-score validation remains planned.
+- Complete experiment manifests and immutable model-version tracking are not yet implemented.
 - Native-speaker review must be completed before making formal multilingual quality claims.
 - Pilot experiments must not be presented as final research findings.
 
-## 8. Related Files
+## 8. Model Usage Monitoring (Planned)
+
+- Aggregate recorded request counts by model_name and provider.
+- Calculate model usage percentages using the total number of recorded requests within the selected reporting scope.
+- Aggregate available input_tokens and output_tokens while reporting missing-value coverage.
+- Report known API costs separately from unknown costs.
+- Report final-attempt latency, technical success counts, failure counts, and retry counts.
+- Use timestamp for request history and time-based aggregation.
+- Benchmark request counts must not be presented as actual user routing decisions.
+- Online routing logs will be required for monitoring real user requests.
+- Configured usage limits must be distinguished from actual provider-enforced quotas.
+- Complete token consumption and costs across retry attempts are not currently recorded.
+- Usage monitoring must not expose API keys, private credentials, or unnecessary personal information.
+
+## 9. Related Files
+
+- docs/architecture.md - System architecture and implementation status.
+- [Project Verification Log](verification_log.md) - Dated verification results and outstanding warnings.
+- scripts/verify_project.py - Project verification and audit script.
+- tests/test_run_sweep.py - Experiment runner and recovery tests.
+- tests/test_inspect_run.py - Result validation and inspection tests.
 
 - `data/README.md` - Dataset organization and usage.
 - `data/prompts/pilot.jsonl` - Initial multilingual pilot dataset.

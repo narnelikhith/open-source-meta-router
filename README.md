@@ -18,7 +18,7 @@ The project investigates whether intelligent model selection can improve respons
 
 ### 1. Multilingual Dataset
 
-- Target dataset size: approximately 1,500 prompts.
+- Initial benchmark target: 300 prompts; stretch goal: approximately 1,500 prompts.
 - Languages: Telugu, Tamil, Hindi, and English.
 - Input forms: native script, Romanized, code-mixed, and English control.
 - Task categories: conversation, factual questions, summarization, translation, and reasoning.
@@ -29,7 +29,7 @@ The current pilot contains 50 machine-generated prompts across five intents. Nat
 
 ### 2. Model Sweep
 
-The planned benchmark evaluates 5–7 language models.
+The initial benchmark targets 3-4 language models, with 5-7 models as a stretch goal, subject to free-tier quotas and local hardware capacity.
 
 Currently supported models:
 
@@ -86,15 +86,28 @@ Planned baselines:
 
 Statistical comparisons and bootstrap confidence intervals will be used where the dataset size and evaluation design support them.
 
+### 7. Model Usage Monitoring - Planned
+
+- Track model selection frequency and percentage of total routed requests.
+- Display reported input, output and total token consumption per model.
+- Maintain request history, technical success counts and failure counts.
+- Display known API costs and final-attempt latency.
+- Distinguish unknown costs and unreported token usage from zero usage.
+- Provide visual usage meters and per-model statistics.
+- Optionally track configured daily request and token limits.
+- Explore quota-aware routing when reliable usage-limit information is available.
+
+The monitoring system will reuse recorded request metadata. Actual provider quota availability is not guaranteed, and configured limits must be distinguished from provider-enforced quotas.
+
 ## Current Status
 
 | Component | Status |
 |---|---|
 | Repository structure | Completed |
 | Dataset and results schema | Completed |
-| Initial 50-prompt dataset | Completed; native-speaker review pending |
-| Dataset validator | Implemented |
-| Automated dataset validation tests | 11 tests passed |
+| Initial 50-prompt dataset | Created; machine-generated; linguistic review pending |
+| Dataset validator | Structural validation implemented; linguistic correctness not verified |
+| Automated tests | Implemented for validator, runner and inspector; see verification log for test results |
 | Gemini integration | Implemented |
 | Ollama integration | Implemented |
 | Experiment runner | Implemented |
@@ -106,39 +119,48 @@ Statistical comparisons and bootstrap confidence intervals will be used where th
 | Intelligent router | Planned |
 | Script rewriting | Planned |
 | Router auditor | Planned |
+| Model usage monitoring | Planned |
+| Quota-aware routing | Optional enhancement |
 
 ## Repository Structure
 
 ```text
 open-source-meta-router/
-├── configs/
-│   └── models.yaml
-├── data/
-│   ├── prompts/
-│   │   └── pilot.jsonl
-│   ├── outputs/
-│   └── scores/
-├── docs/
-│   └── schema.md
-├── notebooks/
-├── runs/
-├── src/
-│   ├── validate_data.py
-│   ├── run_sweep.py
-│   └── inspect_run.py
-├── tests/
-│   └── test_validate_data.py
-├── .env.example
-├── .gitignore
-├── .python-version
-├── requirements.txt
-├── requirements-pilot.txt
-├── requirements-analysis.txt
-├── requirements-router.txt
-├── requirements-providers.txt
-├── DATA_LICENSE
-├── LICENSE
-└── README.md
+|-- configs/
+|   `-- models.yaml
+|-- data/
+|   |-- prompts/
+|   |   `-- pilot.jsonl
+|   |-- outputs/
+|   |-- scores/
+|   `-- README.md
+|-- docs/
+|   |-- architecture.md
+|   `-- schema.md
+|-- notebooks/
+|-- runs/
+|-- scripts/
+|   `-- verify_project.py
+|-- src/
+|   |-- validate_data.py
+|   |-- run_sweep.py
+|   `-- inspect_run.py
+|-- tests/
+|   |-- test_validate_data.py
+|   |-- test_run_sweep.py
+|   `-- test_inspect_run.py
+|-- .env.example
+|-- .gitignore
+|-- .python-version
+|-- requirements.txt
+|-- requirements-pilot.txt
+|-- requirements-analysis.txt
+|-- requirements-router.txt
+|-- requirements-providers.txt
+|-- CONTRIBUTING.md
+|-- DATA_LICENSE
+|-- LICENSE
+`-- README.md
 ```
 
 ## Installation and Setup
@@ -151,7 +173,7 @@ open-source-meta-router/
 - Ollama
 - Gemini API key
 
-The current development environment uses Windows and PowerShell.
+The current development environment uses Windows, PyCharm, Command Prompt (CMD), and uv. PowerShell instructions are also provided.
 
 ### Step 1 — Clone the Repository
 
@@ -167,6 +189,14 @@ uv python install 3.12.16
 uv venv --python 3.12.16 .venv
 .\.venv\Scripts\Activate.ps1
 ```
+
+For Windows Command Prompt (CMD), activate the same environment using:
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+If the existing project environment is already configured, do not recreate it.
 
 ### Step 3 — Install Dependencies
 
@@ -191,7 +221,14 @@ For flexible development installations, use `requirements.txt` instead.
 For a fresh setup only, create a local environment file:
 
 ```powershell
-Copy-Item .env.example .env
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+notepad .env
+```
+
+For Windows Command Prompt (CMD):
+
+```cmd
+if not exist .env copy .env.example .env
 notepad .env
 ```
 
@@ -249,7 +286,7 @@ Run automated tests:
 python -m pytest -q
 ```
 
-The current dataset validator test suite contains 11 passing tests.
+The automated test suite covers dataset validation, experiment execution, recovery, run locking and result inspection. Run the full suite to verify the current test count.
 
 Automated validation checks structural correctness. It does not establish linguistic or semantic correctness.
 
@@ -309,7 +346,7 @@ python src/run_sweep.py --run-id pilot_retry_001 --retry-failed-from pilot_run_0
 
 Original experimental records are preserved.
 
-The failed-request recovery mechanism is implemented but has not yet been tested end to end during environment recovery.
+Failed-request recovery is covered by mocked automated tests. Live end-to-end recovery verification remains pending.
 
 ## Experimental Data Integrity
 
@@ -317,9 +354,14 @@ The failed-request recovery mechanism is implemented but has not yet been tested
 - Results are stored in `data/outputs/<run_id>.jsonl`.
 - Each result has a unique run, prompt, model, and repeat identifier.
 - Duplicate result keys are rejected.
+- Per-run file locking prevents concurrent access by cooperating runner and inspector processes using the same run path.
+- Interrupted writes with a malformed unterminated final record can be recovered after preserving the damaged tail in a separate backup.
+- Corruption in earlier records or complete malformed records is rejected.
+- Recovery source files are read without modification.
+- Recovery does not guarantee protection against every power-loss or storage-failure scenario.
 - Raw model responses are preserved without modification.
 - Failed and truncated responses remain part of the experimental record.
-- Truncation is identified using `finish_reason = length`.
+- Technically successful responses with finish reasons length, max_tokens, or max_output_tokens are counted as truncated.
 - Technical success does not establish response quality.
 
 ## Cost and Latency Limitations
@@ -359,12 +401,12 @@ Incorrect terminal encoding can cause multilingual text to appear garbled even w
 | Metric | Definition |
 |---|---|
 | Technical success rate | Proportion of requests completed without recorded errors and with non-empty responses |
-| Truncation rate | Proportion of responses identified as truncated |
+| Truncation rate | Proportion of technically successful responses identified as truncated |
 | Quality | Automated or human evaluation score |
 | Language fidelity | Correctness of the requested language and script |
-| Token usage | Reported input and output token counts |
-| Direct API cost | Recorded monetary API charges |
-| Latency | Recorded request duration |
+| Token usage | Available reported input and output token counts; excludes unreported usage |
+| Direct API cost | Known recorded API costs; unknown costs are not treated as zero |
+| Latency | Final-attempt request duration, excluding earlier attempts and retry delays |
 | Quality retained | Router quality relative to the best single-model baseline |
 | Cost saved | Cost reduction relative to the selected baseline |
 | Oracle gap | Difference between router performance and oracle performance |
@@ -383,13 +425,18 @@ Quality-related and routing-related metrics are planned and are not yet implemen
 - [x] Experiment runner
 - [x] Results inspector
 - [x] Smoke-test execution
-- [x] Resume mechanism for successful requests
+- [x] Resume mechanism for recorded requests, including failures
 - [ ] Independent environment reproduction test
-- [ ] Failed-request recovery verification
+- [x] Failed-request recovery with mocked automated tests
+- [x] Per-run locking and concurrent-write protection
+- [x] Interrupted-write recovery and damaged-tail backup
+- [ ] Live failed-request recovery verification
 - [x] Architecture documentation
 - [ ] Native-speaker dataset review
 - [ ] Full pilot experiment
-- [ ] Model results and quality score validators
+- [ ] Offline rule-based router prototype and replay evaluation
+- [x] Result record validation in the inspector
+- [ ] Quality score validation
 - [ ] Evaluation rubric
 - [ ] Automated LLM judge
 - [ ] Human quality evaluation
@@ -400,21 +447,49 @@ Quality-related and routing-related metrics are planned and are not yet implemen
 - [ ] Intelligent model routing
 - [ ] Route-and-rewrite mechanism
 - [ ] Router auditor
+- [ ] Model usage tracking and aggregation
+- [ ] Per-model usage meters and request history
+- [ ] Optional configured usage limits and quota-aware routing
 - [ ] Full benchmark dataset
-- [ ] User interface
+- [ ] Optional demonstration interface, subject to time availability
 - [ ] Final research evaluation
 
 ## Research Limitations
 
 - The current pilot is small and machine-generated.
+- The pilot contains only five underlying intents, limiting statistical conclusions and machine-learning generalization.
+- Development targets zero additional expenditure using free-tier APIs and existing local hardware.
+- Cloud API availability, rate limits and free-tier quotas may restrict benchmark size.
+- Local inference performance depends on available hardware and model configuration.
+- Unknown API costs must not be interpreted as zero cost.
+- Reported latency excludes earlier attempts and retry delays.
+- The revised benchmark targets are provisional and subject to faculty approval.
+- Research novelty requires further literature comparison and experimental validation.
 - Native-speaker review is required before making formal multilingual quality claims.
 - Pilot results are intended for pipeline development and preliminary observations.
 - In the pilot translation intent, the English control translates into Hindi, while the Indic prompts translate into English. The English control is therefore excluded from paired comparisons for this intent.
 - Final conclusions require larger datasets, controlled comparisons, and appropriate statistical evaluation.
 
+## Research Foundation
+
+### Provisional Base Paper
+
+Haiteng Wang, Lei Ren, Tuo Zhao, and Lu Jiao, CoLLM: Industrial Large-Small Model Collaboration With Fuzzy Decision-Making Agent and Self-Reflection, IEEE Transactions on Fuzzy Systems, 2026. DOI: 10.1109/TFUZZ.2025.3594229.
+
+The paper provides a conceptual foundation for dynamic model selection and computational efficiency. Its industrial prediction architecture differs from our multilingual text-routing framework.
+
+### Supporting Research
+
+- Toward Energy-Aware LLM Inference for Text2SQL Workflows Through Context-Driven Model Routing. DOI: 10.1109/ACCESS.2026.3709895.
+- RouteLLM: Learning to Route LLMs with Preference Data.
+- FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.
+
+Base paper selection remains subject to faculty approval. Research novelty has not yet been established through comprehensive literature comparison and experimental evaluation.
+
 ## Documentation
 
 - [Dataset and Results Schema](docs/schema.md)
+- [Project Verification Log](docs/verification_log.md)
 - [System Architecture](docs/architecture.md)
 - [Dataset License](DATA_LICENSE)
 - [Project License](LICENSE)

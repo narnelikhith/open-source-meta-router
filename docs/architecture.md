@@ -25,6 +25,7 @@ flowchart TD
     J --> M[Request Logs]
     L --> M
     M --> N[Router Auditor]
+    M --> O[Model Usage Monitoring]
 ```
 
 This diagram represents the proposed end-state architecture, not the current implementation.
@@ -49,7 +50,7 @@ flowchart TD
 
 ### 3.1 Dataset
 
-The pilot contains 50 prompts covering Telugu, Tamil, Hindi and English. The target is approximately 1500 prompts across native, Romanized, code-mixed and English control forms.
+The pilot contains 50 prompts covering Telugu, Tamil, Hindi and English. The initial benchmark target is 300 prompts, with approximately 1500 prompts as a stretch goal, across native, Romanized, code-mixed and English control forms.
 
 Tasks include casual chat, factual questions, summarization, translation and reasoning.
 
@@ -59,7 +60,7 @@ Pydantic-based validation checks required fields, identifiers, language and scri
 
 ### 3.3 Model Sweep
 
-The current experiment supports Gemini 3.1 Flash Lite through Google and Qwen3 8B through Ollama. Expansion to five to seven models is planned.
+The current experiment supports Gemini 3.1 Flash Lite through Google and Qwen3 8B through Ollama. The initial benchmark targets three to four models, with five to seven models as a stretch goal, subject to free-tier quotas and local hardware capacity.
 
 The runner records model outputs, tokens, reported cost, final-attempt latency, finish reasons, retries, errors and experiment settings.
 
@@ -113,6 +114,14 @@ Multilingual sentence embeddings and lightweight task classification are propose
 The proposed utility function is Utility = wq * Q - wc * C - wl * L, where Q is predicted quality, C is normalized estimated cost and L is normalized estimated latency. Weights represent user preferences.
 
 Unavailable models and options exceeding configured constraints must be excluded. Unknown cost must not be treated as zero.
+
+### 4.5 Model Usage Monitoring (Planned)
+
+The monitoring component will aggregate recorded requests, model selection frequency, reported token consumption, known API costs, final-attempt latency, failures and retries.
+
+Benchmark statistics and actual online routing statistics must remain distinguishable. Online request logging is required before real user usage can be monitored.
+
+Configured request and token limits must not be presented as actual remaining provider quotas. Quota-aware routing is an optional enhancement dependent on reliable provider information.
 
 ## 5. Route-and-Rewrite Mechanism
 
@@ -323,7 +332,9 @@ Data records use UTF-8 JSONL. Raw results are preserved except during documented
 | IndicLID or fastText | Language detection | Planned |
 | pandas and NumPy | Experiment analysis | Planned |
 | Matplotlib | Research visualization | Planned |
-| FastAPI and React | Application interface | Proposed |
+| Python standard library and JSONL | Usage statistics aggregation | Planned |
+| Streamlit | Lightweight demonstration interface and usage dashboard | Optional |
+| SQLite | Persistent usage storage if required | Optional |
 
 ## 10. Implementation Status
 
@@ -333,9 +344,10 @@ Data records use UTF-8 JSONL. Raw results are preserved except during documented
 - [x] Dataset validation
 - [x] Gemini and Ollama integration
 - [x] Experiment runner and inspector
-- [x] Interrupted-run recovery
+- [x] Interrupted-run recovery verified through automated tests
+- [ ] Live recovery verification
 - [x] Concurrent run protection
-- [x] Automated regression testing: 82 tests passed
+- [x] Automated regression testing completed at the previous verification checkpoint
 - [x] Initial experiment smoke test
 - [ ] Native-speaker dataset review
 - [ ] Complete pilot experiment
@@ -347,7 +359,9 @@ Data records use UTF-8 JSONL. Raw results are preserved except during documented
 - [ ] Route-and-rewrite mechanism
 - [ ] Response validation and fallback
 - [ ] Router auditor implementation
-- [ ] Application interface
+- [ ] Model usage monitoring and aggregation
+- [ ] Optional usage dashboard and application interface
+- [ ] Optional quota-aware routing
 - [ ] Final research evaluation
 
 ## 11. Current Limitations
@@ -363,6 +377,13 @@ Data records use UTF-8 JSONL. Raw results are preserved except during documented
 - The inspector creates persistent lock sidecar files and currently imports the runner locking function.
 - The intelligent routing model has not yet been trained.
 - Independent reproduction of the pinned environment remains unverified.
+- The project operates under a zero additional expenditure constraint.
+- Benchmark expansion depends on free-tier quotas and local hardware capacity.
+- Revised benchmark targets remain subject to faculty approval.
+- Complete experiment manifests and immutable model-version tracking remain planned.
+- Recorded token usage and costs may exclude earlier retry attempts.
+- Actual provider quota availability is not currently monitored.
+- Research novelty remains subject to literature comparison and experimental evaluation.
 
 ## 12. Related Documentation
 
@@ -370,3 +391,5 @@ Data records use UTF-8 JSONL. Raw results are preserved except during documented
 - [Dataset and Results Schema](schema.md)
 - [Model Configuration](../configs/models.yaml)
 - [Contribution Guidelines](../CONTRIBUTING.md)
+- [Project Verification Script](../scripts/verify_project.py)
+- [Project Verification Log](verification_log.md)
