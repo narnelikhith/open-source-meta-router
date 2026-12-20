@@ -263,7 +263,7 @@ Latency for local and API models is reported separately, using the `provider` fi
 
 ## 3. Quality Scores
 
-Implementation status: Planned. The following schema defines the intended quality evaluation records. Automated judging, human-review agreement analysis, and quality-score validation are not yet implemented.
+Implementation status: Automated judge implementation and component-score validation are available in src/judge_responses.py. Live evaluation, standalone score-file validation, and human-review agreement analysis remain pending.
 
 Stored in `data/scores/`.
 
@@ -276,8 +276,10 @@ One record per answer and scoring event, kept separate from model results becaus
 | model_name | string | Model being evaluated |
 | repeat_index | integer | Repeat index of the evaluated response |
 | scorer | string | `judge_a`, `judge_b`, or `human` |
-| scorer_version | string or null | Judge model version or anonymized human reviewer identifier |
-| scoring_prompt_version | string or null | Version of the evaluation rubric or judge prompt |
+| scorer_version | string or null | Configured judge model identifier or anonymized human reviewer identifier |
+| scoring_prompt_version | string or null | Version of the judge instruction prompt |
+| rubric_version | string | Version of the scoring rubric |
+| component_scores | object | Six integer component scores defined by the evaluation rubric |
 | score | number | Overall quality score from 0 to 1 |
 | language_fidelity | number or null | Language and script correctness from 0 to 1 |
 | rationale | string or null | Short explanation of the assigned score |
@@ -285,9 +287,14 @@ One record per answer and scoring event, kept separate from model results becaus
 
 ### 3.1 Scoring Rules
 
-- A scoring event is identified by `run_id`, `prompt_id`, `model_name`, `repeat_index`, `scorer`, `scorer_version`, `scoring_prompt_version`, and `timestamp`.
-- If several records share the same `run_id`, `prompt_id`, `model_name`, `repeat_index`, `scorer`, `scorer_version`, and `scoring_prompt_version`, analysis uses only the latest record by `timestamp`.
+- A scoring event is identified by `run_id`, `prompt_id`, `model_name`, `repeat_index`, `scorer`, `scorer_version`, `scoring_prompt_version`, `rubric_version`, and `timestamp`.
+- If several records share the same `run_id`, `prompt_id`, `model_name`, `repeat_index`, `scorer`, `scorer_version`, `scoring_prompt_version`, and `rubric_version`, analysis uses only the latest record by `timestamp`.
 - Quality scores must be between 0 and 1.
+- Automated component scores must be integers: correctness (0-30), relevance_instruction (0-25), language (0-15), script (0-5), completeness (0-15), and clarity (0-10).
+- Overall quality equals the sum of the six component scores divided by 100.
+- Language fidelity equals the sum of language and script scores divided by 20.
+- Invalid judge responses are recorded separately in an evaluation error log and are not assigned zero quality.
+- The configured judge model identifier does not guarantee an immutable provider model version.
 - Language fidelity scores must be between 0 and 1 when available.
 - Every score must reference an existing model result.
 - The evaluation rubric must be documented in `docs/judge_rubric.md`.
@@ -360,7 +367,16 @@ One record per answer and scoring event, kept separate from model results becaus
   "score": 0.95,
   "language_fidelity": 1.0,
   "rationale": "Correct answer.",
-  "timestamp": "2026-12-15T10:45:00+05:30"
+  "timestamp": "2026-12-15T10:45:00+05:30",
+  "rubric_version": "1.0",
+  "component_scores": {
+    "correctness": 30,
+    "relevance_instruction": 25,
+    "language": 15,
+    "script": 5,
+    "completeness": 10,
+    "clarity": 10
+  }
 }
 ```
 
@@ -382,7 +398,7 @@ In JSONL files, each complete JSON object must occupy a single line.
 - Structural model-result validation is implemented in src/inspect_run.py.
 - The inspector checks required fields, supported value types, numeric constraints, run identifiers, and duplicate result keys.
 - Structural validation does not guarantee semantic correctness or complete cross-field consistency.
-- Automated quality-score validation remains planned.
+- Component-score validation is implemented in src/judge_responses.py. Standalone score-file validation remains planned.
 - Complete experiment manifests and immutable model-version tracking are not yet implemented.
 - Native-speaker review must be completed before making formal multilingual quality claims.
 - Pilot experiments must not be presented as final research findings.
@@ -416,6 +432,6 @@ In JSONL files, each complete JSON object must occupy a single line.
 - `configs/models.yaml` - Active model configuration.
 - `src/run_sweep.py` - Experiment runner.
 - `src/inspect_run.py` - Results inspection.
-- `docs/judge_rubric.md` - Planned quality evaluation rubric (not yet created).
+- `docs/judge_rubric.md` - Implemented quality evaluation rubric.
 - `DATA_LICENSE` - Dataset licensing information.
 - `CONTRIBUTING.md` - Contribution guidelines.

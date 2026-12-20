@@ -1,0 +1,13 @@
+judge:
+  name: judge_a
+  provider: google
+  model_id: gemini-3.1-flash-lite
+  api_key_env: GEMINI_API_KEY
+  billing_mode: free_tier
+  temperature: 0.0
+  max_output_tokens: 2048
+  timeout_seconds: 180
+  pause_seconds: 4
+  rubric_version: "1.0"
+  scoring_prompt_version: "v1"
+  prompt_file: docs/judge_prompt_v1.txt
