@@ -294,8 +294,8 @@ One record per answer and scoring event, kept separate from model results becaus
 - Judge model versions and evaluation prompt versions must be recorded whenever available.
 - Human review must not be represented as automated judging.
 - Existing scores must not be overwritten when evaluation methods change. Add new records instead.
-- Failed model responses must be handled according to the evaluation policy in `docs/judge_rubric.md`.
-- The evaluation policy must specify whether failed responses are scored 0 or excluded.
+- Failed model responses are handled under the dual-metric policy in `docs/judge_rubric.md`: conditional quality excludes them and end-to-end quality scores them as 0.
+- Conditional quality, end-to-end quality, technical success rate, and evaluation coverage must be reported together. A missing judge score is a missing evaluation, not a zero.
 - Failed responses must remain identifiable in the data.
 
 ## 4. Example Prompt Record
