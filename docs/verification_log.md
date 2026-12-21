@@ -108,3 +108,54 @@ Warnings are not equivalent to failed automated tests. They identify limitations
 - Basic credential scan: 28 files passed.
 - Native-speaker review and response quality evaluation remain pending.
 - Raw experimental logs retained locally.
+- ## 2026-12-21 — Three-model integration and configuration hardening
+
+### Benchmark verification
+
+- Integrated Gemma 3 4B as the third candidate model.
+- Completed 50 Gemma benchmark requests.
+- Technical successes: 50/50.
+- Truncated responses: 1/50.
+- Average latency: 10017.12 ms.
+- Total input tokens: 2546.
+- Total output tokens: 8217.
+- Average automated quality score: 0.7562.
+- Average language fidelity: 0.8010.
+- Evaluation coverage: 50/50.
+
+### Combined pilot verification
+
+- Dataset prompts: 50.
+- Candidate models: 3.
+- Benchmark responses: 150.
+- Automated quality scores: 150.
+- Missing scores: 0.
+- Duplicate scores: 0.
+- Benchmark integrity: PASS.
+
+### Configuration hardening
+
+- Added custom configuration selection through --config.
+- Added a dedicated Gemma pilot configuration.
+- Added structural YAML validation.
+- Verified backward compatibility.
+- Verified explicit CLI configuration selection.
+- Configuration tests: 21 passed.
+- Full regression suite: 268 passed.
+- Git whitespace validation: PASS.
+
+### Evaluation recovery
+
+- Recovered one judge-side ServerError.
+- Preserved all 49 previously saved Gemma scores.
+- Successfully evaluated the missing response.
+
+### Remaining limitations
+
+- Human evaluation remains pending.
+- Potential automated judge self-evaluation bias.
+- Only five underlying prompt intents.
+- Comprehensive configuration parameter validation pending.
+- Automated CLI integration testing pending.
+- Dedicated mathematical and coding verification pending.
+- Benchmark outputs and scores retained locally.

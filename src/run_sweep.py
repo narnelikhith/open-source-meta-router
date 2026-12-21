@@ -56,9 +56,42 @@ def timestamp():
     return datetime.now(timezone.utc).isoformat()
 
 
-def load_config():
-    with CONFIG.open(encoding="utf-8") as file:
-        return yaml.safe_load(file)
+def load_config(config_path=None):
+    path = Path(CONFIG if config_path is None else config_path)
+
+    with path.open(encoding="utf-8") as file:
+        config = yaml.safe_load(file)
+
+    if not isinstance(config, dict):
+        raise ValueError(
+            f"Configuration must be a YAML mapping: {path}"
+        )
+
+    required_sections = ("experiment", "defaults", "models")
+
+    for section in required_sections:
+        if section not in config:
+            raise ValueError(
+                f"Missing required configuration section: {section}"
+            )
+
+    for section in ("experiment", "defaults"):
+        if not isinstance(config[section], dict):
+            raise ValueError(
+                f"Configuration section '{section}' must be a mapping"
+            )
+
+    if not isinstance(config["models"], list) or not config["models"]:
+        raise ValueError(
+            "Configuration 'models' must be a non-empty list"
+        )
+
+    if not all(isinstance(model, dict) for model in config["models"]):
+        raise ValueError(
+            "Each model configuration must be a mapping"
+        )
+
+    return config
 
 
 def read_jsonl(path):
@@ -504,6 +537,7 @@ def main():
         help="Recover failed requests using a new run ID"
     )
 
+    parser.add_argument("--config", type=Path, default=None, help="Path to experiment configuration YAML")
     args = parser.parse_args()
 
     if args.limit is not None and args.limit <= 0:
@@ -526,7 +560,7 @@ def main():
                 "Do not combine --limit with recovery"
             )
 
-    config = load_config()
+    config = load_config() if args.config is None else load_config(args.config)
 
     experiment = config["experiment"]
     defaults = config["defaults"]

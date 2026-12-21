@@ -28,3 +28,13 @@ models:
     billing_mode: local
     context_window: 4096
     think: false
+
+  - name: gemma3_4b
+    provider: ollama
+    model_id: gemma3:4b
+    enabled: true
+    execution: local
+    base_url: http://localhost:11434
+    billing_mode: local
+    context_window: 4096
+    think: false
