@@ -30,7 +30,7 @@ RETRY_CODES = {
 }
 
 GEMINI_PAUSE_SECONDS = 4
-RUNNER_VERSION = "3.0"
+RUNNER_VERSION = "3.1"
 
 _gemini_clients = {}
 
@@ -266,6 +266,32 @@ def run_ollama(model, defaults, prompt):
     }
 
 
+def run_lmstudio(model, defaults, prompt):
+    url = model['base_url'].rstrip('/') + '/v1/chat/completions'
+    payload = {
+        'model': model['model_id'],
+        'messages': [{'role': 'user', 'content': prompt}],
+        'temperature': defaults['temperature'],
+        'max_tokens': defaults['max_output_tokens'],
+        'stream': False
+    }
+    response = httpx.post(
+        url, json=payload, timeout=defaults['timeout_seconds']
+    )
+    response.raise_for_status()
+    data = response.json()
+    choice = data['choices'][0]
+    usage = data.get('usage') or {}
+    return {
+        'raw_output': choice['message'].get('content'),
+        'input_tokens': usage.get('prompt_tokens'),
+        'output_tokens': usage.get('completion_tokens'),
+        'model_version': data.get('model'),
+        'finish_reason': normalize_finish_reason(choice.get('finish_reason')),
+        'cost_usd': 0.0
+    }
+
+
 def warm_up_ollama(model, defaults):
     print(
         f"Warming up {model['name']}...",
@@ -358,6 +384,13 @@ def execute(model, defaults, prompt, run_id, repeat):
                     prompt["text"]
                 )
 
+            elif model['provider'] == 'lmstudio':
+                result = run_lmstudio(
+                    model,
+                    defaults,
+                    prompt['text']
+                )
+
             else:
                 raise ValueError("Unsupported provider")
 
@@ -379,6 +412,9 @@ def execute(model, defaults, prompt, run_id, repeat):
         except Exception as error:
             status = getattr(error, "status_code", None)
             status = status or getattr(error, "code", None)
+
+            if isinstance(error, httpx.HTTPStatusError):
+                status = error.response.status_code
 
             record["error_code"] = (
                 str(status)
@@ -610,7 +646,7 @@ def main():
         raise SystemExit("Timeout must be positive.")
 
     for model in models:
-        if model["provider"] not in {"google", "ollama"}:
+        if model["provider"] not in {"google", "ollama", "lmstudio"}:
             raise SystemExit("Unsupported provider.")
 
         if model["provider"] == "google":

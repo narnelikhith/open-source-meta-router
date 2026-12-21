@@ -924,7 +924,7 @@ def test_export_reports_creates_files(
 
     monkeypatch.setattr(
         "src.compare_models.build_reports",
-        lambda rows: reports,
+        lambda rows, **kwargs: reports,
     )
 
     out_dir = tmp_path / "reports"
@@ -950,7 +950,7 @@ def test_export_reports_existing_directory(
 ):
     monkeypatch.setattr(
         "src.compare_models.build_reports",
-        lambda rows: {},
+        lambda rows, **kwargs: {},
     )
 
     out_dir = tmp_path / "reports"
@@ -969,3 +969,96 @@ def test_export_reports_existing_directory(
     assert existing.read_text(
         encoding="utf-8"
     ) == "preserve this file"
+
+
+# Four-model comparative analysis tests
+
+FOUR_MODELS = (
+    'gemini_flash_lite',
+    'qwen3_8b',
+    'gemma3_4b',
+    'gemma4_e4b',
+)
+
+
+@pytest.fixture
+def four_model_rows():
+    return [
+        make_row(model_name=model, score=score, latency_ms=latency)
+        for model, score, latency in zip(
+            FOUR_MODELS,
+            (1.0, 0.8, 0.7, 0.95),
+            (50, 200, 100, 300),
+        )
+    ]
+
+
+from src.compare_models import build_reports
+
+
+def test_four_model_reports(four_model_rows):
+    reports = build_reports(four_model_rows, FOUR_MODELS, FOUR_MODELS[1:])
+    assert len(reports) == 12
+    assert len(reports['model_summary.csv']) == 4
+    assert len(reports['matched_details.csv']) == 4
+
+
+def test_four_model_baseline(four_model_rows):
+    reports = build_reports(four_model_rows, FOUR_MODELS, FOUR_MODELS[1:])
+    policies = {r['policy']: r for r in reports['oracle_summary.csv']}
+    assert len(policies) == 6
+    assert policies['always_gemma4_e4b']['conditional_quality_pct'] == 95
+
+
+def test_four_model_local_oracle(four_model_rows):
+    result = oracle_summary(four_model_rows, FOUR_MODELS[1:], 'local_oracle')
+    assert result['conditional_quality_pct'] == 95
+    assert result['model_selections'] == 'gemma4_e4b=1'
+
+
+def test_four_model_global_oracle(four_model_rows):
+    result = oracle_summary(four_model_rows, FOUR_MODELS, 'global_oracle')
+    assert result['conditional_quality_pct'] == 100
+    assert result['model_selections'] == 'gemini_flash_lite=1'
+
+
+def test_four_model_global_pareto(four_model_rows):
+    reports = build_reports(four_model_rows, FOUR_MODELS, FOUR_MODELS[1:])
+    rows = [r for r in reports['tradeoff_summary.csv'] if r['scope'] == 'all_models']
+    assert {r['model_name'] for r in rows} == set(FOUR_MODELS)
+    assert [r['model_name'] for r in rows if r['pareto_optimal']] == ['gemini_flash_lite']
+
+
+def test_four_model_local_pareto(four_model_rows):
+    reports = build_reports(four_model_rows, FOUR_MODELS, FOUR_MODELS[1:])
+    rows = [r for r in reports['tradeoff_summary.csv'] if r['scope'] == 'local_models']
+    assert {r['model_name'] for r in rows} == set(FOUR_MODELS[1:])
+    assert all(r['pareto_optimal'] for r in rows)
+
+
+def test_four_model_legacy_compatibility(four_model_rows):
+    reports = build_reports(four_model_rows[:3])
+    assert len(reports['model_summary.csv']) == 3
+    assert len(reports['oracle_summary.csv']) == 5
+    assert len(reports['tradeoff_summary.csv']) == 5
+
+
+def test_four_model_export_forwarding(tmp_path, monkeypatch, four_model_rows):
+    def fake_build(rows, expected_models, local_models):
+        assert rows == four_model_rows
+        assert expected_models == FOUR_MODELS
+        assert local_models == FOUR_MODELS[1:]
+        return {'model_summary.csv': [{'model_name': 'gemma4_e4b'}]}
+    monkeypatch.setattr('src.compare_models.build_reports', fake_build)
+    counts = export_reports(four_model_rows, tmp_path / 'reports', FOUR_MODELS, FOUR_MODELS[1:])
+    assert counts == {'model_summary.csv': 1}
+
+
+def test_four_model_invalid_configuration(four_model_rows):
+    with pytest.raises(ValueError, match='Local models must belong'):
+        build_reports(four_model_rows, FOUR_MODELS, ('unknown_model',))
+
+
+def test_four_model_duplicate_configuration(four_model_rows):
+    with pytest.raises(ValueError, match='Duplicate global models'):
+        build_reports(four_model_rows, FOUR_MODELS + (FOUR_MODELS[0],), FOUR_MODELS[1:])

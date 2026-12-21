@@ -1,0 +1,17 @@
+experiment:
+  name: gemma4_pilot
+  dataset: data/prompts/pilot.jsonl
+  repeats: 1
+defaults:
+  temperature: 0.0
+  max_output_tokens: 1024
+  timeout_seconds: 180
+  max_retries: 3
+models:
+- name: gemma4_e4b
+  provider: lmstudio
+  model_id: google/gemma-4-e4b
+  enabled: true
+  execution: local
+  base_url: http://127.0.0.1:1234
+  billing_mode: local

@@ -878,16 +878,38 @@ def failure_summary(rows):
         reports.append(report)
 
     return reports
-def build_reports(rows):
+def build_reports(rows, expected_models=EXPECTED_MODELS, local_models=None):
     overall_tradeoff = [
         dict(row, scope="all_models")
         for row in tradeoff_analysis(rows)
     ]
 
-    local_models = (
-        "qwen3_8b",
-        "gemma3_4b",
-    )
+    if local_models is None:
+        local_models = (
+            "qwen3_8b",
+            "gemma3_4b",
+        )
+
+    expected_models = tuple(expected_models)
+    local_models = tuple(local_models)
+
+    if not expected_models or not local_models:
+        raise ValueError('Model groups must not be empty')
+
+    if len(set(expected_models)) != len(expected_models):
+        raise ValueError('Duplicate global models')
+
+    if len(set(local_models)) != len(local_models):
+        raise ValueError('Duplicate local models')
+
+    if not set(local_models).issubset(expected_models):
+        raise ValueError('Local models must belong to global models')
+
+    if {row['model_name'] for row in rows} != set(expected_models):
+        raise ValueError('Record models do not match expected models')
+
+    if not set(EXPECTED_MODELS).issubset(expected_models):
+        raise ValueError('Legacy baseline models are required')
 
     local_rows = [
         row for row in rows
@@ -904,8 +926,15 @@ def build_reports(rows):
         ("always_qwen", ("qwen3_8b",)),
         ("always_gemma", ("gemma3_4b",)),
         ("local_oracle", local_models),
-        ("global_oracle", EXPECTED_MODELS),
+        ("global_oracle", expected_models),
     ]
+
+    additional_policies = [
+        ('always_' + model, (model,))
+        for model in expected_models
+        if model not in EXPECTED_MODELS
+    ]
+    oracle_policies[3:3] = additional_policies
 
     oracle_reports = [
         oracle_summary(rows, models, name)
@@ -984,9 +1013,9 @@ def write_report_csv(path, rows, fieldnames=None):
         writer.writerows(rows)
 
 
-def export_reports(rows, out_dir):
+def export_reports(rows, out_dir, expected_models=EXPECTED_MODELS, local_models=None):
     out_dir = Path(out_dir)
-    reports = build_reports(rows)
+    reports = build_reports(rows, expected_models=expected_models, local_models=local_models)
 
     failure_fields = (
         "run_id",
