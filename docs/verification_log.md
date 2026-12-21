@@ -159,3 +159,16 @@ Warnings are not equivalent to failed automated tests. They identify limitations
 - Automated CLI integration testing pending.
 - Dedicated mathematical and coding verification pending.
 - Benchmark outputs and scores retained locally.
+
+## T31 - Three-model comparative analysis
+
+- Matched 150 responses and 150 evaluations across three models.
+- Completed language, form, task and script analysis.
+- Completed tradeoff, oracle, rule-routing and failure analysis.
+- Exported 12 CSV reports containing 276 data rows.
+- Verified all 12 reproduced reports using SHA-256 hashes: PASS.
+- Comparison tests: 77 passed.
+- Full regression suite: 345 passed.
+- Git whitespace validation: PASS.
+- Raw responses, scores and generated reports retained locally.
+- Human validation and held-out routing evaluation remain pending.
