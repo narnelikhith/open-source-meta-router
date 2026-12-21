@@ -1,0 +1,35 @@
+{
+  "dataset_name": "multilingual_expanded_v1",
+  "target_intents": 60,
+  "target_prompts": 600,
+  "variants_per_intent": 10,
+  "first_intent_number": 6,
+  "seed": 42,
+  "task_intents": {
+    "chat": 8,
+    "factual": 8,
+    "summarize": 8,
+    "translate": 8,
+    "reasoning": 8,
+    "math": 10,
+    "coding": 10
+  },
+  "split_intents": {
+    "train": 42,
+    "val": 9,
+    "test": 9
+  },
+  "languages": [
+    "en",
+    "te",
+    "ta",
+    "hi"
+  ],
+  "indic_forms": [
+    "native",
+    "romanized",
+    "codemixed"
+  ],
+  "default_provenance": "machine",
+  "default_review_status": "unreviewed"
+}

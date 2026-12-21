@@ -1,0 +1,57 @@
+{
+  "intent_id": "INT006",
+  "task": "chat",
+  "difficulty": "easy",
+  "variants": {
+    "en_english": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "te_native": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "te_romanized": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "te_codemixed": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "ta_native": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "ta_romanized": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "ta_codemixed": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "hi_native": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "hi_romanized": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    },
+    "hi_codemixed": {
+      "text": "",
+      "reference": null,
+      "reference_type": "none"
+    }
+  }
+}

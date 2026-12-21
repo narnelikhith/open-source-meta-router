@@ -26,7 +26,7 @@ class PromptRecord(BaseModel):
     prompt_id: str
     language: Literal["te", "ta", "hi", "en"]
     form: Literal["native", "romanized", "codemixed", "english"]
-    task: Literal["chat", "factual", "summarize", "translate", "reasoning"]
+    task: Literal["chat", "factual", "summarize", "translate", "reasoning", "math", "coding"]
     difficulty: Literal["easy", "medium", "hard"]
     text: str
     reference: Optional[str]

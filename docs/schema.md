@@ -13,7 +13,7 @@ Stored in `data/prompts/`. Each record has these fields.
 | prompt_id | string | Unique ID, e.g. `INT001_te_romanized` |
 | language | enum | `te`, `ta`, `hi`, `en` |
 | form | enum | `native`, `romanized`, `codemixed`, `english` |
-| task | enum | `chat`, `factual`, `summarize`, `translate`, `reasoning` |
+| task | enum | `chat`, `factual`, `summarize`, `translate`, `reasoning`, `math`, `coding` |
 | difficulty | enum | `easy`, `medium`, `hard` |
 | text | string | The prompt text |
 | reference | string or null | Expected answer or reference text, if one exists |

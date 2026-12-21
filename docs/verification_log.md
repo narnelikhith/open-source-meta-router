@@ -188,3 +188,15 @@ Warnings are not equivalent to failed automated tests. They identify limitations
 - Git whitespace validation: PASS.
 - Independent human evaluation and held-out ML routing remain pending.
 - Raw responses, scores and generated reports retained locally.
+
+
+## DS02 - Dataset expansion infrastructure
+
+- Expanded schema supports seven task categories.
+- Allocated 60 new intents and 600 planned prompts.
+- Intent-level split: 42 train, 9 val, 9 test.
+- Expansion-specific tests: 41 passed in 0.39s.
+- Full regression suite: 419 passed in 5.42s.
+- Validated JSONL writing, overwrite protection and temporary-file cleanup passed.
+- Pilot dataset remains separate.
+- Actual dataset generation, semantic review, translation source consistency, generator provenance and leakage auditing remain pending.

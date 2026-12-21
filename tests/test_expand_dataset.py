@@ -1,0 +1,492 @@
+import json
+from copy import deepcopy
+
+import pytest
+
+from src.expand_dataset import (
+    EXPECTED_VARIANTS,
+    normalize_text,
+    validate_allocation,
+    expand_intents,
+    dataset_statistics,
+    write_validated_dataset,
+    publish_file,
+)
+
+
+@pytest.fixture
+def allocation():
+    return [
+        {
+            "intent_id": "INT006",
+            "task": "chat",
+            "split": "train",
+        },
+        {
+            "intent_id": "INT007",
+            "task": "chat",
+            "split": "val",
+        },
+    ]
+
+
+@pytest.fixture
+def intent():
+    texts = {
+        "en_english": "How are you?",
+        "te_native": "మీరు ఎలా ఉన్నారు?",
+        "te_romanized": "Meeru ela unnaru?",
+        "te_codemixed": "Meeru okay na?",
+        "ta_native": "நீங்கள் எப்படி இருக்கிறீர்கள்?",
+        "ta_romanized": "Neengal eppadi irukkireergal?",
+        "ta_codemixed": "Neenga okay ah?",
+        "hi_native": "आप कैसे हैं?",
+        "hi_romanized": "Aap kaise hain?",
+        "hi_codemixed": "Aap okay hain?",
+    }
+
+    return {
+        "intent_id": "INT006",
+        "task": "chat",
+        "difficulty": "easy",
+        "variants": {
+            key: {
+                "text": text,
+                "reference": None,
+                "reference_type": "none",
+            }
+            for key, text in texts.items()
+        },
+    }
+
+
+def test_expected_variant_matrix(intent):
+    assert len(EXPECTED_VARIANTS) == 10
+    assert set(intent["variants"]) == EXPECTED_VARIANTS
+    assert "en_english" in EXPECTED_VARIANTS
+
+
+def test_valid_intent(intent, allocation):
+    records = expand_intents([intent], allocation)
+
+    assert len(records) == 10
+    assert len({r["prompt_id"] for r in records}) == 10
+
+
+def test_incomplete_variant_matrix(intent, allocation):
+    del intent["variants"]["te_native"]
+
+    with pytest.raises(ValueError, match="variant matrix"):
+        expand_intents([intent], allocation)
+
+
+def test_unexpected_variant(intent, allocation):
+    intent["variants"]["fr_native"] = {
+        "text": "Bonjour",
+        "reference": None,
+        "reference_type": "none",
+    }
+
+    with pytest.raises(ValueError, match="variant matrix"):
+        expand_intents([intent], allocation)
+
+
+def test_duplicate_intent(intent, allocation):
+    with pytest.raises(ValueError, match="Duplicate intent"):
+        expand_intents([intent, deepcopy(intent)], allocation)
+
+
+def test_duplicate_allocation(allocation):
+    allocation.append(deepcopy(allocation[0]))
+
+    with pytest.raises(ValueError, match="Duplicate allocation"):
+        validate_allocation(allocation)
+
+
+def test_unallocated_intent(intent, allocation):
+    intent["intent_id"] = "INT999"
+
+    with pytest.raises(ValueError, match="Unallocated intent"):
+        expand_intents([intent], allocation)
+
+
+def test_task_mismatch(intent, allocation):
+    intent["task"] = "math"
+
+    with pytest.raises(ValueError, match="Task mismatch"):
+        expand_intents([intent], allocation)
+
+
+def test_missing_variant_field(intent, allocation):
+    del intent["variants"]["en_english"]["text"]
+
+    with pytest.raises(ValueError, match="Missing fields"):
+        expand_intents([intent], allocation)
+
+
+def test_missing_intent_field(intent, allocation):
+    del intent["difficulty"]
+
+    with pytest.raises(ValueError, match="Missing fields"):
+        expand_intents([intent], allocation)
+
+
+def test_pilot_intent_collision(intent, allocation):
+    intent["intent_id"] = "INT001"
+
+    with pytest.raises(ValueError, match="Pilot intent collision"):
+        expand_intents([intent], allocation)
+
+
+def test_pilot_allocation_collision(allocation):
+    allocation[0]["intent_id"] = "INT001"
+
+    with pytest.raises(ValueError, match="Pilot intent collision"):
+        validate_allocation(allocation)
+
+
+def test_invalid_split(allocation):
+    allocation[0]["split"] = "validation"
+
+    with pytest.raises(ValueError, match="Invalid split"):
+        validate_allocation(allocation)
+
+
+def test_unicode_normalization():
+    assert normalize_text("e\u0301") == normalize_text("\u00e9")
+
+
+def test_zero_width_normalization():
+    assert normalize_text("hel\u200blo") == "hello"
+    assert normalize_text("\ufeffhello") == "hello"
+    assert normalize_text("hel\u2060lo") == "hello"
+
+
+def test_case_normalization():
+    assert normalize_text("  HELLO  ") == "hello"
+
+
+def test_joiners_preserved():
+    assert "\u200d" in normalize_text("a\u200db")
+    assert "\u200c" in normalize_text("a\u200cb")
+
+
+def test_duplicate_prompt_text(intent, allocation):
+    second = deepcopy(intent)
+    second["intent_id"] = "INT007"
+
+    with pytest.raises(ValueError, match="Duplicate prompt text"):
+        expand_intents([intent, second], allocation)
+
+
+def test_normalized_duplicate_prompt(intent, allocation):
+    second = deepcopy(intent)
+    second["intent_id"] = "INT007"
+
+    second["variants"]["en_english"]["text"] = (
+        "  HOW ARE YOU?\u200b  "
+    )
+
+    with pytest.raises(ValueError, match="Duplicate prompt text"):
+        expand_intents([intent, second], allocation)
+
+
+def test_split_consistency(intent, allocation):
+    records = expand_intents([intent], allocation)
+
+    assert {r["split"] for r in records} == {"train"}
+
+
+def test_source_prompt_linkage(intent, allocation):
+    records = expand_intents([intent], allocation)
+
+    for record in records:
+        if record["language"] == "en":
+            assert record["source_prompt_id"] is None
+        else:
+            assert (
+                record["source_prompt_id"]
+                == "INT006_en_english"
+            )
+
+
+def test_machine_provenance(intent, allocation):
+    records = expand_intents([intent], allocation)
+
+    assert all(
+        r["provenance"] == "machine"
+        for r in records
+    )
+
+    assert all(
+        r["review_status"] == "unreviewed"
+        for r in records
+    )
+
+
+def test_partial_dataset_allowed(intent, allocation):
+    records = expand_intents(
+        [intent],
+        allocation,
+        require_complete=False,
+    )
+
+    assert len(records) == 10
+
+
+def test_incomplete_required_dataset(intent, allocation):
+    with pytest.raises(ValueError, match="Incomplete intent"):
+        expand_intents(
+            [intent],
+            allocation,
+            require_complete=True,
+        )
+
+
+def test_complete_dataset(intent, allocation):
+    second = deepcopy(intent)
+    second["intent_id"] = "INT007"
+
+    for variant in second["variants"].values():
+        variant["text"] += "?"
+
+    records = expand_intents(
+        [intent, second],
+        allocation,
+        require_complete=True,
+    )
+
+    assert len(records) == 20
+
+    assert {r["split"] for r in records} == {
+        "train",
+        "val",
+    }
+
+
+def test_empty_intents(allocation):
+    with pytest.raises(ValueError, match="No prompt records"):
+        expand_intents([], allocation)
+
+
+def test_empty_allocation():
+    with pytest.raises(ValueError, match="Allocation is empty"):
+        validate_allocation([])
+
+
+def test_missing_translation_target(intent, allocation):
+    intent["task"] = "translate"
+    allocation[0]["task"] = "translate"
+
+    with pytest.raises(ValueError, match="Invalid translation target"):
+        expand_intents([intent], allocation)
+
+
+def test_invalid_translation_target(intent, allocation):
+    intent["task"] = "translate"
+    allocation[0]["task"] = "translate"
+
+    intent["target_language"] = "invalid"
+
+    with pytest.raises(ValueError, match="Invalid translation target"):
+        expand_intents([intent], allocation)
+
+
+def test_translation_target_mismatch(intent, allocation):
+    intent["task"] = "translate"
+    allocation[0]["task"] = "translate"
+
+    intent["target_language"] = "hi"
+
+    for variant in intent["variants"].values():
+        variant["target_language"] = "hi"
+
+    intent["variants"]["te_native"]["target_language"] = "ta"
+
+    with pytest.raises(ValueError, match="Translation target mismatch"):
+        expand_intents([intent], allocation)
+
+
+def test_missing_variant_translation_target(intent, allocation):
+    intent["task"] = "translate"
+    allocation[0]["task"] = "translate"
+
+    intent["target_language"] = "hi"
+
+    with pytest.raises(ValueError, match="Translation target mismatch"):
+        expand_intents([intent], allocation)
+
+
+def test_dataset_statistics(intent, allocation):
+    records = expand_intents([intent], allocation)
+    stats = dataset_statistics(records)
+
+    assert stats["prompts"] == 10
+    assert stats["intents"] == 1
+
+    assert stats["languages"] == {
+        "en": 1,
+        "te": 3,
+        "ta": 3,
+        "hi": 3,
+    }
+
+    assert stats["tasks"] == {"chat": 10}
+    assert stats["splits"] == {"train": 10}
+    assert stats["difficulties"] == {"easy": 10}
+
+    assert stats["forms"] == {
+        "english": 1,
+        "native": 3,
+        "romanized": 3,
+        "codemixed": 3,
+    }
+
+
+def test_validated_dataset_write(intent, allocation, tmp_path):
+    records = expand_intents([intent], allocation)
+
+    output = tmp_path / "dataset.jsonl"
+
+    count = write_validated_dataset(records, output)
+
+    assert count == 10
+    assert output.exists()
+
+    saved = [
+        json.loads(line)
+        for line in output.read_text(
+            encoding="utf-8"
+        ).splitlines()
+    ]
+
+    assert saved == records
+    assert not list(tmp_path.glob("*.tmp.jsonl"))
+
+
+def test_existing_output_preserved(intent, allocation, tmp_path):
+    records = expand_intents([intent], allocation)
+
+    output = tmp_path / "dataset.jsonl"
+    output.write_text("original content", encoding="utf-8")
+
+    with pytest.raises(FileExistsError):
+        write_validated_dataset(records, output)
+
+    assert output.read_text(
+        encoding="utf-8"
+    ) == "original content"
+
+
+def test_invalid_output_extension(intent, allocation, tmp_path):
+    records = expand_intents([intent], allocation)
+
+    output = tmp_path / "dataset.txt"
+
+    with pytest.raises(ValueError, match="JSONL"):
+        write_validated_dataset(records, output)
+
+    assert not output.exists()
+
+
+def test_invalid_dataset_not_published(
+    intent,
+    allocation,
+    tmp_path,
+):
+    records = expand_intents([intent], allocation)
+
+    records[0]["text"] = ""
+
+    output = tmp_path / "invalid.jsonl"
+
+    with pytest.raises(ValueError):
+        write_validated_dataset(records, output)
+
+    assert not output.exists()
+    assert not list(tmp_path.glob("*.tmp.jsonl"))
+
+
+def test_incomplete_matrix_not_published(
+    intent,
+    allocation,
+    tmp_path,
+):
+    records = expand_intents([intent], allocation)
+
+    records.pop()
+
+    output = tmp_path / "incomplete.jsonl"
+
+    with pytest.raises(ValueError):
+        write_validated_dataset(records, output)
+
+    assert not output.exists()
+    assert not list(tmp_path.glob("*.tmp.jsonl"))
+
+
+def test_safe_publish_no_overwrite(tmp_path):
+    temporary = tmp_path / "temporary.jsonl"
+    output = tmp_path / "output.jsonl"
+
+    temporary.write_text("new content", encoding="utf-8")
+    output.write_text("old content", encoding="utf-8")
+
+    with pytest.raises(FileExistsError):
+        publish_file(temporary, output)
+
+    assert output.read_text(
+        encoding="utf-8"
+    ) == "old content"
+
+
+def test_publish_failure_cleanup(
+    intent,
+    allocation,
+    tmp_path,
+    monkeypatch,
+):
+    records = expand_intents([intent], allocation)
+
+    output = tmp_path / "dataset.jsonl"
+
+    def fail_link(*args, **kwargs):
+        raise OSError("Hard links unavailable")
+
+    monkeypatch.setattr(
+        "src.expand_dataset.os.link",
+        fail_link,
+    )
+
+    with pytest.raises(OSError, match="safely publish"):
+        write_validated_dataset(records, output)
+
+    assert not output.exists()
+    assert not list(tmp_path.glob("*.tmp.jsonl"))
+
+
+def test_real_allocation_configuration():
+    from pathlib import Path
+
+    config = json.loads(
+        Path("configs/dataset_expansion.json").read_text(
+            encoding="utf-8"
+        )
+    )
+
+    allocation = json.loads(
+        Path("data/prompts/intent_allocation.json").read_text(
+            encoding="utf-8"
+        )
+    )
+
+    result = validate_allocation(allocation, config)
+
+    assert len(result) == 60
+
+
+def test_incorrect_allocation_size(allocation):
+    config = {"target_intents": 60}
+
+    with pytest.raises(ValueError, match="Incorrect allocation size"):
+        validate_allocation(allocation, config)
