@@ -435,3 +435,189 @@ In JSONL files, each complete JSON object must occupy a single line.
 - `docs/judge_rubric.md` - Implemented quality evaluation rubric.
 - `DATA_LICENSE` - Dataset licensing information.
 - `CONTRIBUTING.md` - Contribution guidelines.
+
+
+
+## Dataset Provenance Manifest
+
+Every dataset published through the expansion CLI is accompanied
+by a JSON provenance manifest.
+
+For example:
+
+- Dataset: `expanded_v1.jsonl`
+- Manifest: `expanded_v1.manifest.json`
+
+### Manifest Contents
+
+The manifest records:
+
+- Manifest and dataset versions.
+- Dataset filename and schema versions.
+- Generator model and version, when known.
+- Generation date and generation prompt version.
+- Manifest creation timestamp in UTC.
+- Configured split seed.
+- Actual and target intent and prompt counts.
+- Language, task, form and split distributions.
+- Provenance and human review status distributions.
+- SHA-256 fingerprint of the exact dataset file bytes.
+
+### Publication Guarantees
+
+The dataset is validated before publication.
+Existing dataset and manifest files are protected against
+overwriting.
+
+If manifest construction or publication fails with a handled
+exception, the expansion pipeline attempts to remove the
+newly published dataset.
+
+Temporary files are cleaned up during normal exception handling.
+
+### Limitations
+
+- Dataset and manifest publication is not a single atomic transaction.
+- Unexpected process termination may leave incomplete publication.
+- SHA-256 detects byte changes but does not establish authenticity.
+- Line-ending changes alter the raw dataset fingerprint.
+- Generator metadata is supplied by the caller and is not independently verified.
+- Unknown generator metadata is represented by null.
+- A single generator identity cannot fully describe mixed-generator datasets.
+- The configured split seed is not proof of split reproducibility.
+- Actual counts may differ from target counts for partial datasets.
+- Structural validation does not establish linguistic correctness or human review quality.
+
+### Verification
+
+Automated tests cover manifest construction, serialization,
+dataset integrity, overwrite protection, publication failures,
+exception-based rollback and end-to-end CLI integration.
+
+Verified on 2026-12-23:
+
+- Manifest-specific tests: 17 passed.
+- Dataset-manifest integration tests: 3 passed.
+- End-to-end CLI integration test: 1 passed.
+- Complete regression suite: 496 passed.
+
+
+
+## Dataset Leakage Audit
+
+The dataset leakage auditor identifies potential contamination
+between training, validation and testing splits.
+
+### Usage
+
+Run from the repository root:
+
+```bash
+python -m src.audit_dataset --dataset data/prompts/pilot.jsonl
+```
+
+An optional similarity threshold can be supplied using
+the --threshold argument.
+
+### Detection Methods
+
+- Intent overlap across dataset splits.
+- Exact text duplicates across different intents and splits.
+- Normalized text duplicates using shared Unicode normalization.
+- Potential lexical near duplicates using SequenceMatcher.
+- Minimal structural input validation.
+- SHA-256 fingerprinting of the audited dataset.
+
+### Default Configuration
+
+- Similarity threshold: 0.90.
+- Minimum near-duplicate text length: 20 characters.
+- Near-duplicate comparisons restricted to matching languages.
+- Similarity calculated using the maximum of both comparison directions.
+- Exact and normalized duplicate comparisons include different languages
+  and forms.
+
+### Pilot Audit Results
+
+Verified on 2026-12-23:
+
+- Prompts: 50.
+- Independent intents: 5.
+- Cross-split, different-intent pairs: 800.
+- Intent overlap findings: 0.
+- Exact duplicate findings: 0.
+- Normalized duplicate findings: 0.
+- Near-duplicate findings: 0.
+
+### Limitations
+
+- Zero findings do not establish the absence of semantic leakage.
+- Lexical similarity thresholds have not been empirically calibrated.
+- Cross-language paraphrases may remain undetected.
+- Short near duplicates may remain undetected.
+- Case folding may flag distinct case-sensitive programming expressions.
+- Shared translation passages or templates may produce false positives.
+- Findings require human interpretation.
+- Minimal audit validation does not replace full schema validation.
+- Pairwise comparisons have quadratic scaling.
+- The auditor reports findings without modifying the dataset.
+
+Semantic leakage detection is planned for the multilingual
+embedding phase and must be completed before final held-out
+router evaluation.
+
+### Automated Verification
+
+- Audit-specific tests: 37 passed.
+- Complete regression suite: 533 passed.
+
+
+
+## Evaluation Protocol V2
+
+The expanded dataset uses evaluation protocol v2.
+
+Configuration:
+- configs/judge_v2.yaml
+
+Evaluation instructions:
+- docs/judge_prompt_v2.txt
+
+The original V1 configuration and instructions are preserved
+for historical pilot reproducibility.
+
+Schema V2 translation evaluation includes:
+
+- instruction
+- source_text
+- source_language
+- target_language
+
+The evaluator distinguishes the instruction language from
+the requested translation output language.
+
+Protocol V2 also includes dedicated mathematics and coding
+evaluation guidelines.
+
+The original 100-point rubric and normalized score format
+remain unchanged.
+
+Schema V2 prompts require evaluation protocol v2.
+Legacy pilot prompts remain compatible with both protocols.
+
+CLI preflight checks reject incompatible evaluation payloads
+before API execution.
+
+Scoring records retain their evaluation protocol version.
+Scores from different protocols must not be pooled without
+an explicitly justified comparison procedure.
+
+Blind evaluation continues to exclude candidate model
+identity, token counts, cost and latency from the structured
+evaluation payload.
+
+Automated judge scores remain provisional. Independent
+evaluation, native-speaker review and mathematical or code
+execution verification remain necessary where applicable.
+
+Protocol compatibility does not establish judge accuracy.

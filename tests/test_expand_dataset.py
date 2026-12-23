@@ -490,3 +490,305 @@ def test_incorrect_allocation_size(allocation):
 
     with pytest.raises(ValueError, match="Incorrect allocation size"):
         validate_allocation(allocation, config)
+
+
+
+@pytest.fixture
+def translation_intent(intent, allocation):
+    intent["task"] = "translate"
+    allocation[0]["task"] = "translate"
+    intent["target_language"] = "hi"
+
+    instructions = {
+        "en_english": "Translate into Hindi:",
+        "te_native": "హిందీలోకి అనువదించండి:",
+        "te_romanized": "Hindiloki anuvadinchandi:",
+        "te_codemixed": "Hindi loki translate cheyandi:",
+        "ta_native": "இந்தியில் மொழிபெயர்க்கவும்:",
+        "ta_romanized": "Hindiyil mozhypeyarkkavum:",
+        "ta_codemixed": "Hindi la translate pannunga:",
+        "hi_native": "हिंदी में अनुवाद करें:",
+        "hi_romanized": "Hindi mein anuvaad karein:",
+        "hi_codemixed": "Hindi mein translate karein:",
+    }
+
+    for key, variant in intent["variants"].items():
+        instruction = instructions[key]
+        source = "Knowledge is power."
+
+        variant.update({
+            "instruction": instruction,
+            "source_text": source,
+            "source_language": "en",
+            "target_language": "hi",
+            "text": instruction + "\n\n" + source,
+            "reference": "ज्ञान ही शक्ति है।",
+            "reference_type": "translation",
+        })
+
+    return intent
+
+
+def test_valid_translation_expansion(
+    translation_intent, allocation
+):
+    records = expand_intents(
+        [translation_intent], allocation
+    )
+
+    assert len(records) == 10
+
+    for row in records:
+        assert row["schema_version"] == 2
+        assert row["task"] == "translate"
+        assert row["source_text"] == "Knowledge is power."
+        assert row["source_language"] == "en"
+        assert row["target_language"] == "hi"
+        assert row["reference"] == "ज्ञान ही शक्ति है।"
+        assert row["reference_type"] == "translation"
+        assert row["text"] == (
+            row["instruction"] + "\n\n" + row["source_text"]
+        )
+
+
+@pytest.mark.parametrize(
+    "field",
+    [
+        "instruction",
+        "source_text",
+        "source_language",
+        "target_language",
+    ],
+)
+def test_translation_missing_metadata(
+    translation_intent, allocation, field
+):
+    del translation_intent["variants"]["te_native"][field]
+
+    with pytest.raises(ValueError):
+        expand_intents([translation_intent], allocation)
+
+
+@pytest.mark.parametrize(
+    "field,value",
+    [
+        ("source_text", "Education is important."),
+        ("source_language", "ta"),
+        ("reference", "शिक्षा महत्वपूर्ण है।"),
+    ],
+)
+def test_expansion_translation_consistency(
+    translation_intent, allocation, field, value
+):
+    variant = translation_intent["variants"]["te_native"]
+    variant[field] = value
+
+    variant["text"] = (
+        variant["instruction"] + "\n\n" + variant["source_text"]
+    )
+
+    with pytest.raises(ValueError, match=field):
+        expand_intents([translation_intent], allocation)
+
+
+def test_translation_dataset_publication(
+    translation_intent, allocation, tmp_path
+):
+    records = expand_intents(
+        [translation_intent], allocation
+    )
+
+    output = tmp_path / "translation.jsonl"
+
+    assert write_validated_dataset(records, output) == 10
+    assert output.exists()
+
+    saved = [
+        json.loads(line)
+        for line in output.read_text(
+            encoding="utf-8"
+        ).splitlines()
+    ]
+
+    assert saved == records
+
+
+
+def test_dataset_manifest_integration(
+    intent, allocation, tmp_path
+):
+    import hashlib
+    from src.expand_dataset import write_dataset_with_manifest
+
+    records = expand_intents([intent], allocation)
+
+    config = {
+        "dataset_name": "synthetic_test_v2",
+        "seed": 42,
+        "target_intents": 60,
+        "target_prompts": 600,
+    }
+
+    output = tmp_path / "dataset.jsonl"
+
+    count, manifest_path = write_dataset_with_manifest(
+        records, output, config
+    )
+
+    assert count == 10
+    assert output.exists()
+    assert manifest_path.exists()
+
+    manifest = json.loads(
+        manifest_path.read_text(encoding="utf-8")
+    )
+
+    assert manifest["schema_versions"] == [2]
+    assert manifest["intent_count"] == 1
+    assert manifest["prompt_count"] == 10
+    assert manifest["split_seed"] == 42
+
+    assert manifest["dataset_sha256"] == (
+        hashlib.sha256(output.read_bytes()).hexdigest()
+    )
+
+
+def test_dataset_manifest_existing_file_protected(
+    intent, allocation, tmp_path
+):
+    from src.expand_dataset import write_dataset_with_manifest
+
+    records = expand_intents([intent], allocation)
+    output = tmp_path / "dataset.jsonl"
+    manifest_path = output.with_suffix(".manifest.json")
+
+    manifest_path.write_text(
+        "original manifest", encoding="utf-8"
+    )
+
+    with pytest.raises(FileExistsError):
+        write_dataset_with_manifest(records, output, {})
+
+    assert not output.exists()
+
+    assert manifest_path.read_text(
+        encoding="utf-8"
+    ) == "original manifest"
+
+
+def test_dataset_manifest_failure_rolls_back(
+    intent, allocation, tmp_path, monkeypatch
+):
+    import src.expand_dataset as module
+
+    records = expand_intents([intent], allocation)
+
+    config = {
+        "dataset_name": "synthetic_test_v2",
+        "seed": 42,
+        "target_intents": 60,
+        "target_prompts": 600,
+    }
+
+    def fail_manifest(*args, **kwargs):
+        raise OSError("Simulated manifest failure")
+
+    monkeypatch.setattr(
+        module, "write_manifest", fail_manifest
+    )
+
+    output = tmp_path / "dataset.jsonl"
+
+    with pytest.raises(OSError):
+        module.write_dataset_with_manifest(
+            records, output, config
+        )
+
+    assert not output.exists()
+    assert not output.with_suffix(".manifest.json").exists()
+    assert list(tmp_path.iterdir()) == []
+
+
+
+def test_cli_dataset_manifest_publication(
+    intent, tmp_path
+):
+    import hashlib
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+
+    allocation_path = (
+        root / "data" / "prompts" / "intent_allocation.json"
+    )
+
+    config_path = (
+        root / "configs" / "dataset_expansion.json"
+    )
+
+    allocation = json.loads(
+        allocation_path.read_text(encoding="utf-8")
+    )
+
+    assigned = next(
+        row for row in allocation
+        if row["intent_id"] == intent["intent_id"]
+    )
+
+    assert assigned["task"] == intent["task"]
+
+    input_path = tmp_path / "intents.json"
+
+    input_path.write_text(
+        json.dumps([intent], ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    output = tmp_path / "dataset.jsonl"
+
+    result = subprocess.run(
+        [
+            sys.executable,
+            "-m", "src.expand_dataset",
+            "--intents", str(input_path),
+            "--allocation", str(allocation_path),
+            "--config", str(config_path),
+            "--output", str(output),
+            "--generator-model", "synthetic-test-model",
+            "--generator-version", "test-version",
+            "--generation-date", "2026-01-01",
+            "--generation-prompt-version", "test-v1",
+        ],
+        cwd=root,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        timeout=30,
+    )
+
+    assert result.returncode == 0, result.stderr
+    assert "Manifest published:" in result.stdout
+    assert output.exists()
+
+    manifest_path = output.with_suffix(".manifest.json")
+
+    assert manifest_path.exists()
+
+    manifest = json.loads(
+        manifest_path.read_text(encoding="utf-8")
+    )
+
+    assert manifest["prompt_count"] == 10
+    assert manifest["intent_count"] == 1
+    assert manifest["schema_versions"] == [2]
+    assert manifest["target_prompts"] == 600
+    assert manifest["generator_model"] == "synthetic-test-model"
+    assert manifest["generator_version"] == "test-version"
+    assert manifest["generation_date"] == "2026-01-01"
+    assert manifest["generation_prompt_version"] == "test-v1"
+
+    assert manifest["dataset_sha256"] == (
+        hashlib.sha256(output.read_bytes()).hexdigest()
+    )

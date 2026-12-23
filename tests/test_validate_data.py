@@ -8,14 +8,15 @@ import validate_data as v  # noqa: E402
 PILOT = Path(__file__).resolve().parents[1] / "data" / "prompts" / "pilot.jsonl"
 
 GOOD = {
-    "intent_id": "INT001", "prompt_id": "INT001_te_romanized", "language": "te",
+    'schema_version': 2,
+    "intent_id": "INT901", "prompt_id": "INT901_te_romanized", "language": "te",
     "form": "romanized", "task": "factual", "difficulty": "easy",
     "text": "Bharatadesha rajadhani edi?", "reference": "New Delhi",
     "reference_type": "short_answer", "provenance": "machine",
-    "review_status": "unreviewed", "source_prompt_id": "INT001_en_english",
+    "review_status": "unreviewed", "source_prompt_id": "INT901_en_english",
     "transliteration_tool": None, "source_license": None, "split": "train",
 }
-EN = dict(GOOD, prompt_id="INT001_en_english", language="en", form="english",
+EN = dict(GOOD, prompt_id="INT901_en_english", language="en", form="english",
           text="What is the capital of India?", source_prompt_id=None)
 
 
@@ -49,7 +50,7 @@ def test_duplicate_id_fails(tmp_path):
 
 
 def test_mislabeled_native_form_fails(tmp_path):
-    bad = dict(GOOD, prompt_id="INT001_te_native", form="native")
+    bad = dict(GOOD, prompt_id="INT901_te_native", form="native")
     assert any("native" in e for e in run(tmp_path, [bad, EN]))
 
 
@@ -90,11 +91,11 @@ def test_empty_dataset_fails(tmp_path):
     assert "Dataset contains no valid records" in errors
 
 def test_source_must_be_same_intent_english(tmp_path):
-    bad = dict(GOOD, source_prompt_id="INT002_en_english")
+    bad = dict(GOOD, source_prompt_id="INT902_en_english")
     other = dict(
         EN,
-        intent_id="INT002",
-        prompt_id="INT002_en_english",
+        intent_id="INT902",
+        prompt_id="INT902_en_english",
         text="Name the largest planet.",
         reference="Jupiter",
     )
@@ -135,15 +136,91 @@ def test_external_dataset_with_license_passes(tmp_path):
 
 
 def test_native_requires_script_letter(tmp_path):
-    bad = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C67))
+    bad = dict(GOOD, prompt_id='INT901_te_native', form='native', text=chr(0x0C67))
     assert any('native' in e for e in run(tmp_path, [bad, EN]))
 
 
 def test_native_rejects_other_indic_script(tmp_path):
-    bad = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C05)+chr(0x0905))
+    bad = dict(GOOD, prompt_id='INT901_te_native', form='native', text=chr(0x0C05)+chr(0x0905))
     assert any('native' in e for e in run(tmp_path, [bad, EN]))
 
 
 def test_native_allows_technical_term(tmp_path):
-    good = dict(GOOD, prompt_id='INT001_te_native', form='native', text=chr(0x0C05)+chr(32)+'Python')
+    good = dict(GOOD, prompt_id='INT901_te_native', form='native', text=chr(0x0C05)+chr(32)+'Python')
     assert run(tmp_path, [good, EN]) == []
+
+
+
+def test_validator_normalized_duplicates(tmp_path):
+    pairs = [
+        ("Caf\u00e9", "Cafe\u0301"),
+        ("Hello", "Hel\u200blo"),
+        ("Hello", "Hel\ufefflo"),
+        ("Hello", "Hel\u2060lo"),
+        ("Stra\u00dfe", "STRASSE"),
+        ("Hello", "  hello  "),
+    ]
+
+    for first, second in pairs:
+        a = dict(EN, text=first)
+
+        b = dict(
+            EN,
+            intent_id="INT904",
+            prompt_id="INT904_en_english",
+            text=second,
+        )
+
+        errors = run(tmp_path, [a, b])
+
+        assert any(
+            "duplicate text" in error
+            for error in errors
+        ), (first, second, errors)
+
+
+def test_validator_preserves_joiners(tmp_path):
+    for joiner in ("\u200c", "\u200d"):
+        a = dict(EN, text="Hello")
+
+        b = dict(
+            EN,
+            intent_id="INT904",
+            prompt_id="INT904_en_english",
+            text="Hel" + joiner + "lo",
+        )
+
+        assert run(tmp_path, [a, b]) == []
+
+
+
+def test_latin_accented_letters_accepted(tmp_path):
+    for text in (
+        "Caf\u00e9",
+        "Cafe\u0301",
+        "Ma\u00f1ana",
+        "M\u00fcnchen",
+        "Namask\u0101ram",
+    ):
+        assert run(tmp_path, [dict(EN, text=text)]) == []
+
+
+def test_non_latin_letters_rejected(tmp_path):
+    for letter in (
+        "\u0c05",
+        "\u0b85",
+        "\u0905",
+        "\u4e2d",
+        "\u0416",
+        "\u03a9",
+        "\u0627",
+    ):
+        errors = run(
+            tmp_path,
+            [dict(EN, text="Hello " + letter)],
+        )
+
+        assert any(
+            "Latin script only" in error
+            for error in errors
+        )

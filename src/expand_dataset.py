@@ -2,7 +2,8 @@ import argparse
 import json
 import os
 import tempfile
-import unicodedata
+from src.dataset_manifest import build_manifest, write_manifest
+from src.text_normalization import normalize_text
 
 from collections import Counter
 from pathlib import Path
@@ -26,15 +27,6 @@ TRANSLATION_TASKS = {"translate"}
 TARGET_LANGUAGES = {"en", "te", "ta", "hi"}
 
 VALID_SPLITS = {"train", "val", "test"}
-
-
-def normalize_text(text):
-    text = unicodedata.normalize("NFC", text)
-
-    for char in ("\u200b", "\ufeff", "\u2060"):
-        text = text.replace(char, "")
-
-    return text.strip().casefold()
 
 
 def require_fields(record, fields, label):
@@ -191,6 +183,12 @@ def expand_intents(
                     f"Invalid translation target: {iid}"
                 )
 
+        if is_translation:
+            for key, variant in sorted(variants.items()):
+                require_fields(variant, {'target_language'}, f'{iid}_{key}') if not isinstance(variant, dict) else None
+                if variant.get('target_language') != target:
+                    raise ValueError(f'Translation target mismatch: {iid}_{key}')
+
         for key, variant in sorted(variants.items()):
             require_fields(
                 variant,
@@ -198,15 +196,14 @@ def expand_intents(
                 f"{iid}_{key}",
             )
 
-            if is_translation:
-                if variant.get("target_language") != target:
-                    raise ValueError(
-                        f"Translation target mismatch: {iid}_{key}"
-                    )
-
             language, form = key.split("_", 1)
 
             record = PromptRecord(
+                schema_version=2,
+                instruction=variant.get('instruction'),
+                source_text=variant.get('source_text'),
+                source_language=variant.get('source_language'),
+                target_language=variant.get('target_language'),
                 intent_id=iid,
                 prompt_id=f"{iid}_{key}",
                 language=language,
@@ -228,6 +225,13 @@ def expand_intents(
             )
 
             records.append(record.model_dump())
+
+        if is_translation:
+            group = records[-len(variants):]
+            first = group[0]
+            for field in ('source_text', 'source_language', 'target_language', 'reference'):
+                if any(row[field] != first[field] for row in group[1:]):
+                    raise ValueError(f'{iid}: inconsistent translation {field} across variants')
 
     if require_complete and seen != set(allocation_map):
         raise ValueError("Incomplete intent dataset")
@@ -342,6 +346,23 @@ def write_validated_dataset(records, output):
             temporary_path.unlink(missing_ok=True)
 
 
+def write_dataset_with_manifest(records, output, config, *, generator_model=None, generator_version=None, generation_date=None, generation_prompt_version=None):
+    output = Path(output)
+    manifest_output = output.with_suffix('.manifest.json')
+    if output.exists():
+        raise FileExistsError(f'Dataset already exists: {output}')
+    if manifest_output.exists():
+        raise FileExistsError(f'Manifest already exists: {manifest_output}')
+    count = write_validated_dataset(records, output)
+    try:
+        manifest = build_manifest(output, config, generator_model=generator_model, generator_version=generator_version, generation_date=generation_date, generation_prompt_version=generation_prompt_version)
+        write_manifest(manifest, manifest_output)
+    except Exception:
+        output.unlink(missing_ok=True)
+        raise
+    return count, manifest_output
+
+
 def load_json(path):
     return json.loads(
         Path(path).read_text(encoding="utf-8")
@@ -368,6 +389,11 @@ def main():
         action="store_true",
     )
 
+    parser.add_argument('--generator-model')
+    parser.add_argument('--generator-version')
+    parser.add_argument('--generation-date')
+    parser.add_argument('--generation-prompt-version')
+
     args = parser.parse_args()
 
     intents = load_json(args.intents)
@@ -381,10 +407,16 @@ def main():
         require_complete=args.require_complete,
     )
 
-    count = write_validated_dataset(
+    count, manifest_path = write_dataset_with_manifest(
         records,
         args.output,
+        config,
+        generator_model=args.generator_model,
+        generator_version=args.generator_version,
+        generation_date=args.generation_date,
+        generation_prompt_version=args.generation_prompt_version,
     )
+    print('Manifest published:', manifest_path)
 
     stats = dataset_statistics(records)
 

@@ -127,8 +127,12 @@ def normalize_scores(output):
     }
 
 
-def build_evaluation_data(prompt, result):
-    return {
+
+def build_evaluation_data(prompt, result, protocol_version="v1"):
+    if protocol_version not in {"v1", "v2"}:
+        raise ValueError("Unsupported evaluation protocol")
+
+    data = {
         "user_prompt": prompt["text"],
         "task": prompt["task"],
         "input_language": prompt["language"],
@@ -138,9 +142,43 @@ def build_evaluation_data(prompt, result):
         "candidate_response": result["raw_output"],
     }
 
+    if prompt.get("schema_version") == 2:
+        if protocol_version != "v2":
+            raise ValueError(
+                "Schema V2 requires evaluation protocol v2"
+            )
+
+        if prompt["task"] == "translate":
+            fields = (
+                "instruction",
+                "source_text",
+                "source_language",
+                "target_language",
+            )
+
+            for field in fields:
+                value = prompt.get(field)
+
+                if not isinstance(value, str) or not value.strip():
+                    raise ValueError(
+                        f"Invalid translation metadata: {field}"
+                    )
+
+                data[field] = value
+
+            for field in ("source_language", "target_language"):
+                if data[field] not in {"en", "te", "ta", "hi"}:
+                    raise ValueError(
+                        f"Unsupported translation language: {field}"
+                    )
+
+    return data
+
 
 def evaluate_response(client, config, instructions, prompt, result):
-    evaluation_data = build_evaluation_data(prompt, result)
+    evaluation_data = build_evaluation_data(
+        prompt, result, config.get('scoring_prompt_version', 'v1')
+    )
 
     response = client.models.generate_content(
         model=config["model_id"],
@@ -236,6 +274,15 @@ def main():
 
     if not prompts or not results:
         raise SystemExit("Prompt and result files must not be empty")
+
+    protocol = config['scoring_prompt_version']
+    if protocol not in ('v1', 'v2'):
+        raise SystemExit('Unsupported evaluation protocol')
+    for prompt in prompts:
+        try:
+            build_evaluation_data(prompt, {'raw_output': 'Preflight'}, protocol)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise SystemExit(f'Evaluation preflight failed: {exc}') from exc
 
     prompt_index = {}
 

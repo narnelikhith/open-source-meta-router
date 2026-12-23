@@ -4,9 +4,14 @@ Usage: python src/validate_data.py data/prompts/pilot.jsonl [--full-matrix]
 Exit code 0 = valid, 1 = errors found.
 """
 import argparse
+import unicodedata
+from src.text_normalization import normalize_text
 import json
 import re
 import sys
+import hashlib
+from functools import lru_cache
+from pathlib import Path
 from collections import defaultdict
 from typing import Literal, Optional
 
@@ -19,8 +24,89 @@ ID_RE = re.compile(r"^INT\d{3,}_(te|ta|hi|en)_(native|romanized|codemixed|englis
 EXPECTED_MATRIX = {("en", "english")} | {(l, f) for l in ("te", "ta", "hi") for f in ("native", "romanized", "codemixed")}
 
 
+PILOT_SHA256 = (
+    "d8577045ef97f5bbfbc00fba6f6432d41"
+    "cb3a5acfeb67ab50f8d3e8015e05548"
+)
+
+
+def canonical_record(record):
+    return json.dumps(
+        record,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+        allow_nan=False,
+    )
+
+
+@lru_cache(maxsize=1)
+def frozen_legacy_records():
+    path = (
+        Path(__file__).resolve().parents[1]
+        / "data" / "prompts" / "pilot.jsonl"
+    )
+
+    raw = path.read_bytes().replace(b"\r\n", b"\n")
+
+    if hashlib.sha256(raw).hexdigest() != PILOT_SHA256:
+        raise ValueError("Original legacy pilot fingerprint mismatch")
+
+    records = [
+        json.loads(line)
+        for line in raw.decode("utf-8").splitlines()
+    ]
+
+    if len(records) != 50:
+        raise ValueError("Invalid legacy pilot record count")
+
+    return frozenset(
+        canonical_record(row) for row in records
+    )
+
+
+
 class PromptRecord(BaseModel):
     model_config = ConfigDict(extra="forbid")
+
+    schema_version: Optional[int] = None
+    instruction: Optional[str] = None
+    source_text: Optional[str] = None
+    source_language: Optional[Literal["te", "ta", "hi", "en"]] = None
+    target_language: Optional[Literal["te", "ta", "hi", "en"]] = None
+
+
+    @model_validator(mode="before")
+    @classmethod
+    def check_schema_version(cls, data):
+        if not isinstance(data, dict):
+            return data
+
+        if "schema_version" not in data:
+            legacy_ids = {
+                f"INT{i:03d}" for i in range(1, 6)
+            }
+
+            if data.get("intent_id") not in legacy_ids:
+                raise ValueError(
+                    "schema_version is required for new records"
+                )
+
+            if canonical_record(data) not in frozen_legacy_records():
+                raise ValueError(
+                    "Modified or unauthorized legacy record"
+                )
+
+        elif (
+            type(data["schema_version"]) is not int
+            or data["schema_version"] != 2
+        ):
+            raise ValueError("schema_version must be integer 2")
+
+        elif data.get('intent_id') in {f'INT{i:03d}' for i in range(1, 6)}:
+            raise ValueError('Pilot intent IDs are reserved for original legacy records')
+
+        return data
 
     intent_id: str
     prompt_id: str
@@ -61,10 +147,29 @@ class PromptRecord(BaseModel):
             errs.append("native_reviewed prompts must use provenance human or machine_human_edited")
         if self.provenance == "external_dataset" and (not self.source_license or not self.source_license.strip()):
             errs.append("source_license is required for external_dataset provenance")
+        errs += translation_errors(self)
         errs += script_errors(self)
         if errs:
             raise ValueError("; ".join(errs))
         return self
+
+
+def translation_errors(r):
+    errs = []
+    fields = ('instruction', 'source_text', 'source_language', 'target_language')
+    if r.schema_version == 2 and r.task == 'translate':
+        for field in fields:
+            value = getattr(r, field)
+            if value is None or not value.strip():
+                errs.append(field + ' is required and must not be blank')
+        if r.instruction is not None and r.source_text is not None:
+            if r.text != r.instruction + '\n\n' + r.source_text:
+                errs.append('text must equal instruction followed by two newlines and source_text')
+        if r.reference_type != 'translation':
+            errs.append('reference_type must be translation')
+    elif any(getattr(r, field) is not None for field in fields):
+        errs.append('translation metadata is only allowed for schema version 2 translation records')
+    return errs
 
 
 def count_script(text, lang):
@@ -74,18 +179,19 @@ def count_script(text, lang):
 
 def script_errors(r):
     errs = []
-    non_ascii_letters = [c for c in r.text if ord(c) > 127 and c.isalpha()]
+    text = r.instruction if r.schema_version == 2 and r.task == "translate" and r.instruction is not None else r.text
+    non_latin_letters = [c for c in text if c.isalpha() and 'LATIN' not in unicodedata.name(c, '')]
     if r.form == "native":
-        n = count_script(r.text, r.language)
+        n = count_script(text, r.language)
         if n == 0:
             errs.append(f"native text has no {r.language} script characters")
-        if any(count_script(r.text, lang) > 0 for lang in SCRIPT_RANGES if lang != r.language):
+        if any(count_script(text, lang) > 0 for lang in SCRIPT_RANGES if lang != r.language):
             errs.append("native text contains letters from another supported Indic script")
-        latin_words = re.findall(r"[A-Za-z]{3,}", r.text)
+        latin_words = re.findall(r"[A-Za-z]{3,}", text)
         if len(latin_words) > 3:
             errs.append("native text contains many Latin words")
     elif r.form in ("romanized", "codemixed", "english"):
-        if non_ascii_letters:
+        if non_latin_letters:
             errs.append(f"{r.form} text must be Latin script only")
     return errs
 
@@ -129,9 +235,17 @@ def validate(path, full_matrix=False):
     by_intent = defaultdict(list)
     for n, r in records:
         by_intent[r.intent_id].append(r)
+    for intent_id, variants in by_intent.items():
+        translations = [r for r in variants if r.schema_version == 2 and r.task == 'translate']
+        if translations:
+            first = translations[0]
+            for field in ('source_text', 'source_language', 'target_language', 'reference'):
+                if any(getattr(r, field) != getattr(first, field) for r in translations[1:]):
+                    errors.append(f'{intent_id}: inconsistent translation {field} across variants')
+
     texts = defaultdict(list)
     for n, r in records:
-        texts[(r.language, r.form, r.text.strip().lower())].append(r.prompt_id)
+        texts[(r.language, r.form, normalize_text(r.text))].append(r.prompt_id)
         if r.source_prompt_id:
             if r.source_prompt_id not in seen:
                 errors.append(f"line {n}: source_prompt_id {r.source_prompt_id} not found")

@@ -1,0 +1,98 @@
+{
+  "intent_id": "INT030",
+  "task": "translate",
+  "difficulty": "easy",
+  "variants": {
+    "en_english": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "te_native": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "te_romanized": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "te_codemixed": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "ta_native": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "ta_romanized": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "ta_codemixed": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "hi_native": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "hi_romanized": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    },
+    "hi_codemixed": {
+      "text": "",
+      "reference": "",
+      "reference_type": "translation",
+      "instruction": "",
+      "source_text": "",
+      "source_language": "en",
+      "target_language": "hi"
+    }
+  },
+  "target_language": "hi"
+}
