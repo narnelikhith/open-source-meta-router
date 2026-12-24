@@ -1,0 +1,51 @@
+{
+  "manifest_version": 1,
+  "dataset_version": "multilingual_expanded_v1",
+  "dataset_file": "multilingual_expanded_v1.jsonl",
+  "schema_versions": [
+    2
+  ],
+  "generator_model": null,
+  "generator_version": null,
+  "generation_date": null,
+  "generation_prompt_version": "ds05-v1",
+  "manifest_created_at": "2026-12-24T18:27:46.351252+00:00",
+  "split_seed": 42,
+  "intent_count": 60,
+  "prompt_count": 600,
+  "target_intents": 60,
+  "target_prompts": 600,
+  "language_counts": {
+    "en": 60,
+    "hi": 180,
+    "ta": 180,
+    "te": 180
+  },
+  "task_counts": {
+    "chat": 80,
+    "factual": 80,
+    "summarize": 80,
+    "translate": 80,
+    "reasoning": 80,
+    "math": 100,
+    "coding": 100
+  },
+  "form_counts": {
+    "english": 60,
+    "codemixed": 180,
+    "native": 180,
+    "romanized": 180
+  },
+  "split_counts": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "provenance_counts": {
+    "machine": 600
+  },
+  "review_status_counts": {
+    "unreviewed": 600
+  },
+  "dataset_sha256": "37c85738b72e05b61b8061adbea4c2234b0c5787e38d5ca29d56b7ed159875cc"
+}
