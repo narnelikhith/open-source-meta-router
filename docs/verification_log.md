@@ -252,3 +252,16 @@ Final automated verification:
 
 - V2 judge tests: 30 passed.
 - Complete regression suite: 563 passed.
+
+## DS05 - Expanded Dataset Generation
+
+- Dataset: multilingual_expanded_v1.jsonl
+- Structural validation: 600 records passed
+- Independent intents: 60
+- Cross-split lexical audit: 83700 pairs, zero findings
+- Coding reference tests: 50 passed
+- Project regression tests: 563 passed in 13.37 seconds
+- Dataset commit: 0c8661c
+- Manifest integrity and batch equivalence: PASS
+- Status: structurally validated; linguistic and semantic review pending DS06
+- Detailed report: docs/dataset_generation_results.md
