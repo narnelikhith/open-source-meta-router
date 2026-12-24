@@ -1,0 +1,45 @@
+{
+  "manifest_version": 1,
+  "dataset_version": "multilingual_expanded_v1",
+  "dataset_file": "coding_batch_v1.jsonl",
+  "schema_versions": [
+    2
+  ],
+  "generator_model": "GPT-6.2",
+  "generator_version": null,
+  "generation_date": "2026-12-24",
+  "generation_prompt_version": "ds05-v1",
+  "manifest_created_at": "2026-12-24T18:21:59.932297+00:00",
+  "split_seed": 42,
+  "intent_count": 10,
+  "prompt_count": 100,
+  "target_intents": 60,
+  "target_prompts": 600,
+  "language_counts": {
+    "en": 10,
+    "hi": 30,
+    "ta": 30,
+    "te": 30
+  },
+  "task_counts": {
+    "coding": 100
+  },
+  "form_counts": {
+    "english": 10,
+    "codemixed": 30,
+    "native": 30,
+    "romanized": 30
+  },
+  "split_counts": {
+    "train": 60,
+    "val": 20,
+    "test": 20
+  },
+  "provenance_counts": {
+    "machine": 100
+  },
+  "review_status_counts": {
+    "unreviewed": 100
+  },
+  "dataset_sha256": "a448aa1654e38f518303cbcdee61ad6ba16d1aa00b363b168b392607763d265d"
+}

@@ -1,0 +1,510 @@
+[
+  {
+    "intent_id": "INT056",
+    "function_name": "is_even",
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          -4
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          -7
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "intent_id": "INT057",
+    "function_name": "reverse_string",
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          "123"
+        ],
+        "expected": "321"
+      },
+      {
+        "args": [
+          "a b"
+        ],
+        "expected": "b a"
+      }
+    ]
+  },
+  {
+    "intent_id": "INT058",
+    "function_name": "find_max",
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            5,
+            3
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            -8,
+            -2,
+            -5
+          ]
+        ],
+        "expected": -2
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            4,
+            9,
+            9
+          ]
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "intent_id": "INT059",
+    "function_name": "binary_search",
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          5
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5
+          ],
+          2
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [],
+          4
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            8
+          ],
+          8
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            -2,
+            0,
+            9
+          ],
+          9
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "intent_id": "INT060",
+    "function_name": "is_prime",
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          29
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          49
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          -5
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "intent_id": "INT061",
+    "function_name": "char_frequency",
+    "tests": [
+      {
+        "args": [
+          "aba"
+        ],
+        "expected": {
+          "a": 2,
+          "b": 1
+        }
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": {}
+      },
+      {
+        "args": [
+          "Aa"
+        ],
+        "expected": {
+          "A": 1,
+          "a": 1
+        }
+      },
+      {
+        "args": [
+          "a a"
+        ],
+        "expected": {
+          "a": 2,
+          " ": 1
+        }
+      },
+      {
+        "args": [
+          "111"
+        ],
+        "expected": {
+          "1": 3
+        }
+      }
+    ]
+  },
+  {
+    "intent_id": "INT062",
+    "function_name": "remove_duplicates",
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        "expected": [
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "intent_id": "INT063",
+    "function_name": "is_balanced",
+    "tests": [
+      {
+        "args": [
+          "([]{})"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "([)]"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "("
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "]"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "intent_id": "INT064",
+    "function_name": "merge_intervals",
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              8,
+              10
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            6
+          ],
+          [
+            8,
+            10
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              7
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              10
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "intent_id": "INT065",
+    "function_name": "longest_unique_substring",
+    "tests": [
+      {
+        "args": [
+          "abcabcbb"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "bbbbb"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "pwwkew"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "abba"
+        ],
+        "expected": 2
+      }
+    ]
+  }
+]
