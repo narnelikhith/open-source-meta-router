@@ -1,0 +1,173 @@
+
+[
+  {
+    "intent_id": "INT046",
+    "task": "math",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {"text": "Calculate 48 + 36 - 19.", "reference": "65", "reference_type": "exact"},
+      "te_native": {"text": "48 + 36 - 19 విలువను లెక్కించండి.", "reference": "65", "reference_type": "exact"},
+      "te_romanized": {"text": "48 + 36 - 19 viluvanu lekkinchandi.", "reference": "65", "reference_type": "exact"},
+      "te_codemixed": {"text": "48 + 36 - 19 expression value ni calculate cheyandi.", "reference": "65", "reference_type": "exact"},
+      "ta_native": {"text": "48 + 36 - 19 இன் மதிப்பைக் கணக்கிடுங்கள்.", "reference": "65", "reference_type": "exact"},
+      "ta_romanized": {"text": "48 + 36 - 19 in madhippai kanakkidungal.", "reference": "65", "reference_type": "exact"},
+      "ta_codemixed": {"text": "48 + 36 - 19 expression oda value ai calculate pannunga.", "reference": "65", "reference_type": "exact"},
+      "hi_native": {"text": "48 + 36 - 19 का मान ज्ञात कीजिए।", "reference": "65", "reference_type": "exact"},
+      "hi_romanized": {"text": "48 + 36 - 19 ka maan gyaat kijiye.", "reference": "65", "reference_type": "exact"},
+      "hi_codemixed": {"text": "48 + 36 - 19 expression ki value calculate kijiye.", "reference": "65", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT047",
+    "task": "math",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {"text": "A shirt costs 1200 rupees. A discount of 15 percent is applied. What is the final price in rupees?", "reference": "1020", "reference_type": "exact"},
+      "te_native": {"text": "ఒక చొక్కా ధర 1200 రూపాయలు. దానిపై 15 శాతం తగ్గింపు ఇచ్చారు. చివరి ధర ఎన్ని రూపాయలు?", "reference": "1020", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka chokka dhara 1200 roopaayalu. Daanipai 15 saatham thaggimpu ichchaaru. Chivari dhara enni roopaayalu?", "reference": "1020", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka shirt price 1200 rupees. Daanipai 15 percent discount ichchaaru. Final price rupees lo entha?", "reference": "1020", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு சட்டையின் விலை 1200 ரூபாய். அதற்கு 15 சதவீதத் தள்ளுபடி வழங்கப்படுகிறது. இறுதி விலை எத்தனை ரூபாய்?", "reference": "1020", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru sattaiyin vilai 1200 roobaai. Adharku 15 sadhaveedha thallubadi vazhangappadugiradhu. Irudhi vilai ethanai roobaai?", "reference": "1020", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru shirt oda price 1200 rupees. Adharku 15 percent discount kudukkiraanga. Final price rupees la evvalavu?", "reference": "1020", "reference_type": "exact"},
+      "hi_native": {"text": "एक कमीज की कीमत 1200 रुपये है। उस पर 15 प्रतिशत की छूट दी जाती है। अंतिम कीमत कितने रुपये होगी?", "reference": "1020", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek kameez ki keemat 1200 rupaye hai. Us par 15 pratishat ki chhoot di jaati hai. Antim keemat kitne rupaye hogi?", "reference": "1020", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek shirt ki price 1200 rupees hai. Us par 15 percent discount diya jaata hai. Final price rupees mein kitni hogi?", "reference": "1020", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT048",
+    "task": "math",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {"text": "The ratio of red balls to blue balls in a bag is 3:5. There are 64 balls in total, all red or blue. How many are red?", "reference": "24", "reference_type": "exact"},
+      "te_native": {"text": "ఒక సంచిలో ఎరుపు బంతులకు నీలం బంతులకు మధ్య నిష్పత్తి 3:5. మొత్తం 64 బంతులు ఉన్నాయి. అవన్నీ ఎరుపు లేదా నీలం రంగులో ఉన్నాయి. ఎరుపు బంతులు ఎన్ని?", "reference": "24", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka sanchilo erupu banthulaku neelam banthulaku madhya nishpaththi 3:5. Moththam 64 banthulu unnaayi. Avannee erupu ledaa neelam rangulo unnaayi. Erupu banthulu enni?", "reference": "24", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka bag lo red balls ki blue balls ki ratio 3:5. Total 64 balls unnaayi, avannee red ledaa blue. Red balls enni?", "reference": "24", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு பையில் சிவப்புப் பந்துகளுக்கும் நீலப் பந்துகளுக்கும் உள்ள விகிதம் 3:5. மொத்தம் 64 பந்துகள் உள்ளன. அவை அனைத்தும் சிவப்பு அல்லது நீல நிறத்தில் உள்ளன. சிவப்புப் பந்துகள் எத்தனை?", "reference": "24", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru paiyil sivappu pandhugalukkum neela pandhugalukkum ulla vigidham 3:5. Moththam 64 pandhugal ullana. Avai anaiththum sivappu alladhu neela nirathil ullana. Sivappu pandhugal ethanai?", "reference": "24", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru bag la red balls kum blue balls kum ratio 3:5. Total 64 balls irukku, ellaame red alladhu blue. Red balls ethanai?", "reference": "24", "reference_type": "exact"},
+      "hi_native": {"text": "एक थैले में लाल और नीली गेंदों का अनुपात 3:5 है। कुल 64 गेंदें हैं और सभी लाल या नीली हैं। लाल गेंदों की संख्या कितनी है?", "reference": "24", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek thaile mein laal aur neeli gendon ka anupaat 3:5 hai. Kul 64 gendein hain aur sabhi laal ya neeli hain. Laal gendon ki sankhya kitni hai?", "reference": "24", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek bag mein red balls aur blue balls ka ratio 3:5 hai. Total 64 balls hain aur sabhi red ya blue hain. Red balls kitni hain?", "reference": "24", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT049",
+    "task": "math",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {"text": "Solve the equation 3(2x - 5) + 4 = 25 for x.", "reference": "6", "reference_type": "exact"},
+      "te_native": {"text": "3(2x - 5) + 4 = 25 సమీకరణాన్ని పరిష్కరించి x విలువను కనుగొనండి.", "reference": "6", "reference_type": "exact"},
+      "te_romanized": {"text": "3(2x - 5) + 4 = 25 sameekaranaanni parishkarinchi x viluvanu kanugonandi.", "reference": "6", "reference_type": "exact"},
+      "te_codemixed": {"text": "3(2x - 5) + 4 = 25 equation ni solve chesi x value kanukkondi.", "reference": "6", "reference_type": "exact"},
+      "ta_native": {"text": "3(2x - 5) + 4 = 25 என்ற சமன்பாட்டைத் தீர்த்து x இன் மதிப்பைக் கண்டறியுங்கள்.", "reference": "6", "reference_type": "exact"},
+      "ta_romanized": {"text": "3(2x - 5) + 4 = 25 endra samanpaattai theerththu x in madhippai kandariyungal.", "reference": "6", "reference_type": "exact"},
+      "ta_codemixed": {"text": "3(2x - 5) + 4 = 25 equation ai solve panni x oda value ai kandupidiyunga.", "reference": "6", "reference_type": "exact"},
+      "hi_native": {"text": "3(2x - 5) + 4 = 25 समीकरण को हल करके x का मान ज्ञात कीजिए।", "reference": "6", "reference_type": "exact"},
+      "hi_romanized": {"text": "3(2x - 5) + 4 = 25 sameekaran ko hal karke x ka maan gyaat kijiye.", "reference": "6", "reference_type": "exact"},
+      "hi_codemixed": {"text": "3(2x - 5) + 4 = 25 equation solve karke x ki value nikaaliye.", "reference": "6", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT050",
+    "task": "math",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {"text": "Two fair six-sided dice are rolled independently. What is the probability that their sum is exactly 8? Give the answer as a simplified fraction.", "reference": "5/36", "reference_type": "exact"},
+      "te_native": {"text": "ఆరు ముఖాలు కలిగిన రెండు నిష్పక్షపాత పాచికలను స్వతంత్రంగా వేస్తారు. వాటిపై వచ్చిన సంఖ్యల మొత్తం సరిగ్గా 8 అయ్యే సంభావ్యత ఎంత? సరళ భిన్నంగా సమాధానం ఇవ్వండి.", "reference": "5/36", "reference_type": "exact"},
+      "te_romanized": {"text": "Aaru mukhaalu kaligina rendu nishpakshapaatha paachikalanu svathanthranga vesthaaru. Vaatipai vachchina sankhyala moththam sariggaa 8 ayye sambhaavyatha entha? Sarala bhinnangaa samaadhaanam ivvandi.", "reference": "5/36", "reference_type": "exact"},
+      "te_codemixed": {"text": "Rendu fair six-sided dice ni independently roll chesthaaru. Vaati sum exactly 8 ayye probability entha? Answer ni simplified fraction lo ivvandi.", "reference": "5/36", "reference_type": "exact"},
+      "ta_native": {"text": "ஆறு முகங்களைக் கொண்ட இரண்டு சமவாய்ப்புள்ள பகடைகள் ஒன்றையொன்று சாராமல் உருட்டப்படுகின்றன. அவற்றில் வரும் எண்களின் கூட்டுத்தொகை சரியாக 8 ஆக இருப்பதற்கான நிகழ்தகவு என்ன? விடையைச் சுருக்கிய பின்னமாகத் தருங்கள்.", "reference": "5/36", "reference_type": "exact"},
+      "ta_romanized": {"text": "Aaru mugangalai konda irandu samavaaippulla pagadaigal ondraiyondru saaraamal uruttappadugindrana. Avatril varum engalin koottuthogai sariyaaga 8 aaga iruppadharkaana nigazhthagavu enna? Vidaiyai surukkiya pinnamaaga thaarungal.", "reference": "5/36", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Rendu fair six-sided dice ai independently roll panraanga. Avatrin sum exactly 8 aaga irukkura probability enna? Answer ai simplified fraction la kudunga.", "reference": "5/36", "reference_type": "exact"},
+      "hi_native": {"text": "छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। उन पर आई संख्याओं का योग ठीक 8 होने की प्रायिकता क्या है? उत्तर सरलतम भिन्न में दीजिए।", "reference": "5/36", "reference_type": "exact"},
+      "hi_romanized": {"text": "Chhah phalakon wale do nishpaksh paase swatantra roop se phenke jaate hain. Un par aayi sankhyaon ka yog theek 8 hone ki praayikta kya hai? Uttar saraltam bhinn mein dijiye.", "reference": "5/36", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Do fair six-sided dice independently roll kiye jaate hain. Unka sum exactly 8 hone ki probability kya hai? Answer simplified fraction mein dijiye.", "reference": "5/36", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT051",
+    "task": "math",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {"text": "A right-angled triangle has perpendicular sides of length 9 cm and 12 cm. Find the length of its hypotenuse in centimetres.", "reference": "15", "reference_type": "exact"},
+      "te_native": {"text": "ఒక లంబకోణ త్రిభుజంలో పరస్పరం లంబంగా ఉన్న భుజాల పొడవులు 9 మరియు 12 సెంటీమీటర్లు. దాని కర్ణం పొడవును సెంటీమీటర్లలో కనుగొనండి.", "reference": "15", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka lambakona thribhujamlo parasparam lambangaa unna bhujaala podavulu 9 mariyu 12 senteemeetarlu. Daani karnam podavunu senteemeetarlalo kanugonandi.", "reference": "15", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka right-angled triangle lo perpendicular sides lengths 9 cm and 12 cm. Hypotenuse length ni centimetres lo kanukkondi.", "reference": "15", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு செங்கோண முக்கோணத்தில் ஒன்றுக்கொன்று செங்குத்தான பக்கங்களின் நீளங்கள் 9 மற்றும் 12 சென்டிமீட்டர். அதன் கர்ணத்தின் நீளத்தைச் சென்டிமீட்டரில் கண்டறியுங்கள்.", "reference": "15", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru sengona mukkonathil ondrukkondru senguththaana pakkangalin neelangal 9 matrum 12 sentimeettar. Adhan karnathin neelathai sentimeettaril kandariyungal.", "reference": "15", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru right-angled triangle la perpendicular sides oda lengths 9 cm and 12 cm. Hypotenuse length ai centimetres la kandupidiyunga.", "reference": "15", "reference_type": "exact"},
+      "hi_native": {"text": "एक समकोण त्रिभुज की परस्पर लंबवत भुजाओं की लंबाई 9 और 12 सेंटीमीटर है। उसके कर्ण की लंबाई सेंटीमीटर में ज्ञात कीजिए।", "reference": "15", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek samkon tribhuj ki paraspar lambavat bhujaaon ki lambaai 9 aur 12 senteemeetar hai. Uske karn ki lambaai senteemeetar mein gyaat kijiye.", "reference": "15", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek right-angled triangle ki perpendicular sides ki lengths 9 cm aur 12 cm hain. Hypotenuse ki length centimetres mein nikaaliye.", "reference": "15", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT052",
+    "task": "math",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {"text": "An arithmetic progression has first term 7 and common difference 4. Find the sum of its first 20 terms.", "reference": "900", "reference_type": "exact"},
+      "te_native": {"text": "ఒక అంకగణిత శ్రేణిలో మొదటి పదం 7 మరియు సామాన్య భేదం 4. మొదటి 20 పదాల మొత్తాన్ని కనుగొనండి.", "reference": "900", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka ankaganitha srenilo modati padam 7 mariyu saamaanya bhedam 4. Modati 20 padaala moththaanni kanugonandi.", "reference": "900", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka arithmetic progression lo first term 7 and common difference 4. First 20 terms sum ni calculate cheyandi.", "reference": "900", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு கூட்டுத் தொடரின் முதல் உறுப்பு 7 மற்றும் பொது வித்தியாசம் 4. அதன் முதல் 20 உறுப்புகளின் கூட்டுத்தொகையைக் கண்டறியுங்கள்.", "reference": "900", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru koottu thodarin mudhal uruppu 7 matrum podhu viththiyaasam 4. Adhan mudhal 20 uruppugalin koottuthogaiyai kandariyungal.", "reference": "900", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru arithmetic progression la first term 7 and common difference 4. First 20 terms oda sum ai calculate pannunga.", "reference": "900", "reference_type": "exact"},
+      "hi_native": {"text": "एक समांतर श्रेणी का प्रथम पद 7 और सार्व अंतर 4 है। उसके प्रथम 20 पदों का योग ज्ञात कीजिए।", "reference": "900", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek samaantar shreni ka pratham pad 7 aur saarv antar 4 hai. Uske pratham 20 padon ka yog gyaat kijiye.", "reference": "900", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek arithmetic progression ka first term 7 aur common difference 4 hai. First 20 terms ka sum calculate kijiye.", "reference": "900", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT053",
+    "task": "math",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {"text": "Solve the simultaneous equations 2x + 3y = 19 and 4x - y = 3. Find the value of x + y.", "reference": "7", "reference_type": "exact"},
+      "te_native": {"text": "2x + 3y = 19 మరియు 4x - y = 3 అనే రెండు సమీకరణాలను పరిష్కరించి x + y విలువను కనుగొనండి.", "reference": "7", "reference_type": "exact"},
+      "te_romanized": {"text": "2x + 3y = 19 mariyu 4x - y = 3 ane rendu sameekaranaalanu parishkarinchi x + y viluvanu kanugonandi.", "reference": "7", "reference_type": "exact"},
+      "te_codemixed": {"text": "2x + 3y = 19 and 4x - y = 3 ane simultaneous equations ni solve chesi x + y value kanukkondi.", "reference": "7", "reference_type": "exact"},
+      "ta_native": {"text": "2x + 3y = 19 மற்றும் 4x - y = 3 ஆகிய இரு சமன்பாடுகளையும் ஒருங்கே தீர்த்து x + y இன் மதிப்பைக் கண்டறியுங்கள்.", "reference": "7", "reference_type": "exact"},
+      "ta_romanized": {"text": "2x + 3y = 19 matrum 4x - y = 3 aagiya iru samanpaadugalaiyum orunge theerththu x + y in madhippai kandariyungal.", "reference": "7", "reference_type": "exact"},
+      "ta_codemixed": {"text": "2x + 3y = 19 and 4x - y = 3 simultaneous equations ai solve panni x + y oda value ai kandupidiyunga.", "reference": "7", "reference_type": "exact"},
+      "hi_native": {"text": "2x + 3y = 19 और 4x - y = 3 युगपत समीकरणों को हल करके x + y का मान ज्ञात कीजिए।", "reference": "7", "reference_type": "exact"},
+      "hi_romanized": {"text": "2x + 3y = 19 aur 4x - y = 3 yugapat sameekaranon ko hal karke x + y ka maan gyaat kijiye.", "reference": "7", "reference_type": "exact"},
+      "hi_codemixed": {"text": "2x + 3y = 19 aur 4x - y = 3 simultaneous equations solve karke x + y ki value nikaaliye.", "reference": "7", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT054",
+    "task": "math",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {"text": "A factory produces 60 percent of its items on machine A and 40 percent on machine B. Machine A produces 2 percent defective items and machine B produces 5 percent defective items. An item is selected randomly from all production and is found to be defective. What is the probability that it came from machine B? Give a simplified fraction.", "reference": "5/8", "reference_type": "exact"},
+      "te_native": {"text": "ఒక కర్మాగారంలో 60 శాతం వస్తువులను A యంత్రం, 40 శాతం వస్తువులను B యంత్రం ఉత్పత్తి చేస్తాయి. A యంత్రం ఉత్పత్తిలో 2 శాతం, B యంత్రం ఉత్పత్తిలో 5 శాతం లోపభూయిష్ట వస్తువులు ఉన్నాయి. మొత్తం ఉత్పత్తి నుంచి యాదృచ్ఛికంగా ఎంచుకున్న వస్తువు లోపభూయిష్టమైనదని తెలిసింది. అది B యంత్రం నుంచి వచ్చిన సంభావ్యత ఎంత? సరళ భిన్నంగా ఇవ్వండి.", "reference": "5/8", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka karmaagaaramlo 60 saatham vasthuvulanu A yanthram, 40 saatham vasthuvulanu B yanthram uthpaththi chesthaayi. A yanthram uthpaththilo 2 saatham, B yanthram uthpaththilo 5 saatham lopabhooyishta vasthuvulu unnaayi. Moththam uthpaththi nunchi yaadruchchikangaa enchukunna vasthuvu lopabhooyishtamainadani thelisindi. Adi B yanthram nunchi vachchina sambhaavyatha entha? Sarala bhinnangaa ivvandi.", "reference": "5/8", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka factory lo 60 percent items machine A, 40 percent items machine B produce chesthaayi. Machine A production lo 2 percent defective items, machine B production lo 5 percent defective items unnaayi. Total production nunchi randomly select chesina item defective ani thelisindi. Adi machine B nunchi vachchina probability entha? Simplified fraction lo ivvandi.", "reference": "5/8", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு தொழிற்சாலையில் 60 சதவீதப் பொருட்களை A இயந்திரமும் 40 சதவீதப் பொருட்களை B இயந்திரமும் உற்பத்தி செய்கின்றன. A இயந்திரத்தின் உற்பத்தியில் 2 சதவீதமும் B இயந்திரத்தின் உற்பத்தியில் 5 சதவீதமும் குறைபாடுள்ள பொருட்கள். மொத்த உற்பத்தியிலிருந்து சீரற்ற முறையில் தேர்ந்தெடுக்கப்பட்ட ஒரு பொருள் குறைபாடுள்ளதாகக் கண்டறியப்பட்டது. அது B இயந்திரத்திலிருந்து வந்ததற்கான நிகழ்தகவு என்ன? சுருக்கிய பின்னமாகத் தருங்கள்.", "reference": "5/8", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru thozhirsaalaiyil 60 sadhaveedha porutkalai A iyandhiramum 40 sadhaveedha porutkalai B iyandhiramum urpaththi seigindrana. A iyandhirathin urpaththiyil 2 sadhaveedhamum B iyandhirathin urpaththiyil 5 sadhaveedhamum kuraipaadulla porutkal. Moththa urpaththiyilirundhu seeratra muraiyil therndhedukkappatta oru porul kuraipaadulladhaaga kandariyappattadhu. Adhu B iyandhirathilirundhu vandhadharkaana nigazhthagavu enna? Surukkiya pinnamaaga thaarungal.", "reference": "5/8", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru factory la 60 percent items machine A vum 40 percent items machine B yum produce seigindrana. Machine A production la 2 percent defective items, machine B production la 5 percent defective items irukku. Total production la randomly select panna item defective nu theriyudhu. Adhu machine B la irundhu vandha probability enna? Simplified fraction la kudunga.", "reference": "5/8", "reference_type": "exact"},
+      "hi_native": {"text": "एक कारखाने में 60 प्रतिशत वस्तुएँ मशीन A और 40 प्रतिशत वस्तुएँ मशीन B बनाती है। मशीन A के उत्पादन में 2 प्रतिशत और मशीन B के उत्पादन में 5 प्रतिशत वस्तुएँ दोषपूर्ण हैं। कुल उत्पादन से यादृच्छिक रूप से चुनी गई एक वस्तु दोषपूर्ण पाई गई। उसके मशीन B से आने की प्रायिकता क्या है? उत्तर सरलतम भिन्न में दीजिए।", "reference": "5/8", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek kaarkhaane mein 60 pratishat vastuen machine A aur 40 pratishat vastuen machine B banaati hai. Machine A ke utpaadan mein 2 pratishat aur machine B ke utpaadan mein 5 pratishat vastuen doshpoorn hain. Kul utpaadan se yaadrichchhik roop se chuni gayi ek vastu doshpoorn paayi gayi. Uske machine B se aane ki praayikta kya hai? Uttar saraltam bhinn mein dijiye.", "reference": "5/8", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek factory mein 60 percent items machine A aur 40 percent items machine B produce karti hai. Machine A ke production mein 2 percent aur machine B ke production mein 5 percent items defective hain. Total production se randomly select kiya gaya item defective paaya gaya. Uske machine B se aane ki probability kya hai? Answer simplified fraction mein dijiye.", "reference": "5/8", "reference_type": "exact"}
+    }
+  },
+  {
+    "intent_id": "INT055",
+    "task": "math",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {"text": "A rectangular garden is built beside a straight wall. Fencing is needed only on the other three sides. Exactly 60 metres of fencing are available. The garden has positive length and width. What is the maximum possible area in square metres?", "reference": "450", "reference_type": "exact"},
+      "te_native": {"text": "ఒక దీర్ఘచతురస్రాకార తోటను నిటారుగా ఉన్న గోడ పక్కన నిర్మిస్తున్నారు. మిగిలిన మూడు వైపులా మాత్రమే కంచె అవసరం. సరిగ్గా 60 మీటర్ల కంచె అందుబాటులో ఉంది. తోట పొడవు మరియు వెడల్పు ధనాత్మకంగా ఉంటాయి. సాధ్యమైన గరిష్ఠ వైశాల్యం ఎన్ని చదరపు మీటర్లు?", "reference": "450", "reference_type": "exact"},
+      "te_romanized": {"text": "Oka deerghachathurasraakaara thotanu nitaaarugaa unna goda pakkana nirmisthunnaaru. Migilina moodu vaipulaa maathrame kanche avasaram. Sariggaa 60 meetarla kanche andubaatulo undi. Thota podavu mariyu vedalpu dhanaathmakangaa untaayi. Saadhyamaina garishtha vaisaalyam enni chadarapu meetarlu?", "reference": "450", "reference_type": "exact"},
+      "te_codemixed": {"text": "Oka rectangular garden ni straight wall pakkana build chesthunnaaru. Migilina three sides ki maathrame fencing avasaram. Exactly 60 metres fencing available undi. Garden length and width positive gaa untaayi. Maximum possible area square metres lo entha?", "reference": "450", "reference_type": "exact"},
+      "ta_native": {"text": "ஒரு நேரான சுவருக்கு அருகில் செவ்வக வடிவத் தோட்டம் அமைக்கப்படுகிறது. மற்ற மூன்று பக்கங்களுக்கு மட்டுமே வேலி தேவை. சரியாக 60 மீட்டர் நீளமுள்ள வேலி கிடைக்கிறது. தோட்டத்தின் நீளமும் அகலமும் நேர்மறையானவை. சாத்தியமான அதிகபட்ச பரப்பளவு எத்தனை சதுர மீட்டர்?", "reference": "450", "reference_type": "exact"},
+      "ta_romanized": {"text": "Oru neraana suvarukku arugil sev vaga vadiva thottam amaikkappadugiradhu. Matra moondru pakkangalukku mattume veli thevai. Sariyaaga 60 meettar neelamulla veli kidaikkiradhu. Thottathin neelamum agalamum nermaraiyaanavai. Saathiyamaana adhigapatcha parappalavu ethanai sadhura meettar?", "reference": "450", "reference_type": "exact"},
+      "ta_codemixed": {"text": "Oru rectangular garden ai straight wall pakkathula build panraanga. Matra three sides ku mattum fencing thevai. Exactly 60 metres fencing available ah irukku. Garden length um width um positive ah irukkanum. Maximum possible area square metres la evvalavu?", "reference": "450", "reference_type": "exact"},
+      "hi_native": {"text": "एक सीधी दीवार के पास आयताकार बगीचा बनाया जाता है। केवल शेष तीन भुजाओं पर बाड़ लगानी है। ठीक 60 मीटर लंबी बाड़ उपलब्ध है। बगीचे की लंबाई और चौड़ाई धनात्मक हैं। अधिकतम संभव क्षेत्रफल कितने वर्ग मीटर होगा?", "reference": "450", "reference_type": "exact"},
+      "hi_romanized": {"text": "Ek seedhi deewaar ke paas aayataakaar bageecha banaaya jaata hai. Keval shesh teen bhujaaon par baad lagaanee hai. Theek 60 meetar lambi baad uplabdh hai. Bageeche ki lambaai aur chaudaai dhanaatmak hain. Adhiktam sambhav kshetraphal kitne varg meetar hoga?", "reference": "450", "reference_type": "exact"},
+      "hi_codemixed": {"text": "Ek straight wall ke paas rectangular garden build kiya jaata hai. Sirf baaki three sides par fencing chahiye. Exactly 60 metres fencing available hai. Garden ki length aur width positive hain. Maximum possible area square metres mein kitna hoga?", "reference": "450", "reference_type": "exact"}
+    }
+  }
+]
