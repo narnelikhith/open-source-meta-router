@@ -10,10 +10,11 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Last directly reported commit hash: `542b4d0` (V2 correction checkpoint).
-  The project owner subsequently reported a successful V3 commit and push;
-  the exact V3 commit hash has not yet been supplied. Verify with
-  `git log -1 --oneline`; do not invent a commit hash.
+- Latest owner-confirmed GitHub checkpoint: `37b5bd2` (roadmap/status).
+  V3 corrections: `5446946`; V2 corrections: `542b4d0`. The owner
+  confirmed main and origin/main on the roadmap commit. The review-tool
+  changes described below are tested in a working snapshot; the owner must
+  verify the local application and record its new commit hash.
 - Current candidate: `data/prompts/multilingual_expanded_v3_candidate.jsonl`.
   SHA-256:
   `e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb`.
@@ -35,10 +36,15 @@ Do not equate passing tests with completed research.
   fluent-speaker validation, semantic leakage review and final freeze
   remain incomplete. V2 AI-assisted coverage must not be carried over as
   independent human approval of V3.
-- Review CLI `src/review_dataset.py` was used successfully on the owner's
-  machine to import the full 600 annotations and generate V2 coverage.
-  It was untracked in the last supplied Git status; it is not yet a verified
-  public, regression-tested component. Keep private records out of Git.
+- The review CLI was used on the owner's machine for 600 V2 annotations.
+  The hardened replacement adds source-row and metadata binding, filtered
+  controls, strict decisions, deduplication/supersession, explicit reviewer
+  type and private output protection. Working-snapshot verification: 43
+  review regression cases passed, and the full suite passed 620/620.
+  The historical 600 V2 AI-assisted annotations remain readable, with
+  zero source-row-verified or human-labeled V2 decisions. The owner must
+  rerun tests, check ignored paths, and commit the safe files only. See
+  [review workflow](review_workflow.md).
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 correction log/audit/manifest, user terminal results.
@@ -76,7 +82,7 @@ pending = not established. This is not an overall completion percentage.
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | DS06 V3 correction artifact | Verified automated; candidate linguistic | 68 records, 577 tests, independent V3 review missing |
 | DS06 native review / 1,500-prompt full benchmark | Pending | 90 additional intents; preserve existing assignments |
-| DS06 review infrastructure | Candidate, local untracked at last check | CLI works; test filtered exports, metadata, import/coverage and secure commit |
+| DS06 review infrastructure | Verified in working snapshot; local commit pending | 43 regression cases; 620 total passing; confirm Windows application and safe staging |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
 | ML01 rule-based routing | Existing preliminary | `src/router_proto.py`; no demonstrated full-scale gain |
@@ -103,29 +109,22 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The roadmap checkpoint adds only `docs/project_roadmap.md` and this ledger.
-The owner should now confirm the V3 commit, add those two documents, and
-commit the roadmap. Do not stage unrelated private files. After that:
+Roadmap checkpoint `37b5bd2` is confirmed. The next local work is:
 
-1. Verify local private-file ignore rules and the exact status of the review
-   module. Routine model level: Instant.
+1. Apply the review infrastructure update against the current checkout
+   (High for implementation already completed in the working snapshot;
+   Instant for local commands). Preserve private annotations and raw
+   experiment artifacts. Explicitly stage only the review source, tests,
+   ignore policy, and review/status documentation.
+2. Confirm the review tests and full suite, then check ignore rules:
    ```cmd
-   git log -1 --oneline
-   git status --short
-   git check-ignore -v private_review/ds06_coverage.json
-   git check-ignore -v data/outputs/gemma4_pilot_001.jsonl
-   git check-ignore -v data/scores/pilot_judge_v1.jsonl
+   python -m pytest -q tests/test_review_dataset.py
+   python -m pytest -q
+   git check-ignore -v private_review/ds06_coverage.json data/outputs/gemma4_pilot_001.jsonl data/scores/pilot_judge_v1.jsonl
    ```
-   If a check has no output, protection is missing for that path; add
-   targeted rules before any broader staging. Do not commit private
-   reviews, raw outputs or private analysis/scores. Existing tracked
-   files need a separate safe migration; ignore rules do not untrack them.
-2. DS06 review-tool hardening (High for implementation): review the
-   current local file, test and fix filtered-language loss of English
-   controls, fingerprint/input integrity, duplicate annotations, assessment
-   parsing/coverage logic and Windows CSV behavior. Ensure metadata binds to
-   exact source text so stale/edited rows cannot be silently accepted.
-   Publish only safe source/tests/docs; preserve existing review annotations.
+   Expected working-snapshot counts: 43 and 620. Check tracked private paths
+   separately: ignore rules do not untrack them. Record the actual Windows
+   result and commit hash before marking the local checkpoint complete.
 3. Export fresh V3 review sheet(s), not stale V2 annotations (Instant
    commands when tooling is verified; High for linguistic work):
    ```cmd
@@ -134,7 +133,8 @@ commit the roadmap. Do not stage unrelated private files. After that:
    Recruit fluent reviewers, provide the proposed review policy/checklists
    and track independent decisions. Review all 68 changed records plus
    stratified sample; adjudicate without treating AI output as human.
-   Use full export until filtered export correctness is demonstrated.
+   Filtered exports were regression-tested for all four languages; use
+   the fresh metadata and follow the review workflow.
 4. DS06 dataset expansion (High): plan allocation, author 90 new intents,
    deterministic expansion, review/validate, manifest, lexical/semantic
    audit and references; certify only what is actually reviewed. The

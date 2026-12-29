@@ -201,3 +201,14 @@ Thumbs.db
 # Experiment recovery artifacts
 data/outputs/*.jsonl.lock
 data/outputs/*.jsonl.damaged.*
+
+# Private reviews and local experiment artifacts (never stage in bulk)
+/private_review/
+/data/reviews/annotations/
+/data/outputs/**
+!/data/outputs/.gitkeep
+/data/scores/**
+!/data/scores/.gitkeep
+/data/analysis/
+/runs/*
+!/runs/.gitkeep
