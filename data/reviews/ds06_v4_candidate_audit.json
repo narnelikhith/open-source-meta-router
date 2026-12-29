@@ -1,0 +1,20 @@
+{
+  "audit_version": 1,
+  "prompt_count": 600,
+  "intent_count": 60,
+  "similarity_threshold": 0.9,
+  "minimum_near_duplicate_length": 20,
+  "cross_split_pairs": 83700,
+  "intent_overlap": [],
+  "exact_duplicates": [],
+  "normalized_duplicates": [],
+  "near_duplicates": [],
+  "finding_counts": {
+    "intent_overlap": 0,
+    "exact_duplicates": 0,
+    "normalized_duplicates": 0,
+    "near_duplicates": 0
+  },
+  "dataset_file": "multilingual_expanded_v4_candidate.jsonl",
+  "dataset_sha256": "0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb"
+}

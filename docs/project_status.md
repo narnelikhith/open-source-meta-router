@@ -10,44 +10,41 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `37b5bd2` (roadmap/status).
-  V3 corrections: `5446946`; V2 corrections: `542b4d0`. The owner
-  confirmed main and origin/main on the roadmap commit. The review-tool
-  changes described below are tested in a working snapshot; the owner must
-  verify the local application and record its new commit hash.
-- Current candidate: `data/prompts/multilingual_expanded_v3_candidate.jsonl`.
+- Latest owner-confirmed GitHub checkpoint: `b49311c` (review
+  infrastructure; 620/620 Windows tests). Roadmap: `37b5bd2`; V3:
+  `5446946`; V2: `542b4d0`. The V4 working snapshot is ready for the
+  owner's local application and verification, not yet confirmed on main.
+- Current proposed candidate: `data/prompts/multilingual_expanded_v4_candidate.jsonl`.
   SHA-256:
+  `0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb`.
+  V3 remains unchanged, SHA-256:
   `e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb`.
-- V2 SHA-256:
+  V2 SHA-256:
   `229b2a32f60f06174b4a85c73ced382967b8828cf645497d14cb440980ec59e2`.
-- 60 independent intents, 600 records, 420/90/90 train/validation/test;
+- 60 intent groups, 600 records, 420/90/90 train/validation/test;
   target is 150 intents, 1,500 records including controls. Dataset size is
   40% of target, not 40% overall project completion.
-- V2: 100 wording changes (scholarship deadline and Python 3 specification);
-  complete AI-assisted assessment in two review passes: 532 accept,
-  68 accept with corrections, zero unassessed. V3 implements 56 prompt-text
-  and 22 reference corrections across 68 unique records.
-- User's PyCharm output: 600 valid V3 records, 83,700 cross-split lexical
-  comparisons with zero exact/normalized/near-duplicate findings or intent
-  overlaps, 577/577 pytest pass. V3 regeneration matched bytes in the
-  working snapshot. Windows multiline CSV comparison fixed with universal
-  newline reading in `tests/test_ds06_candidate.py`.
-- All V3 records retain machine provenance and unreviewed status; independent
-  fluent-speaker validation, semantic leakage review and final freeze
-  remain incomplete. V2 AI-assisted coverage must not be carried over as
-  independent human approval of V3.
-- The review CLI was used on the owner's machine for 600 V2 annotations.
-  The hardened replacement adds source-row and metadata binding, filtered
-  controls, strict decisions, deduplication/supersession, explicit reviewer
-  type and private output protection. Working-snapshot verification: 43
-  review regression cases passed, and the full suite passed 620/620.
-  The historical 600 V2 AI-assisted annotations remain readable, with
-  zero source-row-verified or human-labeled V2 decisions. The owner must
-  rerun tests, check ignored paths, and commit the safe files only. See
-  [review workflow](review_workflow.md).
+- V3 source review: 205 fingerprint- and row-bound AI-assisted annotations
+  (166 accept, 29 proposed corrections, ten uncertain INT037 rows).
+  V4 reconciles all 205 with no duplicate/conflicting decisions; 62 changed
+  records across 16 intents, 42 text edits and 22 reference edits.
+  All 29 proposals incorporated, ten uncertainties adjudicated as one
+  common Tamil reference, 23 additional consistency corrections. Zero
+  independent human verification; machine provenance and unreviewed
+  status on all 600 V4 records.
+- V4 working verification: 600 valid records; byte-identical regeneration,
+  zero intent overlaps/exact/normalized/near duplicates in 83,700
+  cross-split comparisons, 658/658 tests (38 new). V3 preserved, and
+  all 205 private source annotations verified with the read-only
+  manifest verifier. See [V4 review](dataset_v4_review.md). The targeted
+  semantic checks are not proof of complete multilingual equivalence.
+- Owner-confirmed GitHub review infrastructure includes row-bound
+  annotations, strict decisions, deduplication/supersession, reviewer-type
+  labels and private output protection. Actual owner Windows result
+  was 620/620 tests at `b49311c`. V4 Windows test/push pending.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
-  V3 correction log/audit/manifest, user terminal results.
+  V3 and V4 correction logs/audits/manifests, user terminal results.
 
 ## 2. Historical pilot — not V3 or full-scale results
 
@@ -80,9 +77,9 @@ pending = not established. This is not an overall completion percentage.
 | Item | State | Evidence / outstanding gate |
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
-| DS06 V3 correction artifact | Verified automated; candidate linguistic | 68 records, 577 tests, independent V3 review missing |
-| DS06 native review / 1,500-prompt full benchmark | Pending | 90 additional intents; preserve existing assignments |
-| DS06 review infrastructure | Verified in working snapshot; local commit pending | 43 regression cases; 620 total passing; confirm Windows application and safe staging |
+| DS06 V4 correction artifact | Verified in working snapshot; candidate linguistic | 62 records, 658 tests, local application and independent V4 review pending |
+| DS06 native review / 1,500-prompt full benchmark | Pending | Solo owner review where fluent; 90 additional intents; preserve assignments |
+| DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
 | ML01 rule-based routing | Existing preliminary | `src/router_proto.py`; no demonstrated full-scale gain |
@@ -109,43 +106,28 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-Roadmap checkpoint `37b5bd2` is confirmed. The next local work is:
+The owner-confirmed baseline is `b49311c`. Next:
 
-1. Apply the review infrastructure update against the current checkout
-   (High for implementation already completed in the working snapshot;
-   Instant for local commands). Preserve private annotations and raw
-   experiment artifacts. Explicitly stage only the review source, tests,
-   ignore policy, and review/status documentation.
-2. Confirm the review tests and full suite, then check ignore rules:
-   ```cmd
-   python -m pytest -q tests/test_review_dataset.py
-   python -m pytest -q
-   git check-ignore -v private_review/ds06_coverage.json data/outputs/gemma4_pilot_001.jsonl data/scores/pilot_judge_v1.jsonl
-   ```
-   Expected working-snapshot counts: 43 and 620. Check tracked private paths
-   separately: ignore rules do not untrack them. Record the actual Windows
-   result and commit hash before marking the local checkpoint complete.
-3. Export fresh V3 review sheet(s), not stale V2 annotations (Instant
-   commands when tooling is verified; High for linguistic work):
-   ```cmd
-   python -m src.review_dataset export-sheet --dataset data/prompts/multilingual_expanded_v3_candidate.jsonl --output private_review/ds06_v3_review_sheet.csv
-   ```
-   Recruit fluent reviewers, provide the proposed review policy/checklists
-   and track independent decisions. Review all 68 changed records plus
-   stratified sample; adjudicate without treating AI output as human.
-   Filtered exports were regression-tested for all four languages; use
-   the fresh metadata and follow the review workflow.
-4. DS06 dataset expansion (High): plan allocation, author 90 new intents,
-   deterministic expansion, review/validate, manifest, lexical/semantic
-   audit and references; certify only what is actually reviewed. The
-   final 150-intent dataset freeze precedes formal final comparisons.
-5. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
-   pilot scoring, human verification, available roster/verified pricing
+1. Apply the V4 patch in PyCharm, verify the original private 205
+   annotations using the read-only manifest verifier, and run the V4
+   validator, audit and full test suite. See [V4 review](dataset_v4_review.md)
+   for exact commands; expected count 658. Stage only the explicit public
+   V4 files. Record the actual Windows result and new commit hash.
+2. Preserve private annotation history. If the solo owner can independently
+   verify a language, use a fresh V4-bound review and a distinct human
+   reviewer ID for genuinely independent decisions; otherwise disclose
+   the gap. Do not turn AI-assisted review into human coverage.
+3. DS06 dataset expansion (High): add 90 intents (900 prompts), with
+   42/9/39 new train/validation/test intents respectively; preserve the
+   existing assignments. Review, validate and audit before a distinct
+   final freeze or explicitly scoped candidate evaluation.
+4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
+   pilot scoring, human score checks, available roster/verified pricing
    and cost approval; then full sweep and sample verification. Routine
    local CLI, tests and Git actions use Instant.
-6. Continue ML01–RES01 in the order/dependencies defined in the roadmap.
-   During any higher-thinking usage limit, work on independent routine
-   steps without skipping research or review gates.
+5. Continue ML01–RES01 as defined in the roadmap. During any higher-thinking
+   usage limit, work on independent routine steps without skipping
+   research or review gates.
 
 ## 5. Log template (append per completed milestone)
 

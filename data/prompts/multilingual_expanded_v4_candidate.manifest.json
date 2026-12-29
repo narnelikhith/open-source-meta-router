@@ -1,0 +1,57 @@
+{
+  "manifest_version": 1,
+  "dataset_version": "multilingual_expanded_v4_candidate",
+  "dataset_file": "multilingual_expanded_v4_candidate.jsonl",
+  "schema_versions": [
+    2
+  ],
+  "generator_model": null,
+  "generator_version": null,
+  "generation_date": null,
+  "generation_prompt_version": "ds06-v4-review-adjudication",
+  "manifest_created_at": "2026-12-29T15:30:06.461812+00:00",
+  "split_seed": 42,
+  "intent_count": 60,
+  "prompt_count": 600,
+  "target_intents": 60,
+  "target_prompts": 600,
+  "language_counts": {
+    "en": 60,
+    "hi": 180,
+    "ta": 180,
+    "te": 180
+  },
+  "task_counts": {
+    "chat": 80,
+    "factual": 80,
+    "summarize": 80,
+    "translate": 80,
+    "reasoning": 80,
+    "math": 100,
+    "coding": 100
+  },
+  "form_counts": {
+    "english": 60,
+    "codemixed": 180,
+    "native": 180,
+    "romanized": 180
+  },
+  "split_counts": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "provenance_counts": {
+    "machine": 600
+  },
+  "review_status_counts": {
+    "unreviewed": 600
+  },
+  "dataset_sha256": "0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb",
+  "parent_dataset": "multilingual_expanded_v3_candidate.jsonl",
+  "parent_dataset_sha256": "e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb",
+  "correction_manifest": "ds06_v4_corrections.manifest.json",
+  "correction_manifest_sha256": "1420f6455551d9c59e7abf5f18942989933bef3134ba9f6b87da0930b9e186cc",
+  "review_type": "ai_assisted",
+  "independent_human_review_count": 0
+}

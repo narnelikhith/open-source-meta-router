@@ -1,0 +1,2106 @@
+{
+  "correction_manifest_version": 1,
+  "source_dataset": "multilingual_expanded_v3_candidate.jsonl",
+  "source_dataset_sha256": "e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb",
+  "candidate_dataset": "multilingual_expanded_v4_candidate.jsonl",
+  "candidate_dataset_sha256": "0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb",
+  "review_type": "ai_assisted",
+  "independent_human_review_count": 0,
+  "annotation_count": 205,
+  "unique_prompt_count": 205,
+  "source_row_bound_annotations": 205,
+  "duplicate_annotation_ids": 0,
+  "duplicate_prompt_ids": 0,
+  "conflicting_annotation_decisions": 0,
+  "distinct_uncertain_reference_suggestions": 1,
+  "source_assessment_counts": {
+    "accept": 166,
+    "accept_with_corrections": 29,
+    "uncertain": 10
+  },
+  "source_assessment_by_language": {
+    "te": {
+      "accept": 55,
+      "accept_with_corrections": 10,
+      "uncertain": 3
+    },
+    "ta": {
+      "accept": 44,
+      "accept_with_corrections": 11,
+      "uncertain": 3
+    },
+    "hi": {
+      "accept": 51,
+      "accept_with_corrections": 8,
+      "uncertain": 3
+    },
+    "en": {
+      "accept": 16,
+      "uncertain": 1
+    }
+  },
+  "review_sample_split_counts": {
+    "train": 96,
+    "val": 19,
+    "test": 90
+  },
+  "decision_counts": {
+    "accepted_unchanged": 160,
+    "applied_as_proposed": 25,
+    "adjudicated_ai_assisted": 10,
+    "superseded_by_consistency_correction": 6,
+    "applied_with_refinement": 4
+  },
+  "change_counts": {
+    "records": 62,
+    "intents": 16,
+    "text": 42,
+    "reference": 22,
+    "both": 2,
+    "additional_consistency_records": 23
+  },
+  "scope": "AI-assisted adjudication of all 205 source annotations, targeted semantic consistency pass across all ten forms of affected and analogous intent groups, full matrix/lexical audit and technical reference regression. No independent human verification; no claim of exhaustive semantic equivalence across all 600 or absence of semantic leakage.",
+  "source_decisions": [
+    {
+      "prompt_id": "INT006_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT006_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT007_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT008_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT008_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT008_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT009_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT009_hi_codemixed",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_hi_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_hi_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_ta_codemixed",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_ta_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_ta_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_te_codemixed",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_te_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT009_te_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT010_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT013_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT013_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT014_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT014_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT014_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT015_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT016_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT017_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT018_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT020_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT020_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT020_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT021_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT022_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT022_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT022_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT022_te_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT023_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT025_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT025_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT025_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT025_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT025_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT026_hi_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT026_hi_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT027_te_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT027_te_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT028_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT028_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT029_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT029_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT029_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT030_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT031_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT031_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT032_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT032_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT033_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT034_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT034_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT034_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT035_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT036_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT037_en_english",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_hi_codemixed",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_hi_native",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_hi_romanized",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_ta_codemixed",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_ta_native",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_ta_romanized",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_te_codemixed",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_te_native",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT037_te_romanized",
+      "source_assessment": "uncertain",
+      "decision": "adjudicated_ai_assisted"
+    },
+    {
+      "prompt_id": "INT039_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT039_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT039_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT040_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT041_hi_codemixed",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT041_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT042_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT043_hi_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT043_hi_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT043_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT044_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT044_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT045_te_codemixed",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT046_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT047_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT048_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT049_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT050_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT051_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT053_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT053_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT055_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT055_te_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT056_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT056_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT056_ta_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT056_ta_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT056_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT056_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT057_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT058_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT058_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT058_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT059_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT059_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT059_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_ta_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT060_ta_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT060_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT060_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT061_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT061_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT061_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT061_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT062_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT063_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT063_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT063_ta_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT063_ta_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_as_proposed"
+    },
+    {
+      "prompt_id": "INT063_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT063_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT064_en_english",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_hi_native",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_ta_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_with_refinement"
+    },
+    {
+      "prompt_id": "INT064_ta_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_with_refinement"
+    },
+    {
+      "prompt_id": "INT064_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "superseded_by_consistency_correction"
+    },
+    {
+      "prompt_id": "INT064_te_native",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_with_refinement"
+    },
+    {
+      "prompt_id": "INT064_te_romanized",
+      "source_assessment": "accept_with_corrections",
+      "decision": "applied_with_refinement"
+    },
+    {
+      "prompt_id": "INT065_en_english",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_hi_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_hi_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_hi_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_ta_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_ta_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_ta_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_te_codemixed",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_te_native",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    },
+    {
+      "prompt_id": "INT065_te_romanized",
+      "source_assessment": "accept",
+      "decision": "accepted_unchanged"
+    }
+  ],
+  "changes": [
+    {
+      "prompt_id": "INT009_hi_codemixed",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Mujhe paanch din mein teen assignments complete karne hain. Daily do hours padh sakta hoon. Short breaks ke saath practical schedule suggest kijiye.",
+          "after": "Mujhe paanch dinon mein teen assignments submit karne hain. Padhai ke liye daily do hours available hain. Short breaks ke saath practical schedule suggest kijiye."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_hi_native",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "मुझे पाँच दिनों में तीन शैक्षणिक कार्य पूरे करने हैं। मैं रोज दो घंटे पढ़ सकता हूँ। छोटे विरामों के साथ एक व्यावहारिक समय सारणी सुझाइए।",
+          "after": "मुझे पाँच दिनों में तीन असाइनमेंट जमा करने हैं। पढ़ाई के लिए मेरे पास रोज़ दो घंटे हैं। छोटे विरामों के साथ एक व्यावहारिक समय-सारणी सुझाइए।"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_hi_romanized",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Mujhe paanch dinon mein teen shaikshanik karya poore karne hain. Main roz do ghante padh sakta hoon. Chhote viraamon ke saath ek vyavaharik samay sarani sujhaiye.",
+          "after": "Mujhe paanch dinon mein teen assignment jama karne hain. Padhai ke liye mere paas roz do ghante hain. Chhote viraamon ke saath ek vyavaharik samay-sarani sujhaiye."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_ta_codemixed",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Aindhu naatkalukkulla moondru assignments complete pannanum. Daily irandu hours padikka mudiyum. Short breaks oda practical schedule suggest pannunga.",
+          "after": "Aindhu naatkalukkulla submit panna vendiya moondru assignments irukku. Daily irandu hours padikka mudiyum. Short breaks oda practical schedule suggest pannunga."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_ta_native",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "ஐந்து நாட்களுக்குள் மூன்று கல்விப் பணிகளை முடிக்க வேண்டும். தினமும் இரண்டு மணி நேரம் படிக்க முடியும். சிறிய இடைவேளைகளுடன் நடைமுறைக்கு ஏற்ற அட்டவணையைப் பரிந்துரையுங்கள்.",
+          "after": "ஐந்து நாட்களுக்குள் சமர்ப்பிக்க வேண்டிய மூன்று பாடப்பணிகள் உள்ளன. தினமும் இரண்டு மணி நேரம் படிக்க முடியும். சிறிய இடைவேளைகளுடன் நடைமுறைக்கு ஏற்ற அட்டவணையைப் பரிந்துரையுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_ta_romanized",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Aindhu naatkalukkul moondru kalvi panigalai mudikka vendum. Dhinamum irandu mani neram padikka mudiyum. Siriya idaivelaigaludan nadaimuraikku etra attavanaiyai parindhuraiyungal.",
+          "after": "Aindhu naatkalukkul samarpikka vendiya moondru paadappanigal ullana. Dhinamum irandu mani neram padikka mudiyum. Siriya idaivelaigaludan nadaimuraikku etra attavanaiyai parindhuraiyungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_te_codemixed",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Naaku aidu rojullo moodu assignments complete cheyaali. Daily rendu hours chadavagalanu. Short breaks tho practical schedule suggest cheyandi.",
+          "after": "Naaku aidu rojullo submit cheyaalsina moodu assignments unnaayi. Daily rendu hours chadavagalanu. Short breaks tho practical schedule suggest cheyandi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_te_native",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "ఐదు రోజుల్లో మూడు విద్యా పనులు పూర్తి చేయాలి. రోజుకు రెండు గంటలు చదవగలను. చిన్న విరామాలతో కూడిన ఆచరణాత్మక సమయ ప్రణాళికను సూచించండి.",
+          "after": "నాకు ఐదు రోజుల్లో సమర్పించాల్సిన మూడు అసైన్‌మెంట్లు ఉన్నాయి. రోజుకు రెండు గంటలు చదవగలను. చిన్న విరామాలతో కూడిన ఆచరణాత్మక చదువు ప్రణాళికను సూచించండి."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT009_te_romanized",
+      "intent_id": "INT009",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Preserve three assignments due for submission within five days, two hours daily, and short breaks.",
+      "fields": {
+        "text": {
+          "before": "Aidu rojullo moodu vidyaa panulu poorthi cheyaali. Rojuku rendu gantalu chadavagalanu. Chinna viraamaalatho koodina aacharanaatmaka samaya pranaalikanu soochinchandi.",
+          "after": "Naaku aidu rojullo samarpinchaalsina moodu assignmentlu unnaayi. Rojuku rendu gantalu chadavagalanu. Chinna viraamaalatho koodina aacharanaatmaka chaduvu pranaalikanu soochinchandi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT022_te_romanized",
+      "intent_id": "INT022",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Remove an extra Romanized vowel; preserve the summary passage and one-sentence constraint.",
+      "fields": {
+        "text": {
+          "before": "Ee peraaanu oka vaakyamlo sangrahinchandi: Prajaa granthaalayaalu pusthakaalu mariyu vidyaa vanarulanu uchithangaa andisthaayi. Avi chaduvukovadaaniki prasaanthamaina pradesaalanu kalpinchi, prajallo pathana alavaatlanu pempodisthaayi.",
+          "after": "Ee peraanu oka vaakyamlo sangrahinchandi: Prajaa granthaalayaalu pusthakaalu mariyu vidyaa vanarulanu uchithangaa andisthaayi. Avi chaduvukovadaaniki prasaanthamaina pradesaalanu kalpinchi, prajallo pathana alavaatlanu pempodisthaayi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT026_hi_native",
+      "intent_id": "INT026",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Use clearer browsing history and strong distinct password terms, with parallel precaution wording; keep all three precautions.",
+      "fields": {
+        "text": {
+          "before": "जोखिम और सुझाई गई सावधानियों को दो वाक्यों में संक्षेपित कीजिए: वेबसाइट और मोबाइल अनुप्रयोग स्थान तथा इंटरनेट देखने के इतिहास जैसी व्यक्तिगत जानकारी एकत्र कर सकते हैं। अत्यधिक जानकारी एकत्र करना निजता के लिए खतरा हो सकता है। अनुमतियों की समीक्षा करने, अनावश्यक जानकारी कम साझा करने और मजबूत अलग-अलग कूटशब्दों का उपयोग करने से लोग जोखिम कम कर सकते हैं।",
+          "after": "जोखिम और सुझाई गई सावधानियों को दो वाक्यों में संक्षेपित कीजिए: वेबसाइट और मोबाइल अनुप्रयोग स्थान तथा ब्राउज़िंग इतिहास जैसी व्यक्तिगत जानकारी एकत्र कर सकते हैं। अत्यधिक जानकारी एकत्र करना निजता के लिए खतरा हो सकता है। अनुमतियों की समीक्षा करने, अनावश्यक जानकारी कम साझा करने और मज़बूत तथा अलग-अलग पासवर्ड इस्तेमाल करने से लोग जोखिम कम कर सकते हैं।"
+        },
+        "reference": {
+          "before": "वेबसाइटों और अनुप्रयोगों द्वारा अत्यधिक व्यक्तिगत जानकारी एकत्र करना निजता के लिए खतरा हो सकता है। अनुमतियों की समीक्षा, सीमित जानकारी साझा करना और मजबूत अलग-अलग कूटशब्द जोखिम कम कर सकते हैं।",
+          "after": "वेबसाइटों और अनुप्रयोगों द्वारा अत्यधिक व्यक्तिगत जानकारी एकत्र करना निजता के लिए खतरा हो सकता है। अनुमतियों की समीक्षा करने, जानकारी कम साझा करने और मज़बूत तथा अलग-अलग पासवर्ड इस्तेमाल करने से जोखिम कम किया जा सकता है।"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT026_hi_romanized",
+      "intent_id": "INT026",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Use clearer browsing history and strong distinct password terms, with parallel precaution wording; keep all three precautions.",
+      "fields": {
+        "text": {
+          "before": "Jokhim aur sujhai gayi saavdhaniyon ko do vaakyon mein sankshepit kijiye: Website aur mobile anuprayog sthan tatha internet dekhne ke itihaas jaisi vyaktigat jankari ekatra kar sakte hain. Atyadhik jankari ekatra karna nijta ke liye khatra ho sakta hai. Anumatiyon ki sameeksha karne, anavashyak jankari kam saajha karne aur majboot alag-alag kootshabdon ka upyog karne se log jokhim kam kar sakte hain.",
+          "after": "Jokhim aur sujhai gayi saavdhaniyon ko do vaakyon mein sankshepit kijiye: Website aur mobile anuprayog sthan tatha browsing itihaas jaisi vyaktigat jankari ekatra kar sakte hain. Atyadhik jankari ekatra karna nijta ke liye khatra ho sakta hai. Anumatiyon ki sameeksha karne, anavashyak jankari kam saajha karne aur majboot tatha alag-alag password istemaal karne se log jokhim kam kar sakte hain."
+        },
+        "reference": {
+          "before": "Website aur anuprayogon dwara atyadhik vyaktigat jankari ekatra karna nijta ke liye khatra ho sakta hai. Anumatiyon ki sameeksha, seemit jankari saajha karna aur majboot alag-alag kootshabd jokhim kam kar sakte hain.",
+          "after": "Website aur anuprayogon dwara atyadhik vyaktigat jankari ekatra karna nijta ke liye khatra ho sakta hai. Anumatiyon ki sameeksha karne, jankari kam saajha karne aur majboot tatha alag-alag password istemaal karne se jokhim kam kiya ja sakta hai."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_en_english",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Improper electronic waste disposal can contaminate soil and water. Repairing usable devices and using authorized recycling facilities can extend device life, recover materials and manage hazardous components safely.",
+          "after": "Improper electronic waste disposal can contaminate soil and water. Repairing usable devices extends their lifespan; authorized recycling facilities can recover valuable materials and safely manage hazardous components."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_hi_codemixed",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Improper electronic waste disposal soil aur water contaminate kar sakta hai. Device repairs aur authorized recycling lifespan extend karne, materials recover karne aur hazardous components safely manage karne mein help karte hain.",
+          "after": "Improper electronic waste disposal soil aur water contaminate kar sakta hai. Usable devices ko repair karne se lifespan badhti hai; authorized recycling facilities valuable materials recover aur hazardous components safely manage kar sakti hain."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_hi_native",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "इलेक्ट्रॉनिक कचरे का अनुचित निपटान मिट्टी और पानी को दूषित कर सकता है। मरम्मत और अधिकृत पुनर्चक्रण उपकरणों की आयु बढ़ाने, सामग्री वापस पाने और खतरनाक घटकों के सुरक्षित प्रबंधन में सहायक हैं।",
+          "after": "इलेक्ट्रॉनिक कचरे का अनुचित निपटान मिट्टी और पानी को दूषित कर सकता है। उपयोग योग्य उपकरणों की मरम्मत उनकी आयु बढ़ाती है; अधिकृत पुनर्चक्रण केंद्र मूल्यवान सामग्री वापस प्राप्त कर सकते हैं और खतरनाक घटकों का सुरक्षित प्रबंधन कर सकते हैं।"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_hi_romanized",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Electronic kachre ka anuchit niptaan mitti aur paani ko dooshit kar sakta hai. Marammat aur adhikrit punarchakran upkaranon ki aayu badhane, samagri wapas paane aur khatarnak ghatakon ke surakshit prabandhan mein sahayak hain.",
+          "after": "Electronic kachre ka anuchit niptaan mitti aur paani ko dooshit kar sakta hai. Upyog yogya upkaranon ki marammat unki aayu badhati hai; adhikrit punarchakran kendra mulyavan samagri wapas prapt kar sakte hain aur khatarnak ghatakon ka surakshit prabandhan kar sakte hain."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_ta_codemixed",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Improper electronic waste disposal soil and water ai contaminate pannalaam. Device repairs and authorized recycling lifespan ai extend pannavum materials ai recover pannavum hazardous components ai safely manage pannavum udhavugindrana.",
+          "after": "Improper electronic waste disposal soil and water ai contaminate pannalaam. Usable devices ai repair pannuvadhu lifespan ai extend pannudhu; authorized recycling facilities valuable materials ai recover panni hazardous components ai safely manage panna mudiyum."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_ta_native",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "மின்னணுக் கழிவுகளை முறையற்ற வகையில் அகற்றுவது மண்ணையும் நீரையும் மாசுபடுத்தலாம். பழுதுபார்த்தலும் அங்கீகரிக்கப்பட்ட மறுசுழற்சியும் சாதன ஆயுளை நீட்டிக்கவும் பொருட்களை மீட்கவும் ஆபத்தான கூறுகளைப் பாதுகாப்பாகக் கையாளவும் உதவுகின்றன.",
+          "after": "மின்னணுக் கழிவுகளை முறையற்ற வகையில் அகற்றுவது மண்ணையும் நீரையும் மாசுபடுத்தலாம். பயன்படுத்தக்கூடிய சாதனங்களைப் பழுதுபார்ப்பது அவற்றின் ஆயுளை நீட்டிக்கிறது; அங்கீகரிக்கப்பட்ட மறுசுழற்சி நிலையங்கள் மதிப்புமிக்க பொருட்களை மீட்டெடுத்து ஆபத்தான கூறுகளைப் பாதுகாப்பாகக் கையாள முடியும்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_ta_romanized",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Minnanu kazhivugalai muraiyatra vagaiyil agatruvadhu mannaiyum neeraiyum maasupaduthalaam. Pazhudhu paarthalum angeegarikkappatta marusuzharchiyum saadhana aayulai neettikkavum porutkalai meetkavum aabathaana koorugalai paadhukaappaaga kaiyaalavum udhavugindrana.",
+          "after": "Minnanu kazhivugalai muraiyatra vagaiyil agatruvadhu mannaiyum neeraiyum maasupaduthalaam. Payanpaduthakkoodiya saadhanangalai pazhudhu paarppadhu avatrin aayulai neettikkiradhu; angeegarikkappatta marusuzharchi nilaiyangal madhippumikka porutkalai meetteduththu aabathaana koorugalai paadhukaappaaga kaiyaala mudiyum."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_te_codemixed",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Improper electronic waste disposal soil and water ni contaminate cheyavachchu. Device repairs and authorized recycling valla lifespan peruguthundi, valuable materials recover avuthaayi, hazardous components safely manage cheyavachchu.",
+          "after": "Improper electronic waste disposal soil and water ni contaminate cheyavachchu. Usable devices ni repair chesthe vaati lifespan peruguthundi; authorized recycling facilities valuable materials recover chesi hazardous components ni safely manage cheyagalavu."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_te_native",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "ఎలక్ట్రానిక్ వ్యర్థాలను సరిగా పారవేయకపోతే నేల, నీరు కలుషితం కావచ్చు. మరమ్మతులు, అధీకృత రీసైక్లింగ్ కేంద్రాల వినియోగం పరికరాల జీవితకాలాన్ని పెంచి విలువైన పదార్థాలను తిరిగి పొందడానికి, ప్రమాదకర భాగాలను సురక్షితంగా నిర్వహించడానికి సహాయపడతాయి.",
+          "after": "ఎలక్ట్రానిక్ వ్యర్థాలను సరిగా పారవేయకపోతే నేల, నీరు కలుషితం కావచ్చు. ఉపయోగించగల పరికరాలకు మరమ్మతులు చేయడం వాటి ఉపయోగకాలాన్ని పెంచుతుంది; అధీకృత రీసైక్లింగ్ కేంద్రాలు విలువైన పదార్థాలను తిరిగి పొందడంలో, ప్రమాదకర భాగాలను సురక్షితంగా నిర్వహించడంలో సహాయపడతాయి."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT027_te_romanized",
+      "intent_id": "INT027",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Separate device-life extension by repair from valuable-material recovery and hazardous-component handling by authorized recycling; retain two sentences.",
+      "fields": {
+        "reference": {
+          "before": "Electronic vyarthaalanu sarigaa paaraveyakapothe nela, neeru kalushitham kaavachchu. Marammathulu, adheekrutha reesaikling kendraala viniyogam parikaraala jeevithakaalaanni penchi viluvaina padaarthaalanu thirigi pondadaaniki, pramaadakara bhaagaalanu surakshithangaa nirvahinchadaaniki sahaayapadathaayi.",
+          "after": "Electronic vyarthaalanu sarigaa paaraveyakapothe nela, neeru kalushitham kaavachchu. Upayoginchagala parikaraalaku marammathulu cheyadam vaati upayogakaalaanni penchuthundi; adheekrutha reesaikling kendraalu viluvaina padaarthaalanu thirigi pondadamlo, pramaadakara bhaagaalanu surakshithangaa nirvahinchadamlo sahaayapadathaayi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_en_english",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_hi_codemixed",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_hi_native",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_hi_romanized",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_ta_codemixed",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_ta_native",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_ta_romanized",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_te_codemixed",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_te_native",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT037_te_romanized",
+      "intent_id": "INT037",
+      "review_type": "ai_assisted",
+      "source_assessment": "uncertain",
+      "change_sources": [
+        "cross_form_consistency",
+        "uncertainty_adjudication"
+      ],
+      "reason": "Regular monitoring means recurring monitoring, not necessarily uninterrupted monitoring; use the common Tamil reference with recurring intervals.",
+      "fields": {
+        "reference": {
+          "before": "உள்ளீட்டுத் தரவு தேவையான தரநிலைகளைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே தொடர்ச்சியான கண்காணிப்பு அவசியம்.",
+          "after": "உள்ளீட்டுத் தரவு தேவையான தர அளவுகோல்களைப் பூர்த்தி செய்தால், முன்மொழியப்பட்ட அமைப்பு செயலாக்க நேரத்தைக் குறைக்கக்கூடும். ஆனால் முழுமையற்ற பதிவுகள் சரிபார்ப்பின்றி ஏற்றுக்கொள்ளப்பட்டால், அதனால் ஏற்படும் பிழைகள் எதிர்பார்க்கப்படும் செயல்திறன் மேம்பாட்டின் பயன்களை விட அதிகமாக இருக்கலாம். எனவே சீரான இடைவெளிகளில் கண்காணிப்பது அவசியம்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT041_hi_codemixed",
+      "intent_id": "INT041",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Natural Hindi-English ordering clauses; preserve immediate succession and the unique order.",
+      "fields": {
+        "text": {
+          "before": "A, B, C aur D chaar tasks one at a time complete karne hain. A ko C se before karna hai. B immediately after A hona chahiye. D after C hona chahiye. Only valid order reason ke saath bataiye.",
+          "after": "A, B, C aur D chaar tasks one at a time complete karne hain. A ko C se pehle complete karna hai. B ko A ke immediately baad complete karna hai. D ko C ke baad complete karna hai. Only valid order reason ke saath bataiye."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT043_hi_codemixed",
+      "intent_id": "INT043",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Separate marks and attendance clauses; retain all thresholds, values and submission timing.",
+      "fields": {
+        "text": {
+          "before": "Scholarship ke liye minimum 80 marks, minimum 90 percent attendance aur deadline se pehle application submit karna required hai. Asha ke 85 marks, 92 percent attendance hain; usne deadline se pehle submit kiya. Ravi ke 95 marks, 85 percent attendance hain; usne deadline se pehle submit kiya. Meena ke 88 marks, 95 percent attendance hain lekin usne late submit kiya. Kaun qualify karta hai aur kyon?",
+          "after": "Scholarship ke liye minimum 80 marks, minimum 90 percent attendance aur deadline se pehle application submit karna required hai. Asha ko 85 marks mile hain aur uski attendance 92 percent hai; usne deadline se pehle submit kiya. Ravi ko 95 marks mile hain aur uski attendance 85 percent hai; usne deadline se pehle submit kiya. Meena ko 88 marks mile hain aur uski attendance 95 percent hai lekin usne late submit kiya. Kaun qualify karta hai aur kyon?"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT043_hi_native",
+      "intent_id": "INT043",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Separate marks and attendance clauses; retain all thresholds, values and submission timing.",
+      "fields": {
+        "text": {
+          "before": "छात्रवृत्ति के लिए कम से कम 80 अंक, कम से कम 90 प्रतिशत उपस्थिति और समय सीमा से पहले आवेदन जमा करना आवश्यक है। आशा के 85 अंक और 92 प्रतिशत उपस्थिति है; उसने समय सीमा से पहले आवेदन जमा किया। रवि के 95 अंक और 85 प्रतिशत उपस्थिति है; उसने समय सीमा से पहले आवेदन जमा किया। मीना के 88 अंक और 95 प्रतिशत उपस्थिति है लेकिन उसने देर से आवेदन जमा किया। कौन पात्र है और क्यों?",
+          "after": "छात्रवृत्ति के लिए कम से कम 80 अंक, कम से कम 90 प्रतिशत उपस्थिति और समय सीमा से पहले आवेदन जमा करना आवश्यक है। आशा को 85 अंक मिले हैं और उसकी उपस्थिति 92 प्रतिशत है; उसने समय सीमा से पहले आवेदन जमा किया। रवि को 95 अंक मिले हैं और उसकी उपस्थिति 85 प्रतिशत है; उसने समय सीमा से पहले आवेदन जमा किया। मीना को 88 अंक मिले हैं और उसकी उपस्थिति 95 प्रतिशत है लेकिन उसने देर से आवेदन जमा किया। कौन पात्र है और क्यों?"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT043_hi_romanized",
+      "intent_id": "INT043",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Separate marks and attendance clauses; retain all thresholds, values and submission timing.",
+      "fields": {
+        "text": {
+          "before": "Chhatravritti ke liye kam se kam 80 ank, kam se kam 90 pratishat upasthiti aur samay seema se pehle aavedan jama karna avashyak hai. Aasha ke 85 ank aur 92 pratishat upasthiti hai; usne samay seema se pehle aavedan jama kiya. Ravi ke 95 ank aur 85 pratishat upasthiti hai; usne samay seema se pehle aavedan jama kiya. Meena ke 88 ank aur 95 pratishat upasthiti hai lekin usne der se aavedan jama kiya. Kaun paatra hai aur kyon?",
+          "after": "Chhatravritti ke liye kam se kam 80 ank, kam se kam 90 pratishat upasthiti aur samay seema se pehle aavedan jama karna avashyak hai. Aasha ko 85 ank mile hain aur uski upasthiti 92 pratishat hai; usne samay seema se pehle aavedan jama kiya. Ravi ko 95 ank mile hain aur uski upasthiti 85 pratishat hai; usne samay seema se pehle aavedan jama kiya. Meena ko 88 ank mile hain aur uski upasthiti 95 pratishat hai lekin usne der se aavedan jama kiya. Kaun paatra hai aur kyon?"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT045_te_codemixed",
+      "intent_id": "INT045",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify the Roman Telugu interrogative (ye rather than ee); preserve the truth conditions.",
+      "fields": {
+        "text": {
+          "before": "A, B, C ane three boxes lo total exactly one prize undi. Kinda unna three statements lo exactly one statement maathrame true. Statement A: Prize A box lo ledu. Statement B: Prize C box lo undi. Statement C: Prize C box lo ledu. Prize ee box lo undo statements true or false ani evaluate chesi explain cheyandi.",
+          "after": "A, B, C ane three boxes lo total exactly one prize undi. Kinda unna three statements lo exactly one statement maathrame true. Statement A: Prize A box lo ledu. Statement B: Prize C box lo undi. Statement C: Prize C box lo ledu. Prize ye box lo undo statements true or false ani evaluate chesi explain cheyandi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT045_te_romanized",
+      "intent_id": "INT045",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify the Roman Telugu interrogative (ye rather than ee); preserve the truth conditions.",
+      "fields": {
+        "text": {
+          "before": "A, B, C ane moodu pettelalo moththam oke bahumathi undi. Kindi moodu vaakyaalalo sariggaa okati maathrame nijam. Vaakyam A: Bahumathi A pettelo ledu. Vaakyam B: Bahumathi C pettelo undi. Vaakyam C: Bahumathi C pettelo ledu. Bahumathi ee pettelo undo prathi vaakyam nijamaa kaadaa ani pariseelinchi vivarinchandi.",
+          "after": "A, B, C ane moodu pettelalo moththam oke bahumathi undi. Kindi moodu vaakyaalalo sariggaa okati maathrame nijam. Vaakyam A: Bahumathi A pettelo ledu. Vaakyam B: Bahumathi C pettelo undi. Vaakyam C: Bahumathi C pettelo ledu. Bahumathi ye pettelo undo prathi vaakyam nijamaa kaadaa ani pariseelinchi vivarinchandi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT055_te_native",
+      "intent_id": "INT055",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Straight means uncurved, not necessarily upright; retain the same geometry and maximum-area reference.",
+      "fields": {
+        "text": {
+          "before": "ఒక దీర్ఘచతురస్రాకార తోటను నిటారుగా ఉన్న గోడ పక్కన నిర్మిస్తున్నారు. మిగిలిన మూడు వైపులా మాత్రమే కంచె అవసరం. సరిగ్గా 60 మీటర్ల కంచె అందుబాటులో ఉంది. తోట పొడవు మరియు వెడల్పు ధనాత్మకంగా ఉంటాయి. సాధ్యమైన గరిష్ఠ వైశాల్యం ఎన్ని చదరపు మీటర్లు?",
+          "after": "ఒక దీర్ఘచతురస్రాకార తోటను వంపు లేని గోడ పక్కన నిర్మిస్తున్నారు. మిగిలిన మూడు వైపులా మాత్రమే కంచె అవసరం. సరిగ్గా 60 మీటర్ల కంచె అందుబాటులో ఉంది. తోట పొడవు మరియు వెడల్పు ధనాత్మకంగా ఉంటాయి. సాధ్యమైన గరిష్ఠ వైశాల్యం ఎన్ని చదరపు మీటర్లు?"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT055_te_romanized",
+      "intent_id": "INT055",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Straight means uncurved, not necessarily upright; retain the same geometry and maximum-area reference.",
+      "fields": {
+        "text": {
+          "before": "Oka deerghachathurasraakaara thotanu nitaaarugaa unna goda pakkana nirmisthunnaaru. Migilina moodu vaipulaa maathrame kanche avasaram. Sariggaa 60 meetarla kanche andubaatulo undi. Thota podavu mariyu vedalpu dhanaathmakangaa untaayi. Saadhyamaina garishtha vaisaalyam enni chadarapu meetarlu?",
+          "after": "Oka deerghachathurasraakaara thotanu vampu leni goda pakkana nirmisthunnaaru. Migilina moodu vaipulaa maathrame kanche avasaram. Sariggaa 60 meetarla kanche andubaatulo undi. Thota podavu mariyu vedalpu dhanaathmakangaa untaayi. Saadhyamaina garishtha vaisaalyam enni chadarapu meetarlu?"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT056_ta_native",
+      "intent_id": "INT056",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify that integer includes negative, zero and positive inputs.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_even(n)\nமுழு எண் n இரட்டைப்படை எனில் True, இல்லையெனில் False கொடுங்கள்.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_even(n)\nn ஒரு முழு; அது எதிர்மறை எண்ணாகவோ, பூச்சியமாகவோ, நேர்மறை எண்ணாகவோ இருக்கலாம். n இரட்டைப்படை எண் எனில் True, இல்லையெனில் False கொடுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT056_ta_romanized",
+      "intent_id": "INT056",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify that integer includes negative, zero and positive inputs.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_even(n)\nMuzhu en n irattaippadai enil True, illaiyenil False kodungal.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_even(n)\nn oru muzhu; adhu edhirmarai ennaagavo, poochiyamaagavo, nermarai ennaagavo irukkalaam. n irattaippadai en enil True, illaiyenil False kodungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT058_ta_native",
+      "intent_id": "INT058",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use the signed integer domain consistently; retain nonempty list and maximum element.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nfind_max(nums)\nகாலியாக இல்லாத முழு எண்களின் பட்டியலில் மிகப்பெரிய எண்ணைக் கொடுங்கள்.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nfind_max(nums)\nமுழுக்கள் (எதிர்மறை, பூச்சியம் அல்லது நேர்மறை எண்கள்) அடங்கிய காலியல்லாத பட்டியலில் மிகப்பெரிய எண்ணைக் கொடுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT058_ta_romanized",
+      "intent_id": "INT058",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use the signed integer domain consistently; retain nonempty list and maximum element.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nfind_max(nums)\nKaaliyaaga illaadha muzhu engalin pattiyalil migapperiya ennai kodungal.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nfind_max(nums)\nMuzhukkal (edhirmarai, poochiyam alladhu nermarai engal) adangiya kaaliyaaga illaadha pattiyalil migapperiya ennai kodungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT059_ta_native",
+      "intent_id": "INT059",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use signed integers and explicit absent-target rule; retain distinct ascending list, binary search and zero-based index.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nbinary_search(a, target)\nஏறுவரிசையில் உள்ள வேறுபட்ட முழு எண்களின் பட்டியலில் இருமத் தேடலைப் பயன்படுத்தி இலக்கின் சுழியிலிருந்து தொடங்கும் குறியீட்டைக் கொடுங்கள். இல்லையெனில் -1 கொடுங்கள்.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nbinary_search(a, target)\nஏறுவரிசையில் உள்ள வேறுபட்ட முழுக்கள் (எதிர்மறை, பூச்சியம் அல்லது நேர்மறை எண்கள்) அடங்கிய பட்டியலில் இருமத் தேடலைப் பயன்படுத்தி இலக்கின் சுழியிலிருந்து தொடங்கும் குறியீட்டைக் கொடுங்கள். இலக்கு பட்டியலில் இல்லை என்றால் -1 கொடுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT059_ta_romanized",
+      "intent_id": "INT059",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use signed integers and explicit absent-target rule; retain distinct ascending list, binary search and zero-based index.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nbinary_search(a, target)\nEruvarisaiyil ulla verupatta muzhu engalin pattiyalil iruma thedalai payanpaduththi ilakkin suzhiyilirundhu thodangum kuriyeettai kodungal. Illaiyenil -1 kodungal.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nbinary_search(a, target)\nEruvarisaiyil ulla verupatta muzhukkal (edhirmarai, poochiyam alladhu nermarai engal) adangiya pattiyalil iruma thedalai payanpaduththi ilakkin suzhiyilirundhu thodangum kuriyeettai kodungal. Ilakku pattiyalil illai enraal -1 kodungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT060_ta_native",
+      "intent_id": "INT060",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify signed integer inputs and the below-two exclusion.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_prime(n)\nமுழு எண் n பகா எண் எனில் True, இல்லையெனில் False கொடுங்கள். 2 ஐ விடச் சிறிய எண்கள் பகா எண்கள் அல்ல.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_prime(n)\nn ஒரு முழு; அது எதிர்மறை எண்ணாகவோ, பூச்சியமாகவோ, நேர்மறை எண்ணாகவோ இருக்கலாம். n பகா எண் எனில் True, இல்லையெனில் False கொடுங்கள். 2 ஐ விடச் சிறிய முழுக்கள் பகா எண்கள் அல்ல."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT060_ta_romanized",
+      "intent_id": "INT060",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify signed integer inputs and the below-two exclusion.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_prime(n)\nMuzhu en n pagaa en enil True, illaiyenil False kodungal. 2 ai vida siriya engal pagaa engal alla.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_prime(n)\nn oru muzhu; adhu edhirmarai ennaagavo, poochiyamaagavo, nermarai ennaagavo irukkalaam. n pagaa en enil True, illaiyenil False kodungal. 2 ai vida siriya muzhukkal pagaa engal alla."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT062_ta_native",
+      "intent_id": "INT062",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use signed integers; retain first-occurrence order and new-list requirement.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nremove_duplicates(nums)\nமுழு எண்களின் பட்டியலில் மீண்டும் வரும் எண்களை நீக்கி முதலில் தோன்றிய வரிசையைப் பாதுகாத்துப் புதிய பட்டியலைக் கொடுங்கள்.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nremove_duplicates(nums)\nமுழுக்கள் (எதிர்மறை, பூச்சியம் அல்லது நேர்மறை எண்கள்) அடங்கிய பட்டியலில் மீண்டும் வரும் எண்களை நீக்கி முதலில் தோன்றிய வரிசையைப் பாதுகாத்துப் புதிய பட்டியலைக் கொடுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT062_ta_romanized",
+      "intent_id": "INT062",
+      "review_type": "ai_assisted",
+      "source_assessment": null,
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Use signed integers; retain first-occurrence order and new-list requirement.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nremove_duplicates(nums)\nMuzhu engalin pattiyalil meendum varum engalai neekki mudhalil thondriya varisaiyai paadhugaathu pudhiya pattiyalai kodungal.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nremove_duplicates(nums)\nMuzhukkal (edhirmarai, poochiyam alladhu nermarai engal) adangiya pattiyalil meendum varum engalai neekki mudhalil thondriya varisaiyai paadhugaathu pudhiya pattiyalai kodungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT063_ta_native",
+      "intent_id": "INT063",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify matching and nesting of brackets; retain bracket-only input and empty-string rule.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_balanced(s)\nஉள்ளீட்டுச் சரத்தில் (), [] மற்றும் {} அடைப்புக்குறிகள் மட்டுமே உள்ளன. ஒவ்வொரு திறப்புக் குறியும் சரியான மூடல் குறியுடன் சரியான உள்ளமைப்பில் இருந்தால் True கொடுங்கள். இல்லையெனில் False கொடுங்கள். காலிச் சரம் சமநிலையானது.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nis_balanced(s)\nஉள்ளீட்டுச் சரத்தில் (), [] மற்றும் {} அடைப்புக்குறிகள் மட்டுமே உள்ளன. ஒவ்வொரு திறப்பு அடைப்புக்குறிக்கும் அதற்குரிய மூடல் அடைப்புக்குறி சரியான வரிசையில் பொருந்தி, ஒன்றுக்குள் ஒன்று வரும் அடைப்புக்குறிகளும் சரியாக மூடப்பட்டிருந்தால் True கொடுங்கள். இல்லையெனில் False கொடுங்கள். காலிச் சரம் சமநிலையானது."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT063_ta_romanized",
+      "intent_id": "INT063",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "review_proposal"
+      ],
+      "reason": "Clarify matching and nesting of brackets; retain bracket-only input and empty-string rule.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_balanced(s)\nUlleettu sarathil (), [] matrum {} adaippukkurigal mattume ullana. Ovvoru thirappu kuriyum sariyaana moodal kuriyudan sariyaana ullamaippil irundhaal True kodungal. Illaiyenil False kodungal. Kaali saram samanilaiyaanadhu.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nis_balanced(s)\nUlleettu sarathil (), [] matrum {} adaippukkurigal mattume ullana. Ovvoru thirappu adaippukkurikkum adharkuriya moodal adaippukkuri sariyaana varisaiyil porundhi, ondrukkul ondru varum adaippukkurigalum sariyaaga moodappattirundhaal True kodungal. Illaiyenil False kodungal. Kaali saram samanilaiyaanadhu."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_en_english",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Write a Python 3 function following this specification. Return the result instead of printing it.\nmerge_intervals(intervals)\nGiven a list of closed integer intervals [start, end] with start <= end, merge intervals that overlap or share an endpoint. Do not merge intervals solely because their endpoints differ by 1. Return a list of lists sorted by start. Return an empty list for empty input.",
+          "after": "Write a Python 3 function following this specification. Return the result instead of printing it.\nmerge_intervals(intervals)\nGiven a list of closed integer intervals [start, end] with start <= end, merge intervals that overlap or share an endpoint. Do not merge disjoint intervals solely because the end of one is 1 less than the start of the other. Return a list of lists sorted by start. Return an empty list for empty input."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_hi_codemixed",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nmerge_intervals(intervals)\n[start, end] format wale closed integer intervals ki list mein start <= end hai. Overlapping ya same endpoint share karne wale intervals merge kijiye. Sirf endpoints mein 1 ka difference hone par intervals merge mat kijiye. Start ke ascending order mein sorted list of lists return kijiye. Empty input par empty list return kijiye.",
+          "after": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nmerge_intervals(intervals)\n[start, end] format wale closed integer intervals ki list mein start <= end hai. Overlapping ya same endpoint share karne wale intervals merge kijiye. Disjoint intervals ko sirf isliye merge mat kijiye ki ek ka end doosre ke start se 1 kam hai. Start ke ascending order mein sorted list of lists return kijiye. Empty input par empty list return kijiye."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_hi_native",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nmerge_intervals(intervals)\n[आरंभ, अंत] रूप वाले बंद पूर्णांक अंतरालों की सूची में आरंभ <= अंत है। अतिव्यापी या समान छोर वाले अंतरालों को मिलाइए। केवल छोरों के बीच 1 का अंतर होने पर उन्हें न मिलाएँ। आरंभ के आरोही क्रम में सूचियों की सूची लौटाइए। खाली इनपुट पर खाली सूची लौटाइए।",
+          "after": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nmerge_intervals(intervals)\n[आरंभ, अंत] रूप वाले बंद पूर्णांक अंतरालों की सूची में आरंभ <= अंत है। अतिव्यापी या समान छोर वाले अंतरालों को मिलाइए। अलग-अलग अंतरालों को केवल इसलिए न मिलाएँ कि एक का अंत दूसरे के आरंभ से 1 कम है। आरंभ के आरोही क्रम में सूचियों की सूची लौटाइए। खाली इनपुट पर खाली सूची लौटाइए।"
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_hi_romanized",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nmerge_intervals(intervals)\n[aarambh, ant] roop wale band poornaank antaraalon ki soochi mein aarambh <= ant hai. Ativyaapi ya samaan chhor wale antaraalon ko milaiye. Keval chhoron ke beech 1 ka antar hone par unhen na milaayen. Aarambh ke aarohi kram mein soochiyon ki soochi lautaiye. Khaali input par khaali soochi lautaiye.",
+          "after": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nmerge_intervals(intervals)\n[aarambh, ant] roop wale band poornaank antaraalon ki soochi mein aarambh <= ant hai. Ativyaapi ya samaan chhor wale antaraalon ko milaiye. Alag-alag antaraalon ko keval isliye na milaayen ki ek ka ant doosre ke aarambh se 1 kam hai. Aarambh ke aarohi kram mein soochiyon ki soochi lautaiye. Khaali input par khaali soochi lautaiye."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_ta_codemixed",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nmerge_intervals(intervals)\n[start, end] format la start <= end irukkura closed integer intervals list kudukkappadum. Overlapping or same endpoint share pannura intervals ai merge pannunga. Endpoints difference 1 mattum irundhaa merge panna vendaam. Start padi ascending sorted list of lists return pannunga. Empty input ku empty list return pannunga.",
+          "after": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nmerge_intervals(intervals)\n[start, end] format la start <= end irukkura closed integer intervals list kudukkappadum. Overlapping or same endpoint share pannura intervals ai merge pannunga. Disjoint intervals la ondrin end matronrin start ai vida 1 kammiyaaga irukku enbadharkaaga mattum merge panna vendaam. Start padi ascending sorted list of lists return pannunga. Empty input ku empty list return pannunga."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_ta_native",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "cross_form_consistency",
+        "review_proposal"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nmerge_intervals(intervals)\n[தொடக்கம், முடிவு] வடிவிலான மூடிய முழு எண் இடைவெளிகளின் பட்டியலில் தொடக்கம் <= முடிவு. ஒன்றுடன் ஒன்று மேலிடும் அல்லது ஒரே முனைப்புள்ளியைப் பகிரும் இடைவெளிகளை இணைக்கவும். முனைப்புள்ளிகளுக்கு இடையே 1 வித்தியாசம் இருப்பதால் மட்டும் இணைக்க வேண்டாம். தொடக்க மதிப்பின் ஏறுவரிசையில் பட்டியல்களின் பட்டியலைக் கொடுங்கள். காலி உள்ளீட்டுக்குக் காலிப் பட்டியலைக் கொடுங்கள்.",
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nmerge_intervals(intervals)\n[தொடக்கம், முடிவு] வடிவிலான மூடிய இடைவெளிகளின் பட்டியல் கொடுக்கப்பட்டுள்ளது. தொடக்கமும் முடிவும் முழுக்கள் (எதிர்மறை, பூச்சியம் அல்லது நேர்மறை); தொடக்கம் <= முடிவு. ஒன்றுடன் ஒன்று மேலிடும் அல்லது ஒரே முனைப்புள்ளியைப் பகிரும் இடைவெளிகளை இணைக்கவும். ஒன்றுடன் ஒன்று மேலிடாத இடைவெளிகளில் ஒன்றின் முடிவு மற்றொன்றின் தொடக்கத்தை விட 1 குறைவாக இருப்பதால் மட்டும் அவற்றை இணைக்க வேண்டாம். தொடக்க மதிப்பின் ஏறுவரிசையில் பட்டியல்களின் பட்டியலைக் கொடுங்கள். காலி உள்ளீட்டுக்குக் காலிப் பட்டியலைக் கொடுங்கள்."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_ta_romanized",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "cross_form_consistency",
+        "review_proposal"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nmerge_intervals(intervals)\n[thodakkam, mudivu] vadivilaana moodiya muzhu en idaiveligalin pattiyalil thodakkam <= mudivu. Ondrudan ondru melidum alladhu ore munaippulliyai pagirum idaiveligalai inaikkavum. Munaippulligalukku idaiye 1 viththiyaasam iruppadhaal mattum inaikka vendaam. Thodakka madhippin eruvarisaiyil pattiyalgalin pattiyalai kodungal. Kaali ulleettukku kaali pattiyalai kodungal.",
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nmerge_intervals(intervals)\n[thodakkam, mudivu] vadivilaana moodiya idaiveligalin pattiyal kodukkappattulladhu. Thodakkamum mudivum muzhukkal (edhirmarai, poochiyam alladhu nermarai); thodakkam <= mudivu. Ondrudan ondru melidum alladhu ore munaippulliyai pagirum idaiveligalai inaikkavum. Ondrudan ondru melidaadha idaiveligalil ondrin mudivu matronrin thodakkathai vida 1 kuraivaaga iruppadhaal mattum avatrai inaikka vendaam. Thodakka madhippin eruvarisaiyil pattiyalgalin pattiyalai kodungal. Kaali ulleettukku kaali pattiyalai kodungal."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_te_codemixed",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept",
+      "change_sources": [
+        "cross_form_consistency"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nmerge_intervals(intervals)\n[start, end] format lo start <= end unna closed integer intervals list lo overlapping or same endpoint share chese intervals ni merge cheyandi. Endpoints madhya 1 difference undi ane kaaranamtho maathrame merge cheyakandi. Start prakaaram ascending sorted list of lists return cheyandi. Empty input ki empty list return cheyandi.",
+          "after": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nmerge_intervals(intervals)\n[start, end] format lo start <= end unna closed integer intervals list lo overlapping or same endpoint share chese intervals ni merge cheyandi. Disjoint intervals lo oka daani end maroka daani start kante 1 thakkuva undi ane kaaranamtho maathrame merge cheyakandi. Start prakaaram ascending sorted list of lists return cheyandi. Empty input ki empty list return cheyandi."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_te_native",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "cross_form_consistency",
+        "review_proposal"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nmerge_intervals(intervals)\n[ప్రారంభం, ముగింపు] రూపంలోని మూసిన పూర్ణాంక అంతరాల జాబితాలో ప్రారంభం <= ముగింపు ఉంటుంది. అతివ్యాప్తి చెందే లేదా ఒకే చివరి బిందువును పంచుకునే అంతరాలను విలీనం చేయండి. చివరి బిందువుల మధ్య 1 తేడా ఉన్నంత మాత్రాన వాటిని విలీనం చేయవద్దు. ప్రారంభ విలువల ఆరోహణ క్రమంలో జాబితాల జాబితాను ఇవ్వండి. ఖాళీ ఇన్పుట్ అయితే ఖాళీ జాబితాను ఇవ్వండి.",
+          "after": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nmerge_intervals(intervals)\n[ప్రారంభం, ముగింపు] రూపంలోని మూసిన పూర్ణాంక అంతరాల జాబితాలో ప్రారంభం <= ముగింపు ఉంటుంది. అతివ్యాప్తి చెందే లేదా ఒక అంతరం ముగింపు బిందువు మరొక అంతరం ప్రారంభ బిందువుతో సమానంగా ఉండే అంతరాలను విలీనం చేయండి. అతివ్యాప్తి చెందని అంతరాల్లో ఒక దాని ముగింపు మరొక దాని ప్రారంభం కంటే 1 తక్కువగా ఉందనే కారణంతో మాత్రమే వాటిని విలీనం చేయవద్దు. ప్రారంభ విలువల ఆరోహణ క్రమంలో జాబితాల జాబితాను ఇవ్వండి. ఖాళీ ఇన్పుట్ అయితే ఖాళీ జాబితాను ఇవ్వండి."
+        }
+      }
+    },
+    {
+      "prompt_id": "INT064_te_romanized",
+      "intent_id": "INT064",
+      "review_type": "ai_assisted",
+      "source_assessment": "accept_with_corrections",
+      "change_sources": [
+        "cross_form_consistency",
+        "review_proposal"
+      ],
+      "reason": "Clarify shared-endpoint merging and that disjoint intervals separated by one must not merge; retain closed signed integer endpoints and sorted return.",
+      "fields": {
+        "text": {
+          "before": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nmerge_intervals(intervals)\n[praarambham, mugimpu] roopamloni moosina poornaanka antharaala jaabithaalo praarambham <= mugimpu untundi. Athivyaapthi chende ledaa oke chivari binduvunu panchukune antharaalanu vileenam cheyandi. Chivari binduvula madhya 1 thedaa unnantha maathraana vaatini vileenam cheyavaddu. Praarambha viluvala aarohana kramamlo jaabithaala jaabithaanu ivvandi. Khaali input ayithe khaali jaabitha ivvandi.",
+          "after": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nmerge_intervals(intervals)\n[praarambham, mugimpu] roopamloni moosina poornaanka antharaala jaabithaalo praarambham <= mugimpu untundi. Athivyaapthi chende ledaa oka antharam mugimpu binduvu maroka antharam praarambha binduvutho samaanangaa unde antharaalanu vileenam cheyandi. Athivyaapthi chendani antharaallo oka daani mugimpu maroka daani praarambham kante 1 thakkuvagaa undane kaaranamtho maathrame vaatini vileenam cheyavaddu. Praarambha viluvala aarohana kramamlo jaabithaala jaabithaanu ivvandi. Khaali input ayithe khaali jaabitha ivvandi."
+        }
+      }
+    }
+  ]
+}
