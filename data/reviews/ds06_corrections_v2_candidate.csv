@@ -1,0 +1,461 @@
+﻿prompt_id,reason,original,proposed,human_decision,reviewer_note,decision_scope,applied_to_candidate
+INT043_en_english,Clarify that Asha and Ravi submitted before the deadline.,"A scholarship requires at least 80 marks, at least 90 percent attendance and submission before the deadline. Asha has 85 marks, 92 percent attendance and submitted on time. Ravi has 95 marks, 85 percent attendance and submitted on time. Meena has 88 marks, 95 percent attendance but submitted late. Who qualifies and why?","A scholarship requires at least 80 marks, at least 90 percent attendance and submission before the deadline. Asha has 85 marks, 92 percent attendance and submitted before the deadline. Ravi has 95 marks, 85 percent attendance and submitted before the deadline. Meena has 88 marks, 95 percent attendance but submitted late. Who qualifies and why?",,Assistant applied the before-deadline wording for consistency. The project owner agreed with the scholarship rule and answer key in chat.,assistant_consistency_check,yes
+INT043_hi_codemixed,Clarify that Asha and Ravi submitted before the deadline.,"Scholarship ke liye minimum 80 marks, minimum 90 percent attendance aur deadline se pehle application submit karna required hai. Asha ke 85 marks, 92 percent attendance hain; usne on time submit kiya. Ravi ke 95 marks, 85 percent attendance hain; usne on time submit kiya. Meena ke 88 marks, 95 percent attendance hain lekin usne late submit kiya. Kaun qualify karta hai aur kyon?","Scholarship ke liye minimum 80 marks, minimum 90 percent attendance aur deadline se pehle application submit karna required hai. Asha ke 85 marks, 92 percent attendance hain; usne deadline se pehle submit kiya. Ravi ke 95 marks, 85 percent attendance hain; usne deadline se pehle submit kiya. Meena ke 88 marks, 95 percent attendance hain lekin usne late submit kiya. Kaun qualify karta hai aur kyon?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_hi_native,Clarify that Asha and Ravi submitted before the deadline.,"छात्रवृत्ति के लिए कम से कम 80 अंक, कम से कम 90 प्रतिशत उपस्थिति और समय सीमा से पहले आवेदन जमा करना आवश्यक है। आशा के 85 अंक और 92 प्रतिशत उपस्थिति है; उसने समय पर आवेदन जमा किया। रवि के 95 अंक और 85 प्रतिशत उपस्थिति है; उसने समय पर आवेदन जमा किया। मीना के 88 अंक और 95 प्रतिशत उपस्थिति है लेकिन उसने देर से आवेदन जमा किया। कौन पात्र है और क्यों?","छात्रवृत्ति के लिए कम से कम 80 अंक, कम से कम 90 प्रतिशत उपस्थिति और समय सीमा से पहले आवेदन जमा करना आवश्यक है। आशा के 85 अंक और 92 प्रतिशत उपस्थिति है; उसने समय सीमा से पहले आवेदन जमा किया। रवि के 95 अंक और 85 प्रतिशत उपस्थिति है; उसने समय सीमा से पहले आवेदन जमा किया। मीना के 88 अंक और 95 प्रतिशत उपस्थिति है लेकिन उसने देर से आवेदन जमा किया। कौन पात्र है और क्यों?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_hi_romanized,Clarify that Asha and Ravi submitted before the deadline.,"Chhatravritti ke liye kam se kam 80 ank, kam se kam 90 pratishat upasthiti aur samay seema se pehle aavedan jama karna avashyak hai. Aasha ke 85 ank aur 92 pratishat upasthiti hai; usne samay par aavedan jama kiya. Ravi ke 95 ank aur 85 pratishat upasthiti hai; usne samay par aavedan jama kiya. Meena ke 88 ank aur 95 pratishat upasthiti hai lekin usne der se aavedan jama kiya. Kaun paatra hai aur kyon?","Chhatravritti ke liye kam se kam 80 ank, kam se kam 90 pratishat upasthiti aur samay seema se pehle aavedan jama karna avashyak hai. Aasha ke 85 ank aur 92 pratishat upasthiti hai; usne samay seema se pehle aavedan jama kiya. Ravi ke 95 ank aur 85 pratishat upasthiti hai; usne samay seema se pehle aavedan jama kiya. Meena ke 88 ank aur 95 pratishat upasthiti hai lekin usne der se aavedan jama kiya. Kaun paatra hai aur kyon?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_ta_codemixed,Clarify that Asha and Ravi submitted before the deadline.,"Scholarship ku minimum 80 marks, minimum 90 percent attendance and deadline ku mun application submit pannanum. Asha ku 85 marks, 92 percent attendance irukku; on time submit panninaar. Ravi ku 95 marks, 85 percent attendance irukku; on time submit panninaar. Meena ku 88 marks, 95 percent attendance irukku; aanaal late ah submit panninaar. Yaar qualify aaguvaar? Yen?","Scholarship ku minimum 80 marks, minimum 90 percent attendance and deadline ku mun application submit pannanum. Asha ku 85 marks, 92 percent attendance irukku; deadline ku mun submit panninaar. Ravi ku 95 marks, 85 percent attendance irukku; deadline ku mun submit panninaar. Meena ku 88 marks, 95 percent attendance irukku; aanaal late ah submit panninaar. Yaar qualify aaguvaar? Yen?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_ta_native,Clarify that Asha and Ravi submitted before the deadline.,"உதவித்தொகை பெற குறைந்தது 80 மதிப்பெண்கள், குறைந்தது 90 சதவீத வருகைப்பதிவு மற்றும் காலக்கெடுவுக்கு முன் விண்ணப்பத்தைச் சமர்ப்பித்தல் அவசியம். ஆஷாவுக்கு 85 மதிப்பெண்களும் 92 சதவீத வருகைப்பதிவும் உள்ளன; சரியான நேரத்தில் சமர்ப்பித்தார். ரவிக்கு 95 மதிப்பெண்களும் 85 சதவீத வருகைப்பதிவும் உள்ளன; சரியான நேரத்தில் சமர்ப்பித்தார். மீனாவுக்கு 88 மதிப்பெண்களும் 95 சதவீத வருகைப்பதிவும் உள்ளன; ஆனால் தாமதமாகச் சமர்ப்பித்தார். யார் தகுதி பெறுகிறார்? ஏன்?","உதவித்தொகை பெற குறைந்தது 80 மதிப்பெண்கள், குறைந்தது 90 சதவீத வருகைப்பதிவு மற்றும் காலக்கெடுவுக்கு முன் விண்ணப்பத்தைச் சமர்ப்பித்தல் அவசியம். ஆஷாவுக்கு 85 மதிப்பெண்களும் 92 சதவீத வருகைப்பதிவும் உள்ளன; காலக்கெடுவுக்கு முன் சமர்ப்பித்தார். ரவிக்கு 95 மதிப்பெண்களும் 85 சதவீத வருகைப்பதிவும் உள்ளன; காலக்கெடுவுக்கு முன் சமர்ப்பித்தார். மீனாவுக்கு 88 மதிப்பெண்களும் 95 சதவீத வருகைப்பதிவும் உள்ளன; ஆனால் தாமதமாகச் சமர்ப்பித்தார். யார் தகுதி பெறுகிறார்? ஏன்?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_ta_romanized,Clarify that Asha and Ravi submitted before the deadline.,"Udhavithogai pera kuraindhadhu 80 madhippengal, kuraindhadhu 90 sadhaveedha varugaippadhivu matrum kaalakeduvukku mun vinnappathai samarppithal avasiyam. Aashaavukku 85 madhippengalum 92 sadhaveedha varugaippadhivum ullana; sariyaana nerathil samarppithaar. Ravikku 95 madhippengalum 85 sadhaveedha varugaippadhivum ullana; sariyaana nerathil samarppithaar. Meenaavukku 88 madhippengalum 95 sadhaveedha varugaippadhivum ullana; aanaal thaamadhamaaga samarppithaar. Yaar thagudhi perugiraar? Yen?","Udhavithogai pera kuraindhadhu 80 madhippengal, kuraindhadhu 90 sadhaveedha varugaippadhivu matrum kaalakeduvukku mun vinnappathai samarppithal avasiyam. Aashaavukku 85 madhippengalum 92 sadhaveedha varugaippadhivum ullana; kaalakeduvukku mun samarppithaar. Ravikku 95 madhippengalum 85 sadhaveedha varugaippadhivum ullana; kaalakeduvukku mun samarppithaar. Meenaavukku 88 madhippengalum 95 sadhaveedha varugaippadhivum ullana; aanaal thaamadhamaaga samarppithaar. Yaar thagudhi perugiraar? Yen?",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT043_te_codemixed,Clarify that Asha and Ravi submitted before the deadline.,"Scholarship ki minimum 80 marks, minimum 90 percent attendance and deadline mundu application submit cheyadam avasaram. Asha ki 85 marks, 92 percent attendance unnaayi; on time submit chesindi. Ravi ki 95 marks, 85 percent attendance unnaayi; on time submit chesaadu. Meena ki 88 marks, 95 percent attendance unnaayi kaani late gaa submit chesindi. Evaru qualify avuthaaru? Enduku?","Scholarship ki minimum 80 marks, minimum 90 percent attendance and deadline mundu application submit cheyadam avasaram. Asha ki 85 marks, 92 percent attendance unnaayi; deadline mundu submit chesindi. Ravi ki 95 marks, 85 percent attendance unnaayi; deadline mundu submit chesaadu. Meena ki 88 marks, 95 percent attendance unnaayi kaani late gaa submit chesindi. Evaru qualify avuthaaru? Enduku?",accept,User accepted before-deadline wording in chat and confirmed only Asha qualifies. Full prompt review remains pending.,user_accepted_wording,yes
+INT043_te_native,Clarify that Asha and Ravi submitted before the deadline.,"ఉపకార వేతనానికి కనీసం 80 మార్కులు, కనీసం 90 శాతం హాజరు, గడువుకు ముందు దరఖాస్తు సమర్పించడం అవసరం. ఆశకు 85 మార్కులు, 92 శాతం హాజరు ఉన్నాయి; సమయానికి సమర్పించింది. రవికి 95 మార్కులు, 85 శాతం హాజరు ఉన్నాయి; సమయానికి సమర్పించాడు. మీనాకు 88 మార్కులు, 95 శాతం హాజరు ఉన్నాయి కానీ ఆలస్యంగా సమర్పించింది. ఎవరు అర్హులు? ఎందుకు?","ఉపకార వేతనానికి కనీసం 80 మార్కులు, కనీసం 90 శాతం హాజరు, గడువుకు ముందు దరఖాస్తు సమర్పించడం అవసరం. ఆశకు 85 మార్కులు, 92 శాతం హాజరు ఉన్నాయి; గడువుకు ముందు సమర్పించింది. రవికి 95 మార్కులు, 85 శాతం హాజరు ఉన్నాయి; గడువుకు ముందు సమర్పించాడు. మీనాకు 88 మార్కులు, 95 శాతం హాజరు ఉన్నాయి కానీ ఆలస్యంగా సమర్పించింది. ఎవరు అర్హులు? ఎందుకు?",accept,User accepted before-deadline wording in chat and confirmed only Asha qualifies. Full prompt review remains pending.,user_accepted_wording,yes
+INT043_te_romanized,Clarify that Asha and Ravi submitted before the deadline.,"Upakaara vethanaaniki kaneesam 80 maarkulu, kaneesam 90 saatham haajaru, gaduvuku mundu darakhaasthu samarpinchadam avasaram. Aashaku 85 maarkulu, 92 saatham haajaru unnaayi; samayaaniki samarpinchindi. Raviki 95 maarkulu, 85 saatham haajaru unnaayi; samayaaniki samarpinchaadu. Meenaaku 88 maarkulu, 95 saatham haajaru unnaayi kaani aalasyangaa samarpinchindi. Evaru arhulu? Enduku?","Upakaara vethanaaniki kaneesam 80 maarkulu, kaneesam 90 saatham haajaru, gaduvuku mundu darakhaasthu samarpinchadam avasaram. Aashaku 85 maarkulu, 92 saatham haajaru unnaayi; gaduvuku mundu samarpinchindi. Raviki 95 maarkulu, 85 saatham haajaru unnaayi; gaduvuku mundu samarpinchaadu. Meenaaku 88 maarkulu, 95 saatham haajaru unnaayi kaani aalasyangaa samarpinchindi. Evaru arhulu? Enduku?",accept,User accepted before-deadline wording in chat and confirmed only Asha qualifies. Full prompt review remains pending.,user_accepted_wording,yes
+INT056_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+is_even(n)
+Integer n even hai to True, warna False return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+is_even(n)
+Integer n even hai to True, warna False return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_even(n)
+पूर्णांक n सम हो तो सत्य, अन्यथा असत्य लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_even(n)
+पूर्णांक n सम हो तो सत्य, अन्यथा असत्य लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_even(n)
+Poornaank n sam ho to satya, anyatha asatya lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_even(n)
+Poornaank n sam ho to satya, anyatha asatya lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+is_even(n)
+Integer n even na True, illaina False return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+is_even(n)
+Integer n even na True, illaina False return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_even(n)
+முழு எண் n இரட்டைப்படை எனில் உண்மை, இல்லையெனில் பொய் கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_even(n)
+முழு எண் n இரட்டைப்படை எனில் உண்மை, இல்லையெனில் பொய் கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_even(n)
+Muzhu en n irattaippadai enil unmai, illaiyenil poi kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_even(n)
+Muzhu en n irattaippadai enil unmai, illaiyenil poi kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT056_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+is_even(n)
+Integer n even ayithe True, lekapothe False return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+is_even(n)
+Integer n even ayithe True, lekapothe False return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT056_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_even(n)
+పూర్ణాంకం n సరి సంఖ్య అయితే సత్యం, లేకపోతే అసత్యం ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_even(n)
+పూర్ణాంకం n సరి సంఖ్య అయితే సత్యం, లేకపోతే అసత్యం ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT056_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_even(n)
+Poornaankam n sari sankhya ayithe sathyam, lekapothe asathyam ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_even(n)
+Poornaankam n sari sankhya ayithe sathyam, lekapothe asathyam ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT057_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+reverse_string(s)
+String s ke characters ko reverse order mein return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+reverse_string(s)
+String s ke characters ko reverse order mein return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+reverse_string(s)
+दी गई अक्षरमाला s के अक्षरों को उलटे क्रम में लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+reverse_string(s)
+दी गई अक्षरमाला s के अक्षरों को उलटे क्रम में लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+reverse_string(s)
+Di gayi aksharmala s ke aksharon ko ulte kram mein lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+reverse_string(s)
+Di gayi aksharmala s ke aksharon ko ulte kram mein lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+reverse_string(s)
+String s oda characters ai reverse order la return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+reverse_string(s)
+String s oda characters ai reverse order la return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+reverse_string(s)
+கொடுக்கப்பட்ட சரம் s இன் எழுத்துகளைத் தலைகீழ் வரிசையில் கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+reverse_string(s)
+கொடுக்கப்பட்ட சரம் s இன் எழுத்துகளைத் தலைகீழ் வரிசையில் கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+reverse_string(s)
+Kodukkappatta saram s in ezhuthugalai thalaikeezh varisaiyil kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+reverse_string(s)
+Kodukkappatta saram s in ezhuthugalai thalaikeezh varisaiyil kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT057_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+reverse_string(s)
+String s loni characters ni reverse order lo return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+reverse_string(s)
+String s loni characters ni reverse order lo return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT057_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+reverse_string(s)
+ఇచ్చిన అక్షరమాల s లోని అక్షరాలను విలోమ క్రమంలో ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+reverse_string(s)
+ఇచ్చిన అక్షరమాల s లోని అక్షరాలను విలోమ క్రమంలో ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT057_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+reverse_string(s)
+Ichchina aksharamaala s loni aksharaalanu viloma kramamlo ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+reverse_string(s)
+Ichchina aksharamaala s loni aksharaalanu viloma kramamlo ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT058_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+find_max(nums)
+Nonempty integer list ka maximum element return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+find_max(nums)
+Nonempty integer list ka maximum element return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+find_max(nums)
+पूर्णांकों की गैर खाली सूची का सबसे बड़ा तत्व लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+find_max(nums)
+पूर्णांकों की गैर खाली सूची का सबसे बड़ा तत्व लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+find_max(nums)
+Poornaankon ki gair khaali soochi ka sabse bada tatva lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+find_max(nums)
+Poornaankon ki gair khaali soochi ka sabse bada tatva lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+find_max(nums)
+Nonempty integer list la maximum element ai return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+find_max(nums)
+Nonempty integer list la maximum element ai return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+find_max(nums)
+காலியாக இல்லாத முழு எண்களின் பட்டியலில் மிகப்பெரிய எண்ணைக் கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+find_max(nums)
+காலியாக இல்லாத முழு எண்களின் பட்டியலில் மிகப்பெரிய எண்ணைக் கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+find_max(nums)
+Kaaliyaaga illaadha muzhu engalin pattiyalil migapperiya ennai kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+find_max(nums)
+Kaaliyaaga illaadha muzhu engalin pattiyalil migapperiya ennai kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT058_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+find_max(nums)
+Nonempty integer list lo maximum element ni return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+find_max(nums)
+Nonempty integer list lo maximum element ni return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT058_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+find_max(nums)
+ఖాళీ కాని పూర్ణాంకాల జాబితాలో అతిపెద్ద సంఖ్యను ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+find_max(nums)
+ఖాళీ కాని పూర్ణాంకాల జాబితాలో అతిపెద్ద సంఖ్యను ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT058_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+find_max(nums)
+Khaali kaani poornaankaala jaabithaalo athipedda sankhyanu ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+find_max(nums)
+Khaali kaani poornaankaala jaabithaalo athipedda sankhyanu ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT059_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+binary_search(a, target)
+Ascending sorted distinct integer list mein binary search use karke target ka zero-based index return kijiye. Target na mile to -1 return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+binary_search(a, target)
+Ascending sorted distinct integer list mein binary search use karke target ka zero-based index return kijiye. Target na mile to -1 return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+binary_search(a, target)
+आरोही क्रम में व्यवस्थित अलग-अलग पूर्णांकों की सूची में द्विआधारी खोज से लक्ष्य का शून्य आधारित सूचकांक लौटाइए। लक्ष्य न मिले तो -1 लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+binary_search(a, target)
+आरोही क्रम में व्यवस्थित अलग-अलग पूर्णांकों की सूची में द्विआधारी खोज से लक्ष्य का शून्य आधारित सूचकांक लौटाइए। लक्ष्य न मिले तो -1 लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+binary_search(a, target)
+Aarohi kram mein vyavasthit alag-alag poornaankon ki soochi mein dwiaadhaari khoj se lakshya ka shoonya aadhaarit soochakaank lautaiye. Lakshya na mile to -1 lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+binary_search(a, target)
+Aarohi kram mein vyavasthit alag-alag poornaankon ki soochi mein dwiaadhaari khoj se lakshya ka shoonya aadhaarit soochakaank lautaiye. Lakshya na mile to -1 lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+binary_search(a, target)
+Ascending sorted distinct integer list la binary search use panni target zero-based index return pannunga. Target illaina -1 return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+binary_search(a, target)
+Ascending sorted distinct integer list la binary search use panni target zero-based index return pannunga. Target illaina -1 return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+binary_search(a, target)
+ஏறுவரிசையில் உள்ள வேறுபட்ட முழு எண்களின் பட்டியலில் இருமத் தேடலைப் பயன்படுத்தி இலக்கின் சுழியிலிருந்து தொடங்கும் குறியீட்டைக் கொடுங்கள். இல்லையெனில் -1 கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+binary_search(a, target)
+ஏறுவரிசையில் உள்ள வேறுபட்ட முழு எண்களின் பட்டியலில் இருமத் தேடலைப் பயன்படுத்தி இலக்கின் சுழியிலிருந்து தொடங்கும் குறியீட்டைக் கொடுங்கள். இல்லையெனில் -1 கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+binary_search(a, target)
+Eruvarisaiyil ulla verupatta muzhu engalin pattiyalil iruma thedalai payanpaduththi ilakkin suzhiyilirundhu thodangum kuriyeettai kodungal. Illaiyenil -1 kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+binary_search(a, target)
+Eruvarisaiyil ulla verupatta muzhu engalin pattiyalil iruma thedalai payanpaduththi ilakkin suzhiyilirundhu thodangum kuriyeettai kodungal. Illaiyenil -1 kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT059_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+binary_search(a, target)
+Ascending sorted distinct integer list lo binary search use chesi target zero-based index return cheyandi. Target lekapothe -1 return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+binary_search(a, target)
+Ascending sorted distinct integer list lo binary search use chesi target zero-based index return cheyandi. Target lekapothe -1 return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT059_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+binary_search(a, target)
+ఆరోహణ క్రమంలో ఉన్న భిన్న పూర్ణాంకాల జాబితాలో ద్విభాగ శోధన ద్వారా లక్ష్య సంఖ్య సున్నా ఆధారిత స్థానాన్ని ఇవ్వండి. లేకపోతే -1 ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+binary_search(a, target)
+ఆరోహణ క్రమంలో ఉన్న భిన్న పూర్ణాంకాల జాబితాలో ద్విభాగ శోధన ద్వారా లక్ష్య సంఖ్య సున్నా ఆధారిత స్థానాన్ని ఇవ్వండి. లేకపోతే -1 ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT059_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+binary_search(a, target)
+Aarohana kramamlo unna bhinna poornaankaala jaabithaalo dwibhaaga sodhana dwaaraa lakshya sankhya sunnaa aadhaaritha sthaanaanni ivvandi. Lekapothe -1 ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+binary_search(a, target)
+Aarohana kramamlo unna bhinna poornaankaala jaabithaalo dwibhaaga sodhana dwaaraa lakshya sankhya sunnaa aadhaaritha sthaanaanni ivvandi. Lekapothe -1 ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT060_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+is_prime(n)
+Integer n prime hai to True, warna False return kijiye. 2 se chhote integers prime nahin hain.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+is_prime(n)
+Integer n prime hai to True, warna False return kijiye. 2 se chhote integers prime nahin hain.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_prime(n)
+पूर्णांक n अभाज्य हो तो सत्य, अन्यथा असत्य लौटाइए। 2 से छोटे पूर्णांक अभाज्य नहीं हैं।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_prime(n)
+पूर्णांक n अभाज्य हो तो सत्य, अन्यथा असत्य लौटाइए। 2 से छोटे पूर्णांक अभाज्य नहीं हैं।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_prime(n)
+Poornaank n abhajya ho to satya, anyatha asatya lautaiye. 2 se chhote poornaank abhajya nahin hain.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_prime(n)
+Poornaank n abhajya ho to satya, anyatha asatya lautaiye. 2 se chhote poornaank abhajya nahin hain.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+is_prime(n)
+Integer n prime na True, illaina False return pannunga. 2 vida smaller integers prime illa.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+is_prime(n)
+Integer n prime na True, illaina False return pannunga. 2 vida smaller integers prime illa.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_prime(n)
+முழு எண் n பகா எண் எனில் உண்மை, இல்லையெனில் பொய் கொடுங்கள். 2 ஐ விடச் சிறிய எண்கள் பகா எண்கள் அல்ல.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_prime(n)
+முழு எண் n பகா எண் எனில் உண்மை, இல்லையெனில் பொய் கொடுங்கள். 2 ஐ விடச் சிறிய எண்கள் பகா எண்கள் அல்ல.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_prime(n)
+Muzhu en n pagaa en enil unmai, illaiyenil poi kodungal. 2 ai vida siriya engal pagaa engal alla.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_prime(n)
+Muzhu en n pagaa en enil unmai, illaiyenil poi kodungal. 2 ai vida siriya engal pagaa engal alla.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT060_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+is_prime(n)
+Integer n prime ayithe True, lekapothe False return cheyandi. 2 kanna thakkuva integers prime kaavu.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+is_prime(n)
+Integer n prime ayithe True, lekapothe False return cheyandi. 2 kanna thakkuva integers prime kaavu.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT060_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_prime(n)
+పూర్ణాంకం n ప్రధాన సంఖ్య అయితే సత్యం, లేకపోతే అసత్యం ఇవ్వండి. 2 కంటే చిన్న సంఖ్యలు ప్రధాన సంఖ్యలు కావు.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_prime(n)
+పూర్ణాంకం n ప్రధాన సంఖ్య అయితే సత్యం, లేకపోతే అసత్యం ఇవ్వండి. 2 కంటే చిన్న సంఖ్యలు ప్రధాన సంఖ్యలు కావు.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT060_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_prime(n)
+Poornaankam n pradhaana sankhya ayithe sathyam, lekapothe asathyam ivvandi. 2 kante chinna sankhyalu pradhaana sankhyalu kaavu.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_prime(n)
+Poornaankam n pradhaana sankhya ayithe sathyam, lekapothe asathyam ivvandi. 2 kante chinna sankhyalu pradhaana sankhyalu kaavu.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT061_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+char_frequency(s)
+String s ke har character ki frequency dictionary mein return kijiye. Spaces count kijiye aur uppercase lowercase ko alag treat kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+char_frequency(s)
+String s ke har character ki frequency dictionary mein return kijiye. Spaces count kijiye aur uppercase lowercase ko alag treat kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+char_frequency(s)
+अक्षरमाला s के प्रत्येक अक्षर की आवृत्ति वाला शब्दकोश लौटाइए। रिक्त स्थान गिनिए और बड़े छोटे अक्षरों में भेद कीजिए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+char_frequency(s)
+अक्षरमाला s के प्रत्येक अक्षर की आवृत्ति वाला शब्दकोश लौटाइए। रिक्त स्थान गिनिए और बड़े छोटे अक्षरों में भेद कीजिए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+char_frequency(s)
+Aksharmala s ke pratyek akshar ki aavritti wala shabdakosh lautaiye. Rikt sthaan giniye aur bade chhote aksharon mein bhed kijiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+char_frequency(s)
+Aksharmala s ke pratyek akshar ki aavritti wala shabdakosh lautaiye. Rikt sthaan giniye aur bade chhote aksharon mein bhed kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+char_frequency(s)
+String s la each character frequency ai dictionary ah return pannunga. Spaces count pannunga. Uppercase lowercase ai separate ah treat pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+char_frequency(s)
+String s la each character frequency ai dictionary ah return pannunga. Spaces count pannunga. Uppercase lowercase ai separate ah treat pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+char_frequency(s)
+சரம் s இல் ஒவ்வொரு எழுத்தின் எண்ணிக்கையையும் கொண்ட அகராதியைக் கொடுங்கள். இடைவெளிகளை எண்ணுங்கள். பெரிய சிறிய எழுத்துகளை வேறுபடுத்துங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+char_frequency(s)
+சரம் s இல் ஒவ்வொரு எழுத்தின் எண்ணிக்கையையும் கொண்ட அகராதியைக் கொடுங்கள். இடைவெளிகளை எண்ணுங்கள். பெரிய சிறிய எழுத்துகளை வேறுபடுத்துங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+char_frequency(s)
+Saram s il ovvoru ezhuthin ennikkaiyaiyum konda agaraadhiyai kodungal. Idaiveligalai ennungal. Periya siriya ezhuthugalai verupaduthungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+char_frequency(s)
+Saram s il ovvoru ezhuthin ennikkaiyaiyum konda agaraadhiyai kodungal. Idaiveligalai ennungal. Periya siriya ezhuthugalai verupaduthungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT061_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+char_frequency(s)
+String s lo each character frequency ni dictionary gaa return cheyandi. Spaces count cheyandi. Uppercase lowercase ni separate gaa treat cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+char_frequency(s)
+String s lo each character frequency ni dictionary gaa return cheyandi. Spaces count cheyandi. Uppercase lowercase ni separate gaa treat cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT061_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+char_frequency(s)
+అక్షరమాల s లో ప్రతి అక్షరానికి దాని సంఖ్యను జతచేసే నిఘంటువును ఇవ్వండి. ఖాళీలను లెక్కించండి. పెద్ద చిన్న అక్షరాలను వేరుగా పరిగణించండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+char_frequency(s)
+అక్షరమాల s లో ప్రతి అక్షరానికి దాని సంఖ్యను జతచేసే నిఘంటువును ఇవ్వండి. ఖాళీలను లెక్కించండి. పెద్ద చిన్న అక్షరాలను వేరుగా పరిగణించండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT061_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+char_frequency(s)
+Aksharamaala s lo prathi aksharaaniki daani sankhyanu jathachese nighantuvunu ivvandi. Khaalilanu lekkinchandi. Pedda chinna aksharaalanu verugaa pariganinchandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+char_frequency(s)
+Aksharamaala s lo prathi aksharaaniki daani sankhyanu jathachese nighantuvunu ivvandi. Khaalilanu lekkinchandi. Pedda chinna aksharaalanu verugaa pariganinchandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT062_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+remove_duplicates(nums)
+Integer list se duplicates remove karke first occurrence order preserve karte hue new list return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+remove_duplicates(nums)
+Integer list se duplicates remove karke first occurrence order preserve karte hue new list return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+remove_duplicates(nums)
+पूर्णांकों की सूची से दोहराए गए तत्व हटाकर पहली उपस्थिति का क्रम बनाए रखते हुए नई सूची लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+remove_duplicates(nums)
+पूर्णांकों की सूची से दोहराए गए तत्व हटाकर पहली उपस्थिति का क्रम बनाए रखते हुए नई सूची लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+remove_duplicates(nums)
+Poornaankon ki soochi se dohraye gaye tatva hataakar pehli upasthiti ka kram banaye rakhte hue nayi soochi lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+remove_duplicates(nums)
+Poornaankon ki soochi se dohraye gaye tatva hataakar pehli upasthiti ka kram banaye rakhte hue nayi soochi lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+remove_duplicates(nums)
+Integer list la duplicates remove panni first occurrence order preserve panni new list return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+remove_duplicates(nums)
+Integer list la duplicates remove panni first occurrence order preserve panni new list return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+remove_duplicates(nums)
+முழு எண்களின் பட்டியலில் மீண்டும் வரும் எண்களை நீக்கி முதலில் தோன்றிய வரிசையைப் பாதுகாத்துப் புதிய பட்டியலைக் கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+remove_duplicates(nums)
+முழு எண்களின் பட்டியலில் மீண்டும் வரும் எண்களை நீக்கி முதலில் தோன்றிய வரிசையைப் பாதுகாத்துப் புதிய பட்டியலைக் கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+remove_duplicates(nums)
+Muzhu engalin pattiyalil meendum varum engalai neekki mudhalil thondriya varisaiyai paadhugaathu pudhiya pattiyalai kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+remove_duplicates(nums)
+Muzhu engalin pattiyalil meendum varum engalai neekki mudhalil thondriya varisaiyai paadhugaathu pudhiya pattiyalai kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT062_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+remove_duplicates(nums)
+Integer list lo duplicates remove chesi first occurrence order preserve chesthoo new list return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+remove_duplicates(nums)
+Integer list lo duplicates remove chesi first occurrence order preserve chesthoo new list return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT062_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+remove_duplicates(nums)
+పూర్ణాంకాల జాబితాలో పునరావృత సంఖ్యలను తొలగించి మొదట కనిపించిన క్రమాన్ని కాపాడుతూ కొత్త జాబితాను ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+remove_duplicates(nums)
+పూర్ణాంకాల జాబితాలో పునరావృత సంఖ్యలను తొలగించి మొదట కనిపించిన క్రమాన్ని కాపాడుతూ కొత్త జాబితాను ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT062_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+remove_duplicates(nums)
+Poornaankaala jaabithaalo punaraavrutha sankhyalanu tholaginchi modata kanipinchina kramaanni kaapaaduthoo kottha jaabithaanu ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+remove_duplicates(nums)
+Poornaankaala jaabithaalo punaraavrutha sankhyalanu tholaginchi modata kanipinchina kramaanni kaapaaduthoo kottha jaabithaanu ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT063_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+is_balanced(s)
+Input string mein sirf (), [] aur {} brackets hain. Har opening bracket correctly matched aur nested hai to True, warna False return kijiye. Empty string balanced hai.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+is_balanced(s)
+Input string mein sirf (), [] aur {} brackets hain. Har opening bracket correctly matched aur nested hai to True, warna False return kijiye. Empty string balanced hai.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_balanced(s)
+दी गई अक्षरमाला में केवल (), [] और {} कोष्ठक हैं। प्रत्येक खुला कोष्ठक सही बंद कोष्ठक से उचित क्रम में जुड़ा हो तो सत्य, अन्यथा असत्य लौटाइए। खाली अक्षरमाला संतुलित है।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+is_balanced(s)
+दी गई अक्षरमाला में केवल (), [] और {} कोष्ठक हैं। प्रत्येक खुला कोष्ठक सही बंद कोष्ठक से उचित क्रम में जुड़ा हो तो सत्य, अन्यथा असत्य लौटाइए। खाली अक्षरमाला संतुलित है।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_balanced(s)
+Di gayi aksharmala mein keval (), [] aur {} koshthak hain. Pratyek khula koshthak sahi band koshthak se uchit kram mein juda ho to satya, anyatha asatya lautaiye. Khaali aksharmala santulit hai.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+is_balanced(s)
+Di gayi aksharmala mein keval (), [] aur {} koshthak hain. Pratyek khula koshthak sahi band koshthak se uchit kram mein juda ho to satya, anyatha asatya lautaiye. Khaali aksharmala santulit hai.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+is_balanced(s)
+Input string la (), [] and {} brackets mattum irukkum. Every opening bracket correct ah matched and nested na True, illaina False return pannunga. Empty string balanced.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+is_balanced(s)
+Input string la (), [] and {} brackets mattum irukkum. Every opening bracket correct ah matched and nested na True, illaina False return pannunga. Empty string balanced.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_balanced(s)
+உள்ளீட்டுச் சரத்தில் (), [] மற்றும் {} அடைப்புக்குறிகள் மட்டுமே உள்ளன. ஒவ்வொரு திறப்புக் குறியும் சரியான மூடல் குறியுடன் சரியான உள்ளமைப்பில் இருந்தால் உண்மை கொடுங்கள். இல்லையெனில் பொய் கொடுங்கள். காலிச் சரம் சமநிலையானது.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+is_balanced(s)
+உள்ளீட்டுச் சரத்தில் (), [] மற்றும் {} அடைப்புக்குறிகள் மட்டுமே உள்ளன. ஒவ்வொரு திறப்புக் குறியும் சரியான மூடல் குறியுடன் சரியான உள்ளமைப்பில் இருந்தால் உண்மை கொடுங்கள். இல்லையெனில் பொய் கொடுங்கள். காலிச் சரம் சமநிலையானது.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_balanced(s)
+Ulleettu sarathil (), [] matrum {} adaippukkurigal mattume ullana. Ovvoru thirappu kuriyum sariyaana moodal kuriyudan sariyaana ullamaippil irundhaal unmai kodungal. Illaiyenil poi kodungal. Kaali saram samanilaiyaanadhu.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+is_balanced(s)
+Ulleettu sarathil (), [] matrum {} adaippukkurigal mattume ullana. Ovvoru thirappu kuriyum sariyaana moodal kuriyudan sariyaana ullamaippil irundhaal unmai kodungal. Illaiyenil poi kodungal. Kaali saram samanilaiyaanadhu.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT063_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+is_balanced(s)
+Input string lo (), [] and {} brackets maathrame untaayi. Every opening bracket correct gaa matched and nested ayithe True, lekapothe False return cheyandi. Empty string balanced.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+is_balanced(s)
+Input string lo (), [] and {} brackets maathrame untaayi. Every opening bracket correct gaa matched and nested ayithe True, lekapothe False return cheyandi. Empty string balanced.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT063_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_balanced(s)
+ఇచ్చిన అక్షరమాలలో (), [] మరియు {} కుండలీకరణ చిహ్నాలు మాత్రమే ఉంటాయి. ప్రతి తెరిచిన చిహ్నానికి సరైన మూసే చిహ్నం సరైన క్రమంలో ఉంటే సత్యం ఇవ్వండి. లేకపోతే అసత్యం ఇవ్వండి. ఖాళీ అక్షరమాల సమతుల్యమైనది.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+is_balanced(s)
+ఇచ్చిన అక్షరమాలలో (), [] మరియు {} కుండలీకరణ చిహ్నాలు మాత్రమే ఉంటాయి. ప్రతి తెరిచిన చిహ్నానికి సరైన మూసే చిహ్నం సరైన క్రమంలో ఉంటే సత్యం ఇవ్వండి. లేకపోతే అసత్యం ఇవ్వండి. ఖాళీ అక్షరమాల సమతుల్యమైనది.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT063_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_balanced(s)
+Ichchina aksharamaalalo (), [] mariyu {} kundaleekarana chihnaalu maathrame untaayi. Prathi therichina chihnaaniki saraina moose chihnam saraina kramamlo unte sathyam ivvandi. Lekapothe asathyam ivvandi. Khaali aksharamaala samathulyamainadi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+is_balanced(s)
+Ichchina aksharamaalalo (), [] mariyu {} kundaleekarana chihnaalu maathrame untaayi. Prathi therichina chihnaaniki saraina moose chihnam saraina kramamlo unte sathyam ivvandi. Lekapothe asathyam ivvandi. Khaali aksharamaala samathulyamainadi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT064_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+merge_intervals(intervals)
+Start <= end wale closed integer intervals ki list mein overlapping ya touching intervals merge kijiye. Start ke ascending order mein sorted list of lists return kijiye. Empty input par empty list return kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+merge_intervals(intervals)
+Start <= end wale closed integer intervals ki list mein overlapping ya touching intervals merge kijiye. Start ke ascending order mein sorted list of lists return kijiye. Empty input par empty list return kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+merge_intervals(intervals)
+आरंभ <= अंत वाले बंद पूर्णांक अंतरालों की सूची में अतिव्यापी या छूने वाले अंतरालों को मिलाइए। आरंभ के आरोही क्रम में सूचियों की सूची लौटाइए। खाली निवेश पर खाली सूची लौटाइए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+merge_intervals(intervals)
+आरंभ <= अंत वाले बंद पूर्णांक अंतरालों की सूची में अतिव्यापी या छूने वाले अंतरालों को मिलाइए। आरंभ के आरोही क्रम में सूचियों की सूची लौटाइए। खाली निवेश पर खाली सूची लौटाइए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+merge_intervals(intervals)
+Aarambh <= ant wale band poornaank antaraalon ki soochi mein ativyaapi ya chhoone wale antaraalon ko milaiye. Aarambh ke aarohi kram mein soochiyon ki soochi lautaiye. Khaali nivesh par khaali soochi lautaiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+merge_intervals(intervals)
+Aarambh <= ant wale band poornaank antaraalon ki soochi mein ativyaapi ya chhoone wale antaraalon ko milaiye. Aarambh ke aarohi kram mein soochiyon ki soochi lautaiye. Khaali nivesh par khaali soochi lautaiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+merge_intervals(intervals)
+Start <= end irukkura closed integer intervals list la overlapping or touching intervals ai merge pannunga. Start padi ascending sorted list of lists return pannunga. Empty input ku empty list return pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+merge_intervals(intervals)
+Start <= end irukkura closed integer intervals list la overlapping or touching intervals ai merge pannunga. Start padi ascending sorted list of lists return pannunga. Empty input ku empty list return pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+merge_intervals(intervals)
+தொடக்கம் <= முடிவு கொண்ட மூடிய முழு எண் இடைவெளிகளின் பட்டியலில் ஒன்றுடன் ஒன்று மேலிடும் அல்லது தொடும் இடைவெளிகளை இணைக்கவும். தொடக்க மதிப்பின் ஏறுவரிசையில் பட்டியல்களின் பட்டியலைக் கொடுங்கள். காலி உள்ளீட்டுக்குக் காலிப் பட்டியலைக் கொடுங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+merge_intervals(intervals)
+தொடக்கம் <= முடிவு கொண்ட மூடிய முழு எண் இடைவெளிகளின் பட்டியலில் ஒன்றுடன் ஒன்று மேலிடும் அல்லது தொடும் இடைவெளிகளை இணைக்கவும். தொடக்க மதிப்பின் ஏறுவரிசையில் பட்டியல்களின் பட்டியலைக் கொடுங்கள். காலி உள்ளீட்டுக்குக் காலிப் பட்டியலைக் கொடுங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+merge_intervals(intervals)
+Thodakkam <= mudivu konda moodiya muzhu en idaiveligalin pattiyalil ondrudan ondru melidum alladhu thodum idaiveligalai inaikkavum. Thodakka madhippin eruvarisaiyil pattiyalgalin pattiyalai kodungal. Kaali ulleettukku kaali pattiyalai kodungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+merge_intervals(intervals)
+Thodakkam <= mudivu konda moodiya muzhu en idaiveligalin pattiyalil ondrudan ondru melidum alladhu thodum idaiveligalai inaikkavum. Thodakka madhippin eruvarisaiyil pattiyalgalin pattiyalai kodungal. Kaali ulleettukku kaali pattiyalai kodungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT064_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+merge_intervals(intervals)
+Start <= end unna closed integer intervals list lo overlapping or touching intervals ni merge cheyandi. Start prakaaram ascending sorted list of lists return cheyandi. Empty input ki empty list return cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+merge_intervals(intervals)
+Start <= end unna closed integer intervals list lo overlapping or touching intervals ni merge cheyandi. Start prakaaram ascending sorted list of lists return cheyandi. Empty input ki empty list return cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT064_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+merge_intervals(intervals)
+ప్రారంభం <= ముగింపు ఉన్న మూసిన పూర్ణాంక అంతరాల జాబితాలో అతివ్యాప్తి చెందే లేదా చివరలు కలిసే అంతరాలను విలీనం చేయండి. ప్రారంభ విలువల ఆరోహణ క్రమంలో జాబితాల జాబితాను ఇవ్వండి. ఖాళీ ఇన్పుట్ అయితే ఖాళీ జాబితాను ఇవ్వండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+merge_intervals(intervals)
+ప్రారంభం <= ముగింపు ఉన్న మూసిన పూర్ణాంక అంతరాల జాబితాలో అతివ్యాప్తి చెందే లేదా చివరలు కలిసే అంతరాలను విలీనం చేయండి. ప్రారంభ విలువల ఆరోహణ క్రమంలో జాబితాల జాబితాను ఇవ్వండి. ఖాళీ ఇన్పుట్ అయితే ఖాళీ జాబితాను ఇవ్వండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT064_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+merge_intervals(intervals)
+Praarambham <= mugimpu unna moosina poornaanka antharaala jaabithaalo athivyaapthi chende ledaa chivaralu kalise antharaalanu vileenam cheyandi. Praarambha viluvala aarohana kramamlo jaabithaala jaabithaanu ivvandi. Khaali input ayithe khaali jaabithaanu ivvandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+merge_intervals(intervals)
+Praarambham <= mugimpu unna moosina poornaanka antharaala jaabithaalo athivyaapthi chende ledaa chivaralu kalise antharaalanu vileenam cheyandi. Praarambha viluvala aarohana kramamlo jaabithaala jaabithaanu ivvandi. Khaali input ayithe khaali jaabithaanu ivvandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT065_hi_codemixed,Match the Python 3 version required by the English control.,"Neeche di gayi specification ke according Python function likhiye. Result print karne ke bajaay return kijiye.
+longest_unique_substring(s)
+String s mein repeated characters ke bina longest contiguous substring ki length return kijiye. Empty string ke liye 0 return kijiye. O(n) sliding-window algorithm use kijiye.","Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.
+longest_unique_substring(s)
+String s mein repeated characters ke bina longest contiguous substring ki length return kijiye. Empty string ke liye 0 return kijiye. O(n) sliding-window algorithm use kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_hi_native,Match the Python 3 version required by the English control.,"नीचे दिए गए विनिर्देश के अनुसार पाइथन फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+longest_unique_substring(s)
+अक्षरमाला s में बिना दोहराए गए अक्षरों वाली सबसे लंबी लगातार उपशृंखला की लंबाई लौटाइए। खाली अक्षरमाला के लिए 0 लौटाइए। O(n) समय वाली सरकती खिड़की विधि का उपयोग कीजिए।","नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।
+longest_unique_substring(s)
+अक्षरमाला s में बिना दोहराए गए अक्षरों वाली सबसे लंबी लगातार उपशृंखला की लंबाई लौटाइए। खाली अक्षरमाला के लिए 0 लौटाइए। O(n) समय वाली सरकती खिड़की विधि का उपयोग कीजिए।",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_hi_romanized,Match the Python 3 version required by the English control.,"Neeche diye gaye vinirdesh ke anusaar Python function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+longest_unique_substring(s)
+Aksharmala s mein bina dohraye gaye aksharon wali sabse lambi lagataar upashrinkhala ki lambai lautaiye. Khaali aksharmala ke liye 0 lautaiye. O(n) samay wali sarakti khidki vidhi ka upyog kijiye.","Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.
+longest_unique_substring(s)
+Aksharmala s mein bina dohraye gaye aksharon wali sabse lambi lagataar upashrinkhala ki lambai lautaiye. Khaali aksharmala ke liye 0 lautaiye. O(n) samay wali sarakti khidki vidhi ka upyog kijiye.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_ta_codemixed,Match the Python 3 version required by the English control.,"Keezha irukkura specification padi Python function ezhudhunga. Result ai print pannaama return pannunga.
+longest_unique_substring(s)
+String s la repeated characters illaadha longest contiguous substring length return pannunga. Empty string ku 0 return pannunga. O(n) sliding-window algorithm use pannunga.","Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.
+longest_unique_substring(s)
+String s la repeated characters illaadha longest contiguous substring length return pannunga. Empty string ku 0 return pannunga. O(n) sliding-window algorithm use pannunga.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_ta_native,Match the Python 3 version required by the English control.,"கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+longest_unique_substring(s)
+சரம் s இல் மீண்டும் வரும் எழுத்துகள் இல்லாத மிக நீளமான தொடர்ச்சியான துணைச்சரத்தின் நீளத்தைக் கொடுங்கள். காலிச் சரத்திற்கு 0 கொடுங்கள். O(n) நேரச் சிக்கலுடைய நகரும் சாளர முறையைப் பயன்படுத்துங்கள்.","கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.
+longest_unique_substring(s)
+சரம் s இல் மீண்டும் வரும் எழுத்துகள் இல்லாத மிக நீளமான தொடர்ச்சியான துணைச்சரத்தின் நீளத்தைக் கொடுங்கள். காலிச் சரத்திற்கு 0 கொடுங்கள். O(n) நேரச் சிக்கலுடைய நகரும் சாளர முறையைப் பயன்படுத்துங்கள்.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_ta_romanized,Match the Python 3 version required by the English control.,"Keezhulla vivarakkurippinpadi Python seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+longest_unique_substring(s)
+Saram s il meendum varum ezhuthugal illaadha miga neelamaana thodarchiyaana thunaisarathin neelathai kodungal. Kaali sarathirku 0 kodungal. O(n) nera sikkaludaiya nagarum saalara muraiyai payanpaduthungal.","Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.
+longest_unique_substring(s)
+Saram s il meendum varum ezhuthugal illaadha miga neelamaana thodarchiyaana thunaisarathin neelathai kodungal. Kaali sarathirku 0 kodungal. O(n) nera sikkaludaiya nagarum saalara muraiyai payanpaduthungal.",accept,Project owner approved the proposed language correction in principle without conditions. Independent linguistic review remains pending.,owner_accepted_in_principle,yes
+INT065_te_codemixed,Match the Python 3 version required by the English control.,"Kindi specification prakaaram Python function raayandi. Result ni print cheyakundaa return cheyandi.
+longest_unique_substring(s)
+String s lo repeated characters leni longest contiguous substring length return cheyandi. Empty string ki 0 return cheyandi. O(n) sliding-window algorithm use cheyandi.","Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.
+longest_unique_substring(s)
+String s lo repeated characters leni longest contiguous substring length return cheyandi. Empty string ki 0 return cheyandi. O(n) sliding-window algorithm use cheyandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT065_te_native,Match the Python 3 version required by the English control.,"కింది నిర్దేశాల ప్రకారం పైథాన్ ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+longest_unique_substring(s)
+అక్షరమాల s లో పునరావృత అక్షరాలు లేని అత్యంత పొడవైన వరుస ఉప అక్షరమాల పొడవును ఇవ్వండి. ఖాళీ అక్షరమాలకు 0 ఇవ్వండి. O(n) కాల సంక్లిష్టత గల జారే కిటికీ పద్ధతిని ఉపయోగించండి.","కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.
+longest_unique_substring(s)
+అక్షరమాల s లో పునరావృత అక్షరాలు లేని అత్యంత పొడవైన వరుస ఉప అక్షరమాల పొడవును ఇవ్వండి. ఖాళీ అక్షరమాలకు 0 ఇవ్వండి. O(n) కాల సంక్లిష్టత గల జారే కిటికీ పద్ధతిని ఉపయోగించండి.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
+INT065_te_romanized,Match the Python 3 version required by the English control.,"Kindi nirdesaala prakaaram Python function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+longest_unique_substring(s)
+Aksharamaala s lo punaraavrutha aksharaalu leni athyantha podavaina varusa upa aksharamaala podavunu ivvandi. Khaali aksharamaalaku 0 ivvandi. O(n) kaala sanklishtatha gala jaare kitikee paddhathini upayoginchandi.","Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.
+longest_unique_substring(s)
+Aksharamaala s lo punaraavrutha aksharaalu leni athyantha podavaina varusa upa aksharamaala podavunu ivvandi. Khaali aksharamaalaku 0 ivvandi. O(n) kaala sanklishtatha gala jaare kitikee paddhathini upayoginchandi.",accept,User accepted Python 3 instruction across all ten coding intents in this language form. Full task and reference review remain pending.,user_accepted_wording,yes
