@@ -1,0 +1,45 @@
+{
+  "decision_version": 1,
+  "source_dataset": "multilingual_expanded_v4_candidate.jsonl",
+  "source_dataset_sha256": "0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb",
+  "candidate_dataset": "multilingual_expanded_v5_candidate.jsonl",
+  "candidate_dataset_sha256": "ea9a8160c3948656a25c3ae2bb42359faadf4fbb2af183ab02ba04fe4a89737e",
+  "source_review_batch": "telugu_02_rev_904.csv",
+  "source_review_type": "ai_assisted",
+  "independent_human_verification": false,
+  "source_review_status": "historical_V4_only",
+  "decisions": [
+    {
+      "prompt_id": "INT022_te_romanized",
+      "decision": "apply",
+      "field": "text",
+      "before": "Ee peraanu oka vaakyamlo sangrahinchandi: Prajaa granthaalayaalu pusthakaalu mariyu vidyaa vanarulanu uchithangaa andisthaayi. Avi chaduvukovadaaniki prasaanthamaina pradesaalanu kalpinchi, prajallo pathana alavaatlanu pempodisthaayi.",
+      "after": "Ee peraanu oka vaakyamlo sangrahinchandi: Prajaa granthaalayaalu pusthakaalu mariyu vidyaa vanarulanu uchithangaa andisthaayi. Avi chaduvukovadaaniki prasaanthamaina pradesaalanu kalpinchi, prajallo pathana alavaatlanu pempondisthaayi.",
+      "reason": "Restore the omitted nasal n in the Romanization of పెంపొందిస్తాయి."
+    },
+    {
+      "prompt_id": "INT024_te_romanized",
+      "decision": "apply",
+      "field": "text",
+      "before": "Oka vaakyamlo sangrahinchandi: Thaginantha nidra sareeram kolukovadaaniki sahaayapaduthundi, gnaapakasakthini mariyu ekaagrathanu pempodisthundi. Kramamaina nidra samayaalanu paatinchadam nidra naanyathanu meruguparachagaladu.",
+      "after": "Oka vaakyamlo sangrahinchandi: Thaginantha nidra sareeram kolukovadaaniki sahaayapaduthundi, gnaapakasakthini mariyu ekaagrathanu pempondisthundi. Kramamaina nidra samayaalanu paatinchadam nidra naanyathanu meruguparachagaladu.",
+      "reason": "Restore the omitted nasal n in the Romanization of పెంపొందిస్తుంది."
+    },
+    {
+      "prompt_id": "INT025_te_native",
+      "decision": "defer",
+      "field": "reference",
+      "before": "ప్రజా రవాణా రద్దీని, కాలుష్యాన్ని తగ్గించి తక్కువ ఖర్చుతో ప్రయాణాన్ని అందుబాటులోకి తెచ్చగలదు. నమ్మదగని సమయ పట్టికలు, అధిక రద్దీ దాని వినియోగాన్ని నిరుత్సాహపరచగలవు.",
+      "proposed": "ప్రజా రవాణా రద్దీని, కాలుష్యాన్ని తగ్గించి తక్కువ ఖర్చుతో ప్రయాణాన్ని అందుబాటులోకి తేగలదు. నమ్మదగని సమయ పట్టికలు, అధిక రద్దీ దాని వినియోగాన్ని నిరుత్సాహపరచగలవు.",
+      "reason": "The original wording was not demonstrated incorrect; this proposed replacement remains an AI-assisted stylistic choice pending a fluent reviewer."
+    },
+    {
+      "prompt_id": "INT025_te_romanized",
+      "decision": "defer",
+      "field": "reference",
+      "before": "Prajaa ravaanaa raddeeni, kaalushyaanni thagginchi thakkuva kharchutho prayaanaanni andubaatuloki thechchagaladu. Nammadagani samaya pattikalu, adhika raddee daani viniyogaanni nirutsaahaparachagalavu.",
+      "proposed": "Prajaa ravaanaa raddeeni, kaalushyaanni thagginchi thakkuva kharchutho prayaanaanni andubaatuloki thegaladu. Nammadagani samaya pattikalu, adhika raddee daani viniyogaanni nirutsaahaparachagalavu.",
+      "reason": "The original wording was not demonstrated incorrect; this proposed replacement remains an AI-assisted stylistic choice pending a fluent reviewer."
+    }
+  ]
+}
