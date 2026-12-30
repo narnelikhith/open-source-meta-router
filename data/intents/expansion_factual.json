@@ -1,0 +1,686 @@
+[
+  {
+    "intent_id": "INT078",
+    "task": "factual",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Can ordinary sound travel through a vacuum? Explain why or why not.",
+        "reference": "No. Sound needs matter to transmit vibrations; a vacuum has no material medium.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "సాధారణ ధ్వని శూన్యంలో ప్రయాణించగలదా? కారణం వివరించండి.",
+        "reference": "లేదు. ధ్వని ప్రకంపనలు వ్యాపించడానికి పదార్థ మాధ్యమం అవసరం. శూన్యంలో అలాంటి మాధ్యమం ఉండదు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Saadhaarana dhwani soonyamlo prayaaninchagaladaa? Kaaranam vivarinchandi.",
+        "reference": "Ledu. Dhwani prakampanalu vyaapinchadaaniki padaartha maadhyamam avasaram. Soonyamlo alaanti maadhyamam undadu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Normal sound vacuum lo travel cheyagaladaa? Enduko explain cheyandi.",
+        "reference": "Ledu. Sound vibrations propagate avvadaaniki material medium avasaram. Vacuum lo aa medium undadu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "சாதாரண ஒலி வெற்றிடத்தில் பரவ முடியுமா? காரணத்தை விளக்குங்கள்.",
+        "reference": "முடியாது. ஒலி அதிர்வுகள் பரவ ஒரு பொருள் ஊடகம் தேவை. வெற்றிடத்தில் அத்தகைய ஊடகம் இல்லை.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Saadhaarana oli vetridaththil parava mudiyumaa? Kaaranaththai vilakkungal.",
+        "reference": "Mudiyaadhu. Oli adhirvugal parava oru porul oodagam thevai. Vetridaththil aththagaiya oodagam illai.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Normal sound vacuum la travel aagumaa? Yen nu explain pannunga.",
+        "reference": "Aagaadhu. Sound vibrations propagate aaga material medium venum. Vacuum la andha medium illa.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "क्या सामान्य ध्वनि निर्वात में संचरित हो सकती है? कारण समझाइए।",
+        "reference": "नहीं। ध्वनि के कंपन फैलने के लिए पदार्थ का माध्यम चाहिए। निर्वात में ऐसा माध्यम नहीं होता।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Kya saamaanya dhwani nirvaat mein sancharit ho sakti hai? Kaaran samjhaaiye.",
+        "reference": "Nahin. Dhwani ke kampan phailne ke liye padaarth ka maadhyam chaahiye. Nirvaat mein aisa maadhyam nahin hota.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Kya ordinary sound vacuum mein travel kar sakti hai? Reason bataaiye.",
+        "reference": "Nahin. Sound vibrations ko propagate hone ke liye material medium chaahiye. Vacuum mein woh medium nahin hota.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT079",
+    "task": "factual",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "At standard atmospheric pressure, what is the freezing point of pure water in degrees Celsius?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "ప్రామాణిక వాతావరణ పీడనం వద్ద స్వచ్ఛమైన నీరు ఎన్ని డిగ్రీల సెల్సియస్ వద్ద గడ్డకడుతుంది?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Praamaanika vaathaavarana peedanam vadda swachchamaina neeru enni degree la Celsius vadda gaddakaduthundi?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Standard atmospheric pressure vadda pure water freezing point Celsius lo entha?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "நிலையான வளிமண்டல அழுத்தத்தில் தூய நீரின் உறைநிலை எத்தனை டிகிரி செல்சியஸ்?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Nilaiyaana valimandala azhuththaththil thooya neerin urainilai eththanai degree Celsius?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Standard atmospheric pressure la pure water oda freezing point Celsius la evvalavu?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "मानक वायुमंडलीय दाब पर शुद्ध पानी का हिमांक कितने डिग्री सेल्सियस होता है?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Maanak vaayumandaleeya daab par shuddh paani ka himaank kitne degree Celsius hota hai?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Standard atmospheric pressure par pure water ka freezing point Celsius mein kitna hota hai?",
+        "reference": "0 °C",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT080",
+    "task": "factual",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "What is the usual filename extension for a Portable Document Format (PDF) file?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "te_native": {
+        "text": "పోర్టబుల్ డాక్యుమెంట్ ఫార్మాట్ (PDF) దస్త్రం పేరుకు సాధారణంగా ఏ పొడిగింపు ఉంటుంది?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "te_romanized": {
+        "text": "Portable Document Format (PDF) dasthram peruku saadhaaranangaa ye podigimpu untundi?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "te_codemixed": {
+        "text": "Portable Document Format (PDF) file ki usual filename extension enti?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "ta_native": {
+        "text": "போர்ட்டபிள் டாக்குமெண்ட் ஃபார்மாட் (PDF) கோப்பின் பெயருக்கு வழக்கமாக எந்த நீட்சி பயன்படுத்தப்படுகிறது?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "ta_romanized": {
+        "text": "Portable Document Format (PDF) koppin peyarukku vazhakkamaaga endha neetchi payanpaduththappadugiradhu?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "ta_codemixed": {
+        "text": "Portable Document Format (PDF) file oda usual filename extension enna?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "hi_native": {
+        "text": "पोर्टेबल डॉक्यूमेंट फ़ॉर्मेट (PDF) फ़ाइल के नाम का सामान्य एक्सटेंशन क्या है?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "hi_romanized": {
+        "text": "Portable Document Format (PDF) file ke naam ka saamaanya extension kya hai?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      },
+      "hi_codemixed": {
+        "text": "Portable Document Format (PDF) file ka usual filename extension kya hota hai?",
+        "reference": ".pdf",
+        "reference_type": "exact"
+      }
+    }
+  },
+  {
+    "intent_id": "INT081",
+    "task": "factual",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Which part of a plant mainly absorbs water and minerals from the soil?",
+        "reference": "The roots (especially root hairs).",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "నేల నుంచి నీటిని, ఖనిజాలను ప్రధానంగా గ్రహించే మొక్క భాగం ఏది?",
+        "reference": "వేర్లు (ముఖ్యంగా మూలకేశాలు).",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Nela nunchi neetini, khanijaalanu pradhaanangaa grahinche mokka bhaagam edi?",
+        "reference": "Verlu (mukhyangaa moolakesaalu).",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Soil nunchi water and minerals ni mainly absorb chese plant part enti?",
+        "reference": "Roots (mukhyangaa root hairs).",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "மண்ணிலிருந்து நீரையும் தாதுப்பொருட்களையும் முக்கியமாக உறிஞ்சும் தாவரப் பகுதி எது?",
+        "reference": "வேர்கள் (குறிப்பாக வேர்த்தூவிகள்).",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Mannilirundhu neeraiyum thaadhuporutkalaiyum mukkiyamaaga urinjchum thaavarap pagudhi edhu?",
+        "reference": "Vergal (kurippaaga verththoovigal).",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Soil la irundhu water um minerals um mainly absorb panra plant part edhu?",
+        "reference": "Roots (kurippaa root hairs).",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "पौधे का कौन-सा भाग मुख्य रूप से मिट्टी से पानी और खनिजों का अवशोषण करता है?",
+        "reference": "जड़ें (विशेषकर मूल रोम)।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Paudhe ka kaun-sa bhaag mukhya roop se mitti se paani aur khanijon ka avshoshan karta hai?",
+        "reference": "Jadein (visheshkar mool rom).",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Plant ka kaunsa part soil se water aur minerals mainly absorb karta hai?",
+        "reference": "Roots (khaas kar root hairs).",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT082",
+    "task": "factual",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Why does Earth experience seasons? Explain how its axial tilt changes the angle of sunlight, rather than relying only on distance from the Sun.",
+        "reference": "As Earth orbits the Sun, its tilted axis makes each hemisphere receive more direct sunlight and longer days when tilted toward the Sun, producing summer; the reverse produces winter. Distance alone does not explain the seasons.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "భూమిపై ఋతువులు ఎందుకు ఏర్పడతాయి? సూర్యుని నుంచి దూరాన్ని మాత్రమే కాకుండా, భూమి అక్షం వాలు వల్ల సూర్యకిరణాలు పడే కోణం ఎలా మారుతుందో వివరించండి.",
+        "reference": "భూమి సూర్యుని చుట్టూ తిరిగేటప్పుడు సూర్యుని వైపు వాలిన అర్ధగోళానికి నేరుగా కిరణాలు పడి పగటి సమయం పెరుగుతుంది; వేసవి వస్తుంది. దీనికి విరుద్ధంగా శీతాకాలం వస్తుంది. దూరం ఒక్కటే ఋతువులకు కారణం కాదు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bhoomipai ruthuvulu enduku erpadataayi? Sooryuni nunchi dooraanni maatrame kaakundaa, bhoomi aksham vaalu valla sooryakiranaalu pade konam elaa maaruthundo vivarinchandi.",
+        "reference": "Bhoomi sooryuni chuttu tirigetappudu sooryuni vaipu vaalina ardhagolaaniki nerugaa kiranaalu padi pagati samayam peruguthundi; vesavi vasthundi. Deeniki viruddhangaa seethaakaalam vasthundi. Dooram okkate ruthuvulaku kaaranam kaadu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Earth meeda seasons enduku vasthaayi? Sun nunchi distance okkate kaakundaa axial tilt valla sunlight angle elaa maaruthundo explain cheyandi.",
+        "reference": "Earth Sun chuttu orbit chesthunnappudu Sun vaipu tilt ayina hemisphere ki direct sunlight, longer days vasthaayi; summer erpaduthundi. Reverse situation lo winter vasthundi. Distance okkate seasons ni explain cheyadu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "பூமியில் பருவகாலங்கள் ஏன் ஏற்படுகின்றன? சூரியனிடமிருந்து உள்ள தொலைவை மட்டும் குறிப்பிடாமல், பூமியின் அச்சுச் சாய்வு சூரிய ஒளி படும் கோணத்தை எப்படி மாற்றுகிறது என்பதை விளக்குங்கள்.",
+        "reference": "பூமி சூரியனைச் சுற்றும்போது, சூரியனை நோக்கிச் சாய்ந்த அரைக்கோளத்தில் ஒளி நேரடியாகப் படுவதுடன் பகல் நேரமும் நீள்கிறது; கோடைக்காலம் ஏற்படுகிறது. எதிர்நிலையில் குளிர்காலம் ஏற்படுகிறது. தொலைவு மட்டும் காரணமல்ல.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Boomiyil paruvakaalangal yen erpadugindrana? Sooriyanidamirundhu ulla tholaivai mattum kurippidaamal, boomiyin achchuch saaivu sooriya oli padum konaththai eppadi maatrugiradhu enbadhai vilakkungal.",
+        "reference": "Boomi sooriyanaich sutrumpodhu, sooriyanai nokkich saaindha araikkolaththil oli neradiyaagap paduvadhudan pagal neramum neelgiradhu; kodaikkaalam erpadugiradhu. Edhirnilaiyil kulirkaalam erpadugiradhu. Tholaivu mattum kaaranamalla.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Earth la seasons yen varudhu? Sun oda distance mattum illaama axial tilt sunlight angle ah eppadi maathudhu nu explain pannunga.",
+        "reference": "Earth Sun ah orbit pannumbodhu Sun pakkam tilt aana hemisphere ku direct sunlight um longer days um kidaikkum; summer varum. Opposite situation la winter varum. Distance mattum reason illa.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "पृथ्वी पर ऋतुएँ क्यों बदलती हैं? केवल सूर्य से दूरी के बजाय पृथ्वी के अक्ष के झुकाव के कारण सूर्य की किरणों के पड़ने का कोण कैसे बदलता है, समझाइए।",
+        "reference": "पृथ्वी की परिक्रमा के दौरान सूर्य की ओर झुके गोलार्ध में किरणें अधिक सीधी पड़ती हैं और दिन लंबे होते हैं, जिससे गर्मी का मौसम आता है। विपरीत स्थिति में सर्दी आती है। केवल दूरी इसका कारण नहीं है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Prithvi par rituyen kyon badalti hain? Keval soorya se doori ke bajaay prithvi ke aksh ke jhukaav ke kaaran soorya ki kiranon ke padne ka kon kaise badalta hai, samjhaaiye.",
+        "reference": "Prithvi ki parikrama ke dauraan soorya ki or jhuke golaardh mein kiranein adhik seedhi padti hain aur din lambe hote hain, jisse garmi ka mausam aata hai. Vipareet sthiti mein sardi aati hai. Keval doori iska kaaran nahin hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Earth par seasons kyon badalte hain? Sirf Sun se distance ke bajaay axial tilt sunlight ka angle kaise badalta hai, explain kijiye.",
+        "reference": "Earth ke orbit ke dauraan Sun ki taraf tilted hemisphere ko direct sunlight aur longer days milte hain, isliye summer hoti hai. Ulti situation mein winter hoti hai. Sirf distance reason nahin hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT083",
+    "task": "factual",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Why can evaporation from a wet surface cool it? Explain using the energy of liquid particles.",
+        "reference": "Higher-energy molecules preferentially escape as vapor. The remaining liquid loses energy, and heat drawn from the surface supports evaporation, so the surface can cool.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "తడి ఉపరితలం నుంచి నీరు ఆవిరైతే అది ఎందుకు చల్లబడగలదు? ద్రవ అణువుల శక్తి ఆధారంగా వివరించండి.",
+        "reference": "ఎక్కువ శక్తి ఉన్న అణువులు ఆవిరిగా బయటకు వెళ్లే అవకాశం ఎక్కువ. మిగిలిన ద్రవం శక్తిని కోల్పోతుంది. ఆవిరయ్యేందుకు ఉపరితలం నుంచి ఉష్ణం గ్రహించబడడంతో అది చల్లబడగలదు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Thadi uparithalam nunchi neeru aaviraithe adi enduku challabadagaladu? Drava anuvula sakthi aadhaarangaa vivarinchandi.",
+        "reference": "Ekkuva sakthi unna anuvulu aavirigaa bayataku velle avakaasam ekkuva. Migilina dravam sakthini kolpothundi. Aavirayyenduku uparithalam nunchi ushnam grahinchabadatamtho adi challabadagaladu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Wet surface nunchi water evaporate aithe surface enduku cool avvagaladu? Liquid particles energy tho explain cheyandi.",
+        "reference": "High-energy molecules vapor gaa escape ayye chance ekkuva. Remaining liquid energy kolpothundi. Evaporation kosam surface nunchi heat absorb avvadam valla surface cool avvagaladu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "ஈரமான மேற்பரப்பிலிருந்து நீர் ஆவியாகும்போது அந்த மேற்பரப்பு ஏன் குளிரக்கூடும்? திரவ மூலக்கூறுகளின் ஆற்றலைக் கொண்டு விளக்குங்கள்.",
+        "reference": "அதிக ஆற்றலுள்ள மூலக்கூறுகள் ஆவியாக வெளியேற அதிக வாய்ப்புள்ளது. எஞ்சிய திரவம் ஆற்றலை இழக்கிறது. ஆவியாதலுக்கு மேற்பரப்பிலிருந்து வெப்பம் பெறப்படுவதால் அது குளிரக்கூடும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Eeramaana merparappilirundhu neer aaviyaagumbodhu andha merparappu yen kulirakkoodum? Thirava moolakkoorugalin aatralaik kondu vilakkungal.",
+        "reference": "Adhiga aatralulla moolakkoorugal aaviyaaga veliyera adhiga vaaippulladhu. Enjiya thiravam aatralai izhakkiradhu. Aaviyaadhalukku merparappilirundhu veppam perappaduvadhaal adhu kulirakkoodum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Wet surface la irundhu water evaporate aagumbodhu surface yen cool aagalam? Liquid particles oda energy vechu explain pannunga.",
+        "reference": "High-energy molecules vapor ah escape aaga chance adhigam. Meedhi liquid energy izhakkum. Evaporation ku surface la irundhu heat absorb aaguradhunaala surface cool aagalam.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "गीली सतह से पानी के वाष्पीकरण पर वह सतह ठंडी क्यों हो सकती है? द्रव के कणों की ऊर्जा के आधार पर समझाइए।",
+        "reference": "अधिक ऊर्जा वाले अणुओं के वाष्प बनकर निकलने की संभावना अधिक होती है। बचा हुआ द्रव ऊर्जा खोता है। वाष्पीकरण के लिए सतह से ऊष्मा ली जाती है, इसलिए सतह ठंडी हो सकती है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Geeli satah se paani ke vaashpeekaran par vah satah thandi kyon ho sakti hai? Drav ke kanon ki oorja ke aadhaar par samjhaaiye.",
+        "reference": "Adhik oorja vaale anuon ke vaashp bankar nikalne ki sambhaavna adhik hoti hai. Bacha hua drav oorja khota hai. Vaashpeekaran ke liye satah se ooshma li jaati hai, isliye satah thandi ho sakti hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Wet surface se water evaporate hone par surface cool kyon ho sakti hai? Liquid particles ki energy ke basis par explain kijiye.",
+        "reference": "High-energy molecules ke vapor bankar escape hone ka chance zyada hai. Remaining liquid energy khota hai. Evaporation surface se heat leti hai, isliye surface cool ho sakti hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT084",
+    "task": "factual",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "For identical ideal batteries connected in series with their voltages adding, how do the total voltage and ampere-hour capacity compare with a single battery?",
+        "reference": "The voltages add, but the ampere-hour capacity remains that of one battery.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "ఒకే లక్షణాలు గల ఆదర్శ బ్యాటరీలను వాటి వోల్టేజీలు కలిసేలా శ్రేణిలో కలిపితే, ఒక్క బ్యాటరీతో పోలిస్తే మొత్తం వోల్టేజీ, ఆంపియర్-గంట సామర్థ్యం ఎలా ఉంటాయి?",
+        "reference": "వోల్టేజీలు కలుస్తాయి. ఆంపియర్-గంట సామర్థ్యం మాత్రం ఒక్క బ్యాటరీ సామర్థ్యానికి సమానంగా ఉంటుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Oke lakshanaalu gala aadarsa batterylanu vaati voltageelu kaliselaa srenilo kalipithe, okka battery tho polisthe mottham voltage, ampere-ganta saamarthyam elaa untaayi?",
+        "reference": "Voltageelu kalusthaayi. Ampere-ganta saamarthyam maathram okka battery saamarthyaaniki samaanangaa untundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Identical ideal batteries ni voltages add ayye polarity tho series lo connect chesthe, single battery tho compare chesi total voltage and ampere-hour capacity elaa untaayi?",
+        "reference": "Voltages add avuthaayi. Ampere-hour capacity single battery danilaage untundi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "ஒரே பண்புகளைக் கொண்ட இலட்சிய மின்கலங்களை மின்னழுத்தங்கள் கூட்டப்படும் வகையில் தொடரிணைப்பில் இணைத்தால், ஒரு மின்கலத்துடன் ஒப்பிடும்போது மொத்த மின்னழுத்தமும் ஆம்பியர்-மணி கொள்ளளவும் எப்படி இருக்கும்?",
+        "reference": "மின்னழுத்தங்கள் கூட்டப்படும். ஆம்பியர்-மணி கொள்ளளவு ஒரு மின்கலத்தின் கொள்ளளவாகவே இருக்கும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Ore panbugalaik konda latchiya minkalangalai minnazhuththangal koottappadum vagaiyil thodar inaippil inaiththaal, oru minkalaththudan oppidumbodhu moththa minnazhuththamum ampere-mani kollalavum eppadi irukkum?",
+        "reference": "Minnazhuththangal koottappadum. Ampere-mani kollalavu oru minkalaththin kollalavaagave irukkum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Identical ideal batteries ah voltage add aagura polarity la series la connect pannina, single battery oda compare pannumbodhu total voltage um ampere-hour capacity um eppadi irukkum?",
+        "reference": "Voltages add aagum. Ampere-hour capacity single battery oda capacity ahve irukkum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "समान आदर्श बैटरियों को श्रेणीक्रम में इस तरह जोड़ने पर कि उनके वोल्टेज जुड़ें, एक बैटरी की तुलना में कुल वोल्टेज और ऐम्पियर-घंटा क्षमता कैसी होगी?",
+        "reference": "वोल्टेज जुड़ जाते हैं। ऐम्पियर-घंटा क्षमता एक बैटरी की क्षमता के बराबर रहती है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Samaan aadarsh batteries ko shrenikram mein is tarah jodne par ki unke voltage judein, ek battery ki tulna mein kul voltage aur ampere-ghanta kshamata kaisi hogi?",
+        "reference": "Voltage jud jaate hain. Ampere-ghanta kshamata ek battery ki kshamata ke baraabar rehti hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Identical ideal batteries ko voltage add hone waali polarity mein series mein connect karein, to single battery ke comparison mein total voltage aur ampere-hour capacity kaisi hogi?",
+        "reference": "Voltages add hote hain, lekin ampere-hour capacity single battery jitni rehti hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT085",
+    "task": "factual",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "What is a primary key in a relational database? Explain its uniqueness and null-value requirements.",
+        "reference": "A primary key is a column or combination of columns that identifies each row. Its combined value must be unique, and none of its component values may be null.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "రిలేషనల్ డేటాబేస్‌లో ప్రాథమిక కీ అంటే ఏమిటి? దాని విలువల ప్రత్యేకత, నల్ విలువలకు సంబంధించిన నియమాలు వివరించండి.",
+        "reference": "ప్రాథమిక కీ ఒక నిలువు వరుస లేదా నిలువు వరుసల సమూహం. అది ప్రతి అడ్డ వరుసను ప్రత్యేకంగా గుర్తిస్తుంది. కలిపిన విలువ ప్రత్యేకంగా ఉండాలి; ఏ భాగం విలువ కూడా నల్ కాకూడదు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Relational database lo praathamika key ante emiti? Daanee viluvala prathyekatha, null viluvalaku sambandhinchina niyamaalu vivarinchandi.",
+        "reference": "Praathamika key oka niluvu varusa ledaa niluvu varusala samooham. Adi prathi adda varusanu prathyekangaa gurthisthundi. Kalipina viluva prathyekangaa undaali; ye bhaagam viluva koodaa null kaakoodadu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Relational database lo primary key enti? Uniqueness and null-value rules explain cheyandi.",
+        "reference": "Primary key oka column ledaa columns combination; prathi row ni uniquely identify chesthundi. Combined value unique gaa undaali; ye component value koodaa null kaakoodadu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "தொடர்புநிலைத் தரவுத்தளத்தில் முதன்மை விசை என்றால் என்ன? அதன் மதிப்புகள் தனித்துவமாக இருப்பது, NULL மதிப்புகள் தொடர்பான விதிகளை விளக்குங்கள்.",
+        "reference": "முதன்மை விசை என்பது ஒவ்வொரு வரிசையையும் அடையாளம் காணும் ஒரு நெடுவரிசை அல்லது நெடுவரிசைகளின் தொகுப்பு. ஒருங்கிணைந்த மதிப்பு தனித்துவமாக இருக்க வேண்டும்; எந்தப் பகுதியின் மதிப்பும் NULL மதிப்பாக இருக்கக் கூடாது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Thodarpu nilai tharavuththalaththil mudhanmai visai endraal enna? Adhan madhippugal thaniththuvamaaga iruppadhu, null madhippugal thodarbaana vidhigalai vilakkungal.",
+        "reference": "Mudhanmai visai enbadhu ovvoru varisaiyaiyum adaiyaalam kaanum oru neduvarisai alladhu neduvarisaigalin thoguppu. Orunginaindha madhippu thaniththuvamaaga irukka vendum; endhap pagudhiyin madhippum null madhippaaga irukkak koodaadhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Relational database la primary key na enna? Uniqueness um null-value rules um explain pannunga.",
+        "reference": "Primary key oru column illa columns combination; ovvoru row vaiyum uniquely identify pannum. Combined value unique ah irukkanum; endha component value um null ah irukkak koodaadhu.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "रिलेशनल डेटाबेस में प्राथमिक कुंजी क्या होती है? उसके मानों की विशिष्टता और नल मान से जुड़े नियम समझाइए।",
+        "reference": "प्राथमिक कुंजी एक स्तंभ या स्तंभों का समूह है जो हर पंक्ति की पहचान करता है। संयुक्त मान अद्वितीय होना चाहिए और किसी घटक का मान नल नहीं हो सकता।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Relational database mein praathamik kunji kya hoti hai? Uske maanon ki vishishtata aur null maan se jude niyam samjhaaiye.",
+        "reference": "Praathamik kunji ek stambh ya stambhon ka samooh hai jo har pankti ki pehchaan karta hai. Sanyukt maan adviteeya hona chaahiye aur kisi ghatak ka maan null nahin ho sakta.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Relational database mein primary key kya hai? Uniqueness aur null-value rules explain kijiye.",
+        "reference": "Primary key ek column ya columns ka combination hai jo har row ko identify karta hai. Combined value unique honi chaahiye aur koi component null nahin ho sakta.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT086",
+    "task": "factual",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "In TCP, how does receiver flow control differ from congestion control, and what resource does each protect?",
+        "reference": "Flow control uses the receiver's advertised window to avoid overrunning its receive buffer. Congestion control adjusts the sender's congestion window to limit load on the network, protecting link capacity and router queues from overload.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "TCPలో స్వీకర్త ప్రవాహ నియంత్రణకు, రద్దీ నియంత్రణకు మధ్య తేడా ఏమిటి? ఒక్కొక్కటి ఏ వనరును రక్షిస్తుంది?",
+        "reference": "ప్రవాహ నియంత్రణ స్వీకర్త తెలిపే విండో ద్వారా దాని స్వీకరణ బఫర్ నిండిపోయి పొంగకుండా చూస్తుంది. రద్దీ నియంత్రణ పంపేవారి రద్దీ విండోను సర్దుబాటు చేసి నెట్‌వర్క్‌పై భారాన్ని పరిమితం చేస్తుంది; లింకుల సామర్థ్యాన్ని, రూటర్ల క్యూలను అధిక భారం నుంచి కాపాడుతుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "TCP lo sweekartha pravaaha niyantranaku, raddee niyantranaku madhya thedaa emiti? Okkokkati ye vanarunu rakshisthundi?",
+        "reference": "Pravaaha niyantrana sweekartha telipe window dwaaraa daani sweekarana buffer pongakundaa choosthundi. Raddee niyantrana pampevaari raddee window nu sardubaatu chesi network pai bhaaraanni parimitham chesthundi; linkula saamarthyaanni, routerla queue lanu adhika bhaaram nunchi kaapaaduthundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "TCP lo receiver flow control ki congestion control ki difference enti? Okkoti ye resource ni protect chesthundi?",
+        "reference": "Flow control receiver advertised window tho receive buffer overflow avvakundaa choosthundi. Congestion control sender congestion window adjust chesi network load ni limit chesthundi; link capacity, router queues overload avvakundaa protect chesthundi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "TCP இல் பெறுநரின் ஓட்டக் கட்டுப்பாட்டுக்கும் நெரிசல் கட்டுப்பாட்டுக்கும் என்ன வேறுபாடு? ஒவ்வொன்றும் எந்த வளத்தைப் பாதுகாக்கிறது?",
+        "reference": "ஓட்டக் கட்டுப்பாடு பெறுநர் அறிவிக்கும் சாளர அளவைப் பயன்படுத்தி அவரது பெறும் இடையகத்தின் கொள்ளளவு மீறப்படாமல் காக்கிறது. நெரிசல் கட்டுப்பாடு அனுப்புநரின் நெரிசல் சாளரத்தைச் சரிசெய்து பிணையச் சுமையைக் குறைக்கிறது; இணைப்புத் திறனையும் வழிப்படுத்தி வரிசைகளையும் மிகைச் சுமையிலிருந்து காக்கிறது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "TCP il perunarin ottak kattuppaattukkum nerisal kattuppaattukkum enna verupaadu? Ovvorondrum endha valaththaip paadhugaakkiradhu?",
+        "reference": "Ottak kattuppaadu perunar arivikkum saalara alavaip payanpaduththi avaradhu perum idaiyagaththin kollalavu meerappadaamal kaakkiradhu. Nerisal kattuppaadu anuppunarin nerisal saalaraththaich sariseidhu pinaiyach sumaiyaik kuraikkiradhu; inaipputh thiranaiyum vazhippaduththi varisaigalaiyum migai sumaiyilirundhu kaakkiradhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "TCP la receiver flow control kum congestion control kum enna difference? Ovvorondrum endha resource ah protect pannum?",
+        "reference": "Flow control receiver advertised window use panni receive buffer overflow aagaama paaththukkum. Congestion control sender congestion window ah adjust panni network load ah limit pannum; link capacity um router queues um overload aagaama kaakkum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "TCP में प्राप्तकर्ता के प्रवाह नियंत्रण और संकुलन नियंत्रण में क्या अंतर है? दोनों में से प्रत्येक किस संसाधन की रक्षा करता है?",
+        "reference": "प्रवाह नियंत्रण प्राप्तकर्ता द्वारा बताई गई विंडो से उसके प्राप्ति बफ़र की क्षमता पार होने से रोकता है। संकुलन नियंत्रण प्रेषक की संकुलन विंडो समायोजित करके नेटवर्क पर भार सीमित करता है, जिससे लिंक क्षमता और राउटर की कतारें अधिक भार से बचती हैं।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "TCP mein praaptakarta ke pravaah niyantran aur sankulan niyantran mein kya antar hai? Donon mein se pratyek kis sansaadhan ki raksha karta hai?",
+        "reference": "Pravaah niyantran praaptakarta dwaara bataai gayi window se uske praapti buffer ki kshamata paar hone se rokta hai. Sankulan niyantran preshak ki sankulan window samaayojit karke network par bhaar seemit karta hai, jisse link kshamata aur router ki kataarein adhik bhaar se bachti hain.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "TCP mein receiver flow control aur congestion control mein kya difference hai? Har ek kaunsa resource protect karta hai?",
+        "reference": "Flow control receiver advertised window se receive buffer overflow rokta hai. Congestion control sender ki congestion window adjust karke network load limit karta hai, jisse link capacity aur router queues overload se bachti hain.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT087",
+    "task": "factual",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Starting with a typical diploid cell, compare mitosis and meiosis in purpose, number of nuclear divisions, daughter-cell chromosome number and genetic variation.",
+        "reference": "Mitosis supports growth and repair: one nuclear division normally yields two cells with the original chromosome number and essentially identical genomes. Meiosis supports sexual reproduction: two divisions typically yield four haploid products, with half the chromosome number and variation from crossing over and independent assortment.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "సాధారణ ద్వయగుణిత కణం నుంచి ప్రారంభించి, సమవిభజనను అర్ధసంఖ్యాక విభజనతో పోల్చండి. ప్రయోజనం, కేంద్రక విభజనల సంఖ్య, ఏర్పడే కణాల క్రోమోజోమ్‌ల సంఖ్య, జన్యు వైవిధ్యాన్ని వివరించండి.",
+        "reference": "సమవిభజన పెరుగుదలకు, మరమ్మతుకు తోడ్పడుతుంది; ఒక కేంద్రక విభజనతో సాధారణంగా అదే క్రోమోజోమ్ సంఖ్య, దాదాపు ఒకే జన్యు సమాచారం గల రెండు కణాలు ఏర్పడతాయి. అర్ధసంఖ్యాక విభజన లైంగిక ప్రత్యుత్పత్తికి తోడ్పడుతుంది; రెండు విభజనలతో సాధారణంగా సగం క్రోమోజోమ్ సంఖ్య గల నాలుగు ఏకగుణిత ఉత్పత్తులు ఏర్పడతాయి. జన్యు భాగాల మార్పిడి, క్రోమోజోమ్‌ల స్వతంత్ర విన్యాసంతో వైవిధ్యం కలుగుతుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Saadhaarana dwayagunitha kanam nunchi praarambhinchi, samavibhajananu ardhasankhyaaka vibhajanatho polchandi. Prayojanam, kendraka vibhajanala sankhya, erpade kanaala chromosome la sankhya, janyu vaividhyaanni vivarinchandi.",
+        "reference": "Samavibhajana perugudalaku, marammatthuku thodpaduthundi; oka kendraka vibhajanatho saadhaaranangaa ade chromosome sankhya, dadaapu oke janyu samaachaaram gala rendu kanaalu erpadataayi. Ardhasankhyaaka vibhajana laingika prathyutpatthiki thodpaduthundi; rendu vibhajanalatho saadhaaranangaa sagam chromosome sankhya gala naalugu ekagunitha uthpatthulu erpadataayi. Janyu bhaagaala maarpidi, chromosome la swathantra vinyaasamtho vaividhyam kaluguthundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Typical diploid cell nunchi start chesi mitosis and meiosis ni compare cheyandi: purpose, nuclear divisions count, daughter cells chromosome count, genetic variation.",
+        "reference": "Mitosis growth and repair ki; one nuclear division tho usually same chromosome number, almost identical genomes gala two cells erpadataayi. Meiosis sexual reproduction ki; two divisions tho usually half chromosome number gala four haploid products vasthaayi. Crossing over and independent assortment valla genetic variation vasthundi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வழக்கமான இருமடியச் செல்லிலிருந்து தொடங்கும் மைட்டோசிஸ், மியோசிஸ் ஆகியவற்றின் நோக்கம், உட்கருப் பிரிவுகளின் எண்ணிக்கை, சேய் செல்களின் குரோமோசோம் எண்ணிக்கை, மரபியல் மாறுபாடு ஆகியவற்றை ஒப்பிடுங்கள்.",
+        "reference": "மைட்டோசிஸ் வளர்ச்சிக்கும் திசு சீரமைப்புக்கும் உதவுகிறது; ஒரு உட்கருப் பிரிவில் பொதுவாக அதே குரோமோசோம் எண்ணிக்கையும் ஏறத்தாழ ஒரே மரபுத் தகவலும் கொண்ட இரண்டு செல்கள் உருவாகின்றன. மியோசிஸ் பாலின இனப்பெருக்கத்திற்கு உதவுகிறது; இரண்டு பிரிவுகளில் பொதுவாக பாதி குரோமோசோம் எண்ணிக்கை கொண்ட நான்கு ஒருமடிய விளைபொருட்கள் உருவாகின்றன. குறுக்கேற்றம், குரோமோசோம்களின் தனித்தனி ஒதுக்கீடு மூலம் மரபியல் மாறுபாடு ஏற்படுகிறது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Vazhakkamaana irumadiyach sellilirundhu thodangum mitosis, meiosis aagiyavatrin nokkam, utkarup pirivugalin ennikkai, sey selgalin chromosome ennikkai, marabiyal maarupaadu aagiyavatrai oppidungal.",
+        "reference": "Mitosis valarchchikkum thisu seeramaippukkum udhavugiradhu; oru utkarup pirivil podhuvaaga adhe chromosome ennikkaiyum eraththaazha ore marabuth thagavalum konda irandu selgal uruvaagindrana. Meiosis paalina inapperukkaththirku udhavugiradhu; irandu pirivugalil podhuvaaga paadhi chromosome ennikkai konda naangu orumadiya vilaiporutkal uruvaagindrana. Kurukkerram, chromosomegalin thaniththani odhukkeedu moolam marabiyal maarupaadu erpadugiradhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Typical diploid cell la irundhu start panni mitosis um meiosis um compare pannunga: purpose, nuclear divisions count, daughter cell chromosome count, genetic variation.",
+        "reference": "Mitosis growth um repair um support pannum; one nuclear division la usually same chromosome number um nearly identical genomes um ulla two cells varum. Meiosis sexual reproduction ku; two divisions la usually half chromosome number konda four haploid products varum. Crossing over, independent assortment nala genetic variation varum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "एक सामान्य द्विगुणित कोशिका से शुरू करते हुए समसूत्री और अर्धसूत्री विभाजन की तुलना उद्देश्य, केंद्रकीय विभाजनों की संख्या, संतति कोशिकाओं में गुणसूत्र संख्या और आनुवंशिक विविधता के आधार पर कीजिए।",
+        "reference": "समसूत्री विभाजन वृद्धि और ऊतक की मरम्मत में सहायक है; एक केंद्रकीय विभाजन से सामान्यतः मूल गुणसूत्र संख्या और लगभग समान आनुवंशिक सूचना वाली दो कोशिकाएँ बनती हैं। अर्धसूत्री विभाजन लैंगिक प्रजनन में सहायक है; दो विभाजनों से सामान्यतः आधी गुणसूत्र संख्या वाले चार अगुणित उत्पाद बनते हैं। पारगमन और गुणसूत्रों के स्वतंत्र वर्गीकरण से विविधता आती है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Ek saamaanya dwigunit koshika se shuru karte hue samsootri aur ardhsootri vibhaajan ki tulna uddeshya, kendrakeeya vibhaajanon ki sankhya, santati koshikaaon mein gunsootra sankhya aur aanuvanshik vividhata ke aadhaar par kijiye.",
+        "reference": "Samsootri vibhaajan vriddhi aur ootak ki marammat mein sahaayak hai; ek kendrakeeya vibhaajan se saamaanyatah mool gunsootra sankhya aur lagbhag samaan aanuvanshik soochna vaali do koshikaayen banti hain. Ardhsootri vibhaajan laingik prajanan mein sahaayak hai; do vibhaajanon se saamaanyatah aadhi gunsootra sankhya vaale chaar agunit utpaad bante hain. Paargaman aur gunsootron ke swatantra vargeekaran se vividhata aati hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Typical diploid cell se start karke mitosis aur meiosis ko purpose, nuclear divisions ki count, daughter cells ki chromosome count aur genetic variation ke basis par compare kijiye.",
+        "reference": "Mitosis growth aur repair ke liye hai; one nuclear division se usually same chromosome number aur nearly identical genomes waali two cells banti hain. Meiosis sexual reproduction ke liye hai; two divisions se usually half chromosome number waale four haploid products bante hain. Crossing over aur independent assortment se genetic variation aati hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT088",
+    "task": "factual",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "A sound source emitting a constant frequency moves toward and then away from a stationary observer, at less than the speed of sound in a stationary medium. How and why does the observed frequency change?",
+        "reference": "On approach the wavefronts are closer together, so the observed frequency is higher than the emitted frequency. On recession the spacing increases, so the observed frequency is lower.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "స్థిరమైన మాధ్యమంలో ఒకే పౌనఃపున్యంతో ధ్వనిని విడుదల చేసే మూలం, ధ్వని వేగం కన్నా తక్కువ వేగంతో స్థిర పరిశీలకుని వైపు వచ్చి తర్వాత దూరంగా వెళుతుంది. పరిశీలకుడు గ్రహించే పౌనఃపున్యం ఎలా, ఎందుకు మారుతుంది?",
+        "reference": "దగ్గరకు వస్తున్నప్పుడు తరంగ ముఖాల మధ్య దూరం తగ్గుతుంది; గ్రహించే పౌనఃపున్యం విడుదల చేసినదానికన్నా ఎక్కువ. దూరంగా వెళుతున్నప్పుడు ఆ దూరం పెరుగుతుంది; గ్రహించే పౌనఃపున్యం తక్కువగా ఉంటుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Sthiramaina maadhyamamlo oke paunahpunyamtho dhwanini vidudala chese moolam, dhwani vegam kanna thakkuva vegamtho sthira pariseelakuni vaipu vachchi tharvaatha doorangaa veluthundi. Pariseelakudu grahinche paunahpunyam elaa, enduku maaruthundi?",
+        "reference": "Daggaraku vasthunnappudu tharanga mukhaala madhya dooram thagguthundi; grahinche paunahpunyam vidudala chesina daanikannaa ekkuva. Doorangaa veluthunnappudu aa dooram peruguthundi; grahinche paunahpunyam thakkuvagaa untundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Stationary medium lo constant frequency sound emit chese source sound speed kanna thakkuva speed tho stationary observer vaipu vachchi, tharvaatha doorangaa veluthundi. Observed frequency elaa, enduku maaruthundi?",
+        "reference": "Approach ayinappudu wavefront spacing thagguthundi, observed frequency emitted frequency kanna ekkuva. Doorangaa vellinappudu spacing peruguthundi, observed frequency thakkuva.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "அசைவற்ற ஊடகத்தில் மாறாத அதிர்வெண்ணில் ஒலியை எழுப்பும் மூலம், ஒலியின் வேகத்தைவிடக் குறைந்த வேகத்தில் அசையாத பார்வையாளரை நோக்கி வந்து பின்னர் விலகிச் செல்கிறது. அவர் உணரும் அதிர்வெண் எவ்வாறு, ஏன் மாறுகிறது?",
+        "reference": "நெருங்கும்போது அலைமுகங்களுக்கு இடையிலான இடைவெளி குறைவதால் உணரப்படும் அதிர்வெண் வெளியிடப்படும் அதிர்வெண்ணைவிட அதிகமாகும். விலகும்போது இடைவெளி அதிகரிப்பதால் உணரப்படும் அதிர்வெண் குறைவாகும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Asaivatra oodagaththil maaraadha adhirvennil oliyai ezhuppum moolam, oliyin vegaththaividak kuraindha vegaththil asaiyaadha paarvaiyaalarai nokki vandhu pinnar vilagich selgiradhu. Avar unarum adhirven evvaaru, yen maarugiradhu?",
+        "reference": "Nerungumbodhu alaimugangalukku idaiyilaana idaiveli kuraivadhaal unarappadum adhirven veliyidappadum adhirvennaivida adhigamaagum. Vilagumbodhu idaiveli adhigarippadhaal unarappadum adhirven kuraivaagum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Stationary medium la constant frequency sound emit panra source, sound speed vida kammi speed la stationary observer ah nokki vandhu appuram vilagip pogudhu. Observed frequency eppadi, yen maarum?",
+        "reference": "Approach pannumbodhu wavefront spacing kuraiyum; observed frequency emitted frequency vida adhigam. Vilagumbodhu spacing adhigarikkum; observed frequency kammiyaagum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "स्थिर माध्यम में नियत आवृत्ति की ध्वनि उत्पन्न करने वाला स्रोत, ध्वनि की चाल से कम चाल पर स्थिर प्रेक्षक की ओर आता है और फिर दूर जाता है। प्रेक्षक को सुनाई देने वाली आवृत्ति कैसे और क्यों बदलती है?",
+        "reference": "पास आने पर तरंगाग्रों के बीच दूरी घटती है, इसलिए सुनाई देने वाली आवृत्ति उत्सर्जित आवृत्ति से अधिक होती है। दूर जाने पर दूरी बढ़ती है और सुनाई देने वाली आवृत्ति कम होती है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Sthir maadhyam mein niyat aavritti ki dhwani utpann karne vaala srot, dhwani ki chaal se kam chaal par sthir prekshak ki or aata hai aur phir door jaata hai. Prekshak ko sunaai dene vaali aavritti kaise aur kyon badalti hai?",
+        "reference": "Paas aane par tarangaagron ke beech doori ghatati hai, isliye sunaai dene vaali aavritti utsarjit aavritti se adhik hoti hai. Door jaane par doori badhti hai aur sunaai dene vaali aavritti kam hoti hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Stationary medium mein constant frequency emit karne waala sound source, sound speed se kam speed par stationary observer ki taraf aata hai aur phir door jaata hai. Observed frequency kaise aur kyon badalti hai?",
+        "reference": "Approach karne par wavefront spacing kam hoti hai, isliye observed frequency emitted frequency se zyada hai. Door jaane par spacing badhti hai, isliye observed frequency kam hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT089",
+    "task": "factual",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "In a public-key digital signature system, which key is used for signing and which for verification? Explain how a signature supports authenticity and integrity, but not confidentiality.",
+        "reference": "The signer uses the private key; verification uses the corresponding trusted public key. A valid signature helps confirm the origin and detect altered signed data. Signing alone does not make the message secret.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "ప్రజా కీ ఆధారిత డిజిటల్ సంతకం వ్యవస్థలో సంతకం చేయడానికి ఏ కీ, ధృవీకరించడానికి ఏ కీ ఉపయోగిస్తారు? సంతకం ప్రామాణికతను, సమగ్రతను ఎలా నిర్ధారించడంలో సహాయపడుతుందో, గోప్యతను ఎందుకు ఇవ్వదో వివరించండి.",
+        "reference": "సంతకం చేసే వ్యక్తి ప్రైవేట్ కీని ఉపయోగిస్తారు. సంబంధిత విశ్వసనీయ ప్రజా కీతో ధృవీకరిస్తారు. చెల్లుబాటు అయ్యే సంతకం మూలాన్ని నిర్ధారించడానికి, సంతకం చేసిన సమాచారంలో మార్పులను గుర్తించడానికి సహాయపడుతుంది. సంతకం ఒక్కటే సందేశాన్ని రహస్యంగా ఉంచదు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Prajaa key aadhaaritha digital santhakam vyavasthalo santhakam cheyadaaniki ye key, dhruveekarinchadaaniki ye key upayogisthaaru? Santhakam praamaanikathanu, samagrathanu elaa nirdhaarinchadamlo sahaayapaduthundo, gopyathanu enduku ivvado vivarinchandi.",
+        "reference": "Santhakam chese vyakthi private key ni upayogisthaaru. Sambandhitha viswasaneeya prajaa key tho dhruveekaristhaaru. Chellubaatu ayye santhakam moolaanni nirdhaarinchadaaniki, santhakam chesina samaachaaramlo maarpulanu gurthinchadaaniki sahaayapaduthundi. Santhakam okkate sandesaanni rahasyangaa unchadu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Public-key digital signature system lo signing ki ye key, verification ki ye key use chesthaaru? Signature authenticity and integrity ki elaa help chesthundo, confidentiality enduku ivvado explain cheyandi.",
+        "reference": "Signer private key use chesthaaru; verify cheyadaaniki corresponding trusted public key use chesthaaru. Valid signature origin confirm cheyadaaniki, signed data changes detect cheyadaaniki help chesthundi. Signing okkate message ni secret gaa unchadu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "பொது விசை அடிப்படையிலான மின்னணுக் கையொப்ப முறையில் கையொப்பமிட எந்த விசையும், சரிபார்க்க எந்த விசையும் பயன்படுகின்றன? கையொப்பம் நம்பகத்தன்மைக்கும் தரவு முழுமைக்கும் எவ்வாறு உதவுகிறது, ஏன் ரகசியத்தன்மையை வழங்காது என்பதை விளக்குங்கள்.",
+        "reference": "கையொப்பமிடுபவர் தனிப்பட்ட விசையைப் பயன்படுத்துகிறார்; அதனுடன் தொடர்புடைய நம்பத்தகுந்த பொது விசையால் சரிபார்க்கப்படுகிறது. செல்லுபடியாகும் கையொப்பம் தரவின் மூலத்தை உறுதிப்படுத்தவும் கையொப்பமிட்ட தரவு மாற்றப்பட்டதைக் கண்டறியவும் உதவுகிறது. கையொப்பம் மட்டும் செய்தியை ரகசியமாக்காது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Podhu visai adippadaiyilaana minnanu kaiyoppa muraiyil kaiyoppamida endha visaiyum, saripaarkka endha visaiyum payanpadugindrana? Kaiyoppam nambagaththanmaikkum tharavu muzhumaikkum evvaaru udhavugiradhu, yen ragasiyaththanmaiyai vazhangaadhu enbadhai vilakkungal.",
+        "reference": "Kaiyoppamidubavar thanippatta visaiyaip payanpaduththugiraar; adhanudan thodarpudaiya nambaththagundha podhu visaiyaal saripaarkkappadugiradhu. Sellupadiyaagum kaiyoppam tharavin moolaththai urudhippaduththavum kaiyoppamitta tharavu maatrappattadhaik kandariyavum udhavugiradhu. Kaiyoppam mattum seidhiyai ragasiyamaakkaadhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Public-key digital signature system la sign panna endha key, verify panna endha key use pannuvaanga? Signature authenticity um integrity um eppadi support pannum, confidentiality yen tharaadhu nu explain pannunga.",
+        "reference": "Signer private key use pannuvaar; corresponding trusted public key vechu verify pannuvaanga. Valid signature origin ah confirm pannavum signed data changes ah detect pannavum help pannum. Signing mattum message ah secret aakkaadhu.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "सार्वजनिक कुंजी वाली डिजिटल हस्ताक्षर प्रणाली में हस्ताक्षर करने और सत्यापन करने के लिए कौन-सी कुंजियाँ उपयोग होती हैं? हस्ताक्षर प्रामाणिकता और अखंडता में कैसे सहायक है, लेकिन गोपनीयता क्यों नहीं देता?",
+        "reference": "हस्ताक्षरकर्ता निजी कुंजी से हस्ताक्षर करता है; संबंधित विश्वसनीय सार्वजनिक कुंजी से सत्यापन होता है। वैध हस्ताक्षर स्रोत की पुष्टि करने और हस्ताक्षरित डेटा में बदलाव पहचानने में सहायक है। केवल हस्ताक्षर करने से संदेश गोपनीय नहीं हो जाता।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Saarvajanik kunji vaali digital hastaakshar pranaali mein hastaakshar karne aur satyaapan karne ke liye kaun-si kunjiyaan upyog hoti hain? Hastaakshar praamaanikta aur akhandata mein kaise sahaayak hai, lekin gopaneeyata kyon nahin deta?",
+        "reference": "Hastaaksharkarta niji kunji se hastaakshar karta hai; sambandhit vishwasaneeya saarvajanik kunji se satyaapan hota hai. Vaidh hastaakshar srot ki pushti karne aur hastaaksharit data mein badlaav pehchaanne mein sahaayak hai. Keval hastaakshar karne se sandesh gopaneeya nahin ho jaata.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Public-key digital signature system mein signing ke liye kaunsi key aur verification ke liye kaunsi key use hoti hai? Signature authenticity aur integrity mein kaise help karta hai, lekin confidentiality kyon nahin deta?",
+        "reference": "Signer private key use karta hai; corresponding trusted public key se verification hota hai. Valid signature origin confirm karne aur signed data mein changes detect karne mein help karta hai. Signing alone message ko secret nahin banaati.",
+        "reference_type": "short_answer"
+      }
+    }
+  }
+]

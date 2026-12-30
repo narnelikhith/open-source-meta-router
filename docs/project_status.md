@@ -10,8 +10,9 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `d150a97` (full expansion
-  plan, 664/664 Windows tests); `4e9e5f9` (Git line-ending fix); V5: `5cba148` (661/661 Windows tests); V4: `664208e`.
+- Latest owner-confirmed GitHub checkpoint: `4ad1df2` (chat expansion,
+  668/668 Windows tests); `d150a97` (full expansion plan,
+  664/664 Windows tests); `4e9e5f9` (Git line-ending fix); V5: `5cba148` (661/661 Windows tests); V4: `664208e`.
   Review infrastructure: `b49311c`; roadmap: `37b5bd2`; V3: `5446946`;
   V2: `542b4d0`. V4 and V5 were both pushed successfully.
 - Historical base candidate: `data/prompts/multilingual_expanded_v5_candidate.jsonl`.
@@ -50,11 +51,12 @@ Do not equate passing tests with completed research.
   documented in [V5 review](dataset_review_v5.md). Historical V4 coverage
   is fingerprint-bound and is not V5 annotation coverage.
 - The full allocation and 90 intent briefs are prepared. The additional
-  900 prompts were planned. The first 12-intent chat batch adds 120
-  candidate prompts; 720/1500 prompts (48% of the size target) now exist
-  across V5 and that batch. 78 more intents (780 prompts) remain.
-  See [chat expansion](chat_expansion.md). Owner-side installation and
-  new-batch independent review are pending.
+  900 prompts were planned. The chat and factual batches each add 12
+  intents and 120 candidate prompts; 840/1500 prompts (56% of the size
+  target) now exist across V5 and both batches. 66 additional intents
+  (660 prompts) remain. See [chat expansion](chat_expansion.md) and
+  [factual expansion](factual_expansion.md). Factual installation and
+  independent linguistic review remain pending.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -91,7 +93,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; first 120 new chat prompts authored; 780 prompts still pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 240 new chat/factual prompts authored; 660 prompts still pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -119,11 +121,11 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `d150a97`. Next:
+The owner-confirmed baseline is `4ad1df2`. Next:
 
-1. Install, validate and commit the first chat expansion batch. The
-   full allocation/briefs are already committed. V5 remains immutable.
-2. Author the remaining 78 intent groups in six task batches, with
+1. Install, validate and commit the factual expansion batch. The
+   full allocation/briefs and chat batch are already committed. V5 remains immutable.
+2. Author the remaining 66 intent groups in five task batches, with
    English controls, accurate references and nine Indic variants per
    intent. Preserve the committed allocation and inspect duplicate topics.
 3. Validate the 1,500-prompt candidate and assess linguistic and technical
