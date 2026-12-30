@@ -1,0 +1,656 @@
+[
+  {
+    "intent_id": "INT066",
+    "task": "chat",
+    "difficulty": "easy",
+    "topic": "Returning a borrowed item",
+    "brief": "Write a polite message to a classmate saying a borrowed calculator will be returned tomorrow and thanking them."
+  },
+  {
+    "intent_id": "INT067",
+    "task": "chat",
+    "difficulty": "easy",
+    "topic": "Practising a spoken introduction",
+    "brief": "Give a friendly three-line self-introduction template for a student attending a club meeting for the first time."
+  },
+  {
+    "intent_id": "INT068",
+    "task": "chat",
+    "difficulty": "easy",
+    "topic": "Organizing a desk",
+    "brief": "Suggest four practical ways to organize a small study desk using items already at home."
+  },
+  {
+    "intent_id": "INT069",
+    "task": "chat",
+    "difficulty": "easy",
+    "topic": "Welcoming a new neighbor",
+    "brief": "Draft a warm welcome note for a new neighbor without asking for personal information."
+  },
+  {
+    "intent_id": "INT070",
+    "task": "chat",
+    "difficulty": "medium",
+    "topic": "Requesting feedback on a presentation",
+    "brief": "Draft a respectful message to a lecturer requesting feedback on the structure and clarity of a presentation, without requesting a grade change."
+  },
+  {
+    "intent_id": "INT071",
+    "task": "chat",
+    "difficulty": "medium",
+    "topic": "Listening to an upset friend",
+    "brief": "Suggest how to respond to a friend upset about losing a friendly competition; acknowledge their feelings and give two supportive suggestions without minimizing them."
+  },
+  {
+    "intent_id": "INT072",
+    "task": "chat",
+    "difficulty": "medium",
+    "topic": "Packing for a workshop",
+    "brief": "Create a checklist for a one-day indoor technical workshop where a laptop, charger, student ID and notebook are required; separate essentials from optional items."
+  },
+  {
+    "intent_id": "INT073",
+    "task": "chat",
+    "difficulty": "medium",
+    "topic": "Planning a reading circle",
+    "brief": "Propose a 45-minute reading-club discussion for six participants with introductions, individual opinions and a closing vote; give everyone an opportunity to speak."
+  },
+  {
+    "intent_id": "INT074",
+    "task": "chat",
+    "difficulty": "hard",
+    "topic": "Shared kitchen responsibilities",
+    "brief": "Design a fair four-week kitchen-cleaning rotation for three roommates, one unavailable on Tuesdays and another on Thursdays; explain a swap rule and how to handle missed duties."
+  },
+  {
+    "intent_id": "INT075",
+    "task": "chat",
+    "difficulty": "hard",
+    "topic": "Accessible campus exhibition",
+    "brief": "Plan a two-hour student exhibition for 30 visitors, including clear signs, a quiet break area and a route suitable for wheelchair users; assign duties to four organizers."
+  },
+  {
+    "intent_id": "INT076",
+    "task": "chat",
+    "difficulty": "hard",
+    "topic": "Resolving a room booking conflict",
+    "brief": "Draft a cooperative solution for two student clubs that both need a room from 3 to 5 pm; each needs at least 45 uninterrupted minutes and a 10-minute changeover."
+  },
+  {
+    "intent_id": "INT077",
+    "task": "chat",
+    "difficulty": "hard",
+    "topic": "Volunteer onboarding",
+    "brief": "Create a concise orientation for eight first-time event volunteers with roles, a communication chain, accessibility support and a procedure for reporting problems."
+  },
+  {
+    "intent_id": "INT078",
+    "task": "factual",
+    "difficulty": "easy",
+    "topic": "Sound travelling through a vacuum",
+    "brief": "Explain whether ordinary sound can travel through a vacuum and why."
+  },
+  {
+    "intent_id": "INT079",
+    "task": "factual",
+    "difficulty": "easy",
+    "topic": "Water freezing",
+    "brief": "State the freezing temperature of pure water at standard atmospheric pressure in degrees Celsius."
+  },
+  {
+    "intent_id": "INT080",
+    "task": "factual",
+    "difficulty": "easy",
+    "topic": "Report file extensions",
+    "brief": "Identify the common filename extension for a Portable Document Format file."
+  },
+  {
+    "intent_id": "INT081",
+    "task": "factual",
+    "difficulty": "easy",
+    "topic": "Function of plant roots",
+    "brief": "Name the plant structure primarily responsible for absorbing water and minerals from soil."
+  },
+  {
+    "intent_id": "INT082",
+    "task": "factual",
+    "difficulty": "medium",
+    "topic": "Seasons and axial tilt",
+    "brief": "Explain why Earth has seasons using axial tilt and changing sunlight angle, rather than distance alone."
+  },
+  {
+    "intent_id": "INT083",
+    "task": "factual",
+    "difficulty": "medium",
+    "topic": "Evaporation and cooling",
+    "brief": "Explain why evaporation from a wet surface can cool it, using particle energy."
+  },
+  {
+    "intent_id": "INT084",
+    "task": "factual",
+    "difficulty": "medium",
+    "topic": "Batteries in series",
+    "brief": "For ideal identical batteries connected in series with matching polarity, explain how voltage changes and distinguish this from ampere-hour capacity."
+  },
+  {
+    "intent_id": "INT085",
+    "task": "factual",
+    "difficulty": "medium",
+    "topic": "Relational database primary keys",
+    "brief": "Explain what a primary key is in a relational database and the uniqueness and nullability requirements."
+  },
+  {
+    "intent_id": "INT086",
+    "task": "factual",
+    "difficulty": "hard",
+    "topic": "TCP flow and congestion control",
+    "brief": "Distinguish receiver flow control from congestion control, and explain what resource each protects."
+  },
+  {
+    "intent_id": "INT087",
+    "task": "factual",
+    "difficulty": "hard",
+    "topic": "Mitosis and meiosis",
+    "brief": "Compare the purpose, number of divisions, chromosome number of daughter cells and genetic variation in typical mitosis and meiosis."
+  },
+  {
+    "intent_id": "INT088",
+    "task": "factual",
+    "difficulty": "hard",
+    "topic": "Doppler effect",
+    "brief": "Explain how a sound source moving toward and then away from a stationary observer affects observed frequency, assuming a stationary medium."
+  },
+  {
+    "intent_id": "INT089",
+    "task": "factual",
+    "difficulty": "hard",
+    "topic": "Public-key signatures",
+    "brief": "Explain how a digital signature uses a private key for signing and a public key for verification, and distinguish authenticity/integrity from confidentiality."
+  },
+  {
+    "intent_id": "INT090",
+    "task": "summarize",
+    "difficulty": "easy",
+    "topic": "Repair cafe notice",
+    "brief": "Write an original short passage describing a weekend repair cafe, volunteer advice and the requirement that visitors bring their own broken item; request a one-sentence summary."
+  },
+  {
+    "intent_id": "INT091",
+    "task": "summarize",
+    "difficulty": "easy",
+    "topic": "Museum audio guide",
+    "brief": "Write an original passage about a museum audio guide with multiple languages and adjustable playback speed; request one sentence about its purpose and features."
+  },
+  {
+    "intent_id": "INT092",
+    "task": "summarize",
+    "difficulty": "easy",
+    "topic": "Seed exchange",
+    "brief": "Write a passage about a community seed exchange with labelled seed packets and a small limit per participant; request one sentence preserving the participation rule."
+  },
+  {
+    "intent_id": "INT093",
+    "task": "summarize",
+    "difficulty": "easy",
+    "topic": "Reusable water bottle refill stations",
+    "brief": "Write a passage about refill stations that offer drinking water and require periodic filter maintenance; request a one-sentence summary."
+  },
+  {
+    "intent_id": "INT094",
+    "task": "summarize",
+    "difficulty": "medium",
+    "topic": "School science fair process",
+    "brief": "Write a passage about registration, safety inspection and judging at a science fair; request two sentences preserving the order and required inspection."
+  },
+  {
+    "intent_id": "INT095",
+    "task": "summarize",
+    "difficulty": "medium",
+    "topic": "Bicycle share docking maintenance",
+    "brief": "Write an original passage about returning shared bicycles to available docks, reporting damaged locks and maintenance inspections; request two sentences summarizing the return procedure and maintenance safeguard."
+  },
+  {
+    "intent_id": "INT096",
+    "task": "summarize",
+    "difficulty": "medium",
+    "topic": "Digital accessibility in forms",
+    "brief": "Write a passage about clear form labels, keyboard navigation and error descriptions; request two sentences summarizing improvements and the need for user testing."
+  },
+  {
+    "intent_id": "INT097",
+    "task": "summarize",
+    "difficulty": "medium",
+    "topic": "Community compost collection",
+    "brief": "Write a passage about accepted food scraps, excluded plastics and scheduled collection; request two sentences preserving both what is accepted and excluded."
+  },
+  {
+    "intent_id": "INT098",
+    "task": "summarize",
+    "difficulty": "hard",
+    "topic": "Coastal wetland restoration",
+    "brief": "Write an original three-part passage about restoring native plants, seasonal monitoring and a possible tradeoff for nearby land use; require exactly three sentences without outside facts."
+  },
+  {
+    "intent_id": "INT099",
+    "task": "summarize",
+    "difficulty": "hard",
+    "topic": "Museum preservation tradeoffs",
+    "brief": "Write a passage about light exposure, humidity control and limited exhibition periods for fragile objects; require three sentences covering benefit, constraint and mitigation."
+  },
+  {
+    "intent_id": "INT100",
+    "task": "summarize",
+    "difficulty": "hard",
+    "topic": "Offline educational application",
+    "brief": "Write a passage on offline lessons, periodic synchronization and potential outdated content; require exactly three sentences including the proposed update safeguard."
+  },
+  {
+    "intent_id": "INT101",
+    "task": "summarize",
+    "difficulty": "hard",
+    "topic": "Water leak detection sensors",
+    "brief": "Write a passage describing sensor alerts, false alarms, installation costs and manual confirmation; require exactly three sentences with no new facts."
+  },
+  {
+    "intent_id": "INT102",
+    "task": "translate",
+    "difficulty": "easy",
+    "topic": "Collecting a parcel",
+    "brief": "Translate an original English sentence asking someone to collect a parcel from reception before 5 pm.",
+    "source_language": "en",
+    "target_language": "hi"
+  },
+  {
+    "intent_id": "INT103",
+    "task": "translate",
+    "difficulty": "easy",
+    "topic": "Returning a notebook",
+    "brief": "Translate an original Telugu sentence asking a friend to return a notebook on Monday.",
+    "source_language": "te",
+    "target_language": "en"
+  },
+  {
+    "intent_id": "INT104",
+    "task": "translate",
+    "difficulty": "easy",
+    "topic": "Door sign at a workshop",
+    "brief": "Translate an original Tamil sentence instructing visitors to enter through the side door.",
+    "source_language": "ta",
+    "target_language": "hi"
+  },
+  {
+    "intent_id": "INT105",
+    "task": "translate",
+    "difficulty": "easy",
+    "topic": "Meeting at a bus stop",
+    "brief": "Translate an original Hindi sentence giving a bus stop meeting time and asking for a message if delayed.",
+    "source_language": "hi",
+    "target_language": "ta"
+  },
+  {
+    "intent_id": "INT106",
+    "task": "translate",
+    "difficulty": "medium",
+    "topic": "Equipment loan instructions",
+    "brief": "Translate an original English notice stating which equipment can be borrowed, its return date and responsibility for damage.",
+    "source_language": "en",
+    "target_language": "te"
+  },
+  {
+    "intent_id": "INT107",
+    "task": "translate",
+    "difficulty": "medium",
+    "topic": "Changing a delivery address",
+    "brief": "Translate an original Telugu message about changing a delivery address before dispatch and obtaining confirmation.",
+    "source_language": "te",
+    "target_language": "hi"
+  },
+  {
+    "intent_id": "INT108",
+    "task": "translate",
+    "difficulty": "medium",
+    "topic": "Community hall booking",
+    "brief": "Translate an original Tamil notice about reserving a hall, the refundable deposit and the cancellation deadline.",
+    "source_language": "ta",
+    "target_language": "en"
+  },
+  {
+    "intent_id": "INT109",
+    "task": "translate",
+    "difficulty": "medium",
+    "topic": "Museum entry rule",
+    "brief": "Translate an original Hindi notice about ticket validity, a prohibition on flash photography and the group entry rule.",
+    "source_language": "hi",
+    "target_language": "te"
+  },
+  {
+    "intent_id": "INT110",
+    "task": "translate",
+    "difficulty": "hard",
+    "topic": "Warranty exceptions",
+    "brief": "Translate an original English passage distinguishing covered manufacturing defects from accidental damage and describing the evidence needed for a claim.",
+    "source_language": "en",
+    "target_language": "ta"
+  },
+  {
+    "intent_id": "INT111",
+    "task": "translate",
+    "difficulty": "hard",
+    "topic": "Internship certificate conditions",
+    "brief": "Translate an original Telugu passage describing hours of attendance, supervisor approval and the conditions for issuing an internship certificate.",
+    "source_language": "te",
+    "target_language": "ta"
+  },
+  {
+    "intent_id": "INT112",
+    "task": "translate",
+    "difficulty": "hard",
+    "topic": "Temporary water supply interruption",
+    "brief": "Translate an original Tamil passage explaining planned maintenance, possible schedule changes and instructions for reporting service restoration problems.",
+    "source_language": "ta",
+    "target_language": "te"
+  },
+  {
+    "intent_id": "INT113",
+    "task": "translate",
+    "difficulty": "hard",
+    "topic": "Workshop reimbursement policy",
+    "brief": "Translate an original Hindi passage stating eligible expenses, required receipts, a maximum reimbursement and an exception requiring prior approval.",
+    "source_language": "hi",
+    "target_language": "en"
+  },
+  {
+    "intent_id": "INT114",
+    "task": "reasoning",
+    "difficulty": "easy",
+    "topic": "Identifying a weekday",
+    "brief": "Use an explicitly stated starting weekday and an offset to identify a future weekday; explain the seven-day cycle."
+  },
+  {
+    "intent_id": "INT115",
+    "task": "reasoning",
+    "difficulty": "easy",
+    "topic": "Choosing a valid container",
+    "brief": "Given three containers with stated capacities and a required volume, identify which can hold it with at least a stated amount of space left."
+  },
+  {
+    "intent_id": "INT116",
+    "task": "reasoning",
+    "difficulty": "easy",
+    "topic": "Detecting a contradiction",
+    "brief": "Give two short statements about whether a particular light is on at the same time; identify whether they can both be true."
+  },
+  {
+    "intent_id": "INT117",
+    "task": "reasoning",
+    "difficulty": "easy",
+    "topic": "Remaining stock",
+    "brief": "Given a starting number of supplies and two changes, explain whether a stated minimum stock requirement is met."
+  },
+  {
+    "intent_id": "INT118",
+    "task": "reasoning",
+    "difficulty": "medium",
+    "topic": "Checking a schedule overlap",
+    "brief": "Given three meetings with explicit half-open time intervals, identify which meetings overlap a proposed appointment and justify using the endpoints."
+  },
+  {
+    "intent_id": "INT119",
+    "task": "reasoning",
+    "difficulty": "medium",
+    "topic": "Reading a simple result table",
+    "brief": "Given a table of three teams and wins, losses and draws, select the team with most points using a stated point system and explain a tie rule."
+  },
+  {
+    "intent_id": "INT120",
+    "task": "reasoning",
+    "difficulty": "medium",
+    "topic": "Classifying stated evidence",
+    "brief": "Given observations about three plants and two candidate explanations with necessary observations, identify which observation rules out one explanation without asserting a cause."
+  },
+  {
+    "intent_id": "INT121",
+    "task": "reasoning",
+    "difficulty": "medium",
+    "topic": "Selecting a valid subset",
+    "brief": "Given four equipment items with weights and capabilities, find the only two-item subset meeting a weight limit and two required capabilities; enumerate admissible pairs."
+  },
+  {
+    "intent_id": "INT122",
+    "task": "reasoning",
+    "difficulty": "hard",
+    "topic": "Comparing routes with a transfer penalty",
+    "brief": "Give a small directed weighted route network and a fixed penalty for each transfer; identify the minimum adjusted cost path with a unique answer and explain alternatives."
+  },
+  {
+    "intent_id": "INT123",
+    "task": "reasoning",
+    "difficulty": "hard",
+    "topic": "Diagnosing a inconsistent count",
+    "brief": "Give a small survey with totals for two overlapping groups and their union; identify which reported count is inconsistent and explain inclusion-exclusion."
+  },
+  {
+    "intent_id": "INT124",
+    "task": "reasoning",
+    "difficulty": "hard",
+    "topic": "Finding a feasible allocation",
+    "brief": "Assign integer quantities of two resources to three stations using supply limits and minimum requirements; ask whether a proposed allocation is feasible and, if not, provide one that is."
+  },
+  {
+    "intent_id": "INT125",
+    "task": "reasoning",
+    "difficulty": "hard",
+    "topic": "Testing a counterexample",
+    "brief": "State a universal claim about positive integers involving divisibility; find a concrete counterexample and explain why it disproves the claim."
+  },
+  {
+    "intent_id": "INT126",
+    "task": "math",
+    "difficulty": "easy",
+    "topic": "Fraction subtraction",
+    "brief": "Calculate 7/12 minus 1/8 and return the simplified fraction."
+  },
+  {
+    "intent_id": "INT127",
+    "task": "math",
+    "difficulty": "easy",
+    "topic": "Converting volume units",
+    "brief": "Convert 2.75 litres to millilitres, using 1000 millilitres per litre."
+  },
+  {
+    "intent_id": "INT128",
+    "task": "math",
+    "difficulty": "easy",
+    "topic": "Mean of observations",
+    "brief": "Compute the arithmetic mean of 12, 18, 21, 29 and 35."
+  },
+  {
+    "intent_id": "INT129",
+    "task": "math",
+    "difficulty": "easy",
+    "topic": "Perimeter of a square",
+    "brief": "Find the perimeter in centimetres of a square with side length 13.5 centimetres."
+  },
+  {
+    "intent_id": "INT130",
+    "task": "math",
+    "difficulty": "easy",
+    "topic": "Evaluating a power",
+    "brief": "Evaluate 2 to the sixth power divided by 2 squared."
+  },
+  {
+    "intent_id": "INT131",
+    "task": "math",
+    "difficulty": "medium",
+    "topic": "Synchronizing periodic events",
+    "brief": "Two bells ring together now and repeat every 18 and 24 minutes; find when they next ring together."
+  },
+  {
+    "intent_id": "INT132",
+    "task": "math",
+    "difficulty": "medium",
+    "topic": "Area of an annulus",
+    "brief": "Find an annulus area with outer radius 7 cm and inner radius 3 cm; give the exact result in terms of pi."
+  },
+  {
+    "intent_id": "INT133",
+    "task": "math",
+    "difficulty": "medium",
+    "topic": "Counting distinct arrangements",
+    "brief": "Count arrangements of the letters in BALLOON, treating identical letters as indistinguishable."
+  },
+  {
+    "intent_id": "INT134",
+    "task": "math",
+    "difficulty": "medium",
+    "topic": "Constant work rates",
+    "brief": "One pump fills a tank in 6 hours and another in 4 hours from empty; both operate at constant rates with no outflow. Find their combined filling time."
+  },
+  {
+    "intent_id": "INT135",
+    "task": "math",
+    "difficulty": "medium",
+    "topic": "Median after addition",
+    "brief": "Find the median after adding 17 to the data set 3, 8, 10, 12, 25, 30."
+  },
+  {
+    "intent_id": "INT136",
+    "task": "math",
+    "difficulty": "hard",
+    "topic": "Probability without replacement",
+    "brief": "A bag contains 5 green and 7 yellow counters. Three are selected uniformly without replacement. Find the probability of exactly two green counters."
+  },
+  {
+    "intent_id": "INT137",
+    "task": "math",
+    "difficulty": "hard",
+    "topic": "Remainder of a large power",
+    "brief": "Find the remainder of 7 to the power of 202 divided by 13."
+  },
+  {
+    "intent_id": "INT138",
+    "task": "math",
+    "difficulty": "hard",
+    "topic": "Expected value of a game score",
+    "brief": "A fair six-sided die awards 4 points on 1 or 2, 1 point on 3 or 4, and minus 2 points on 5 or 6. Find the expected score."
+  },
+  {
+    "intent_id": "INT139",
+    "task": "math",
+    "difficulty": "hard",
+    "topic": "Coordinate geometry triangle",
+    "brief": "Find the exact area of a triangle with vertices (1,2), (5,3), and (2,7)."
+  },
+  {
+    "intent_id": "INT140",
+    "task": "math",
+    "difficulty": "hard",
+    "topic": "Geometric series total",
+    "brief": "Find the exact sum of the first eight terms of a geometric progression with first term 3 and ratio 2."
+  },
+  {
+    "intent_id": "INT141",
+    "task": "coding",
+    "difficulty": "easy",
+    "topic": "Counting vowels",
+    "brief": "Specify count_vowels(s) in Python 3: count ASCII vowels a,e,i,o,u in either case, including repeats, excluding y; return 0 for empty input."
+  },
+  {
+    "intent_id": "INT142",
+    "task": "coding",
+    "difficulty": "easy",
+    "topic": "Celsius conversion",
+    "brief": "Specify celsius_to_fahrenheit(c) in Python 3: accept a real number and return 9*c/5+32, without rounding."
+  },
+  {
+    "intent_id": "INT143",
+    "task": "coding",
+    "difficulty": "easy",
+    "topic": "Sum of decimal digits",
+    "brief": "Specify sum_digits(n): given a signed integer, return the sum of the decimal digits of its absolute value; sum_digits(0) returns 0."
+  },
+  {
+    "intent_id": "INT144",
+    "task": "coding",
+    "difficulty": "easy",
+    "topic": "Counting nonempty words",
+    "brief": "Specify word_count(s): count whitespace-separated nonempty words using Python whitespace semantics; empty or whitespace-only string returns 0."
+  },
+  {
+    "intent_id": "INT145",
+    "task": "coding",
+    "difficulty": "easy",
+    "topic": "Matrix diagonal sum",
+    "brief": "Specify diagonal_sum(matrix): given a square list of lists of integers, return the main diagonal sum; 0x0 matrix returns 0."
+  },
+  {
+    "intent_id": "INT146",
+    "task": "coding",
+    "difficulty": "medium",
+    "topic": "Rotating a sequence",
+    "brief": "Specify rotate_right(nums,k): return a new list cyclically shifted right by a nonnegative integer k; handle empty lists and k larger than the length."
+  },
+  {
+    "intent_id": "INT147",
+    "task": "coding",
+    "difficulty": "medium",
+    "topic": "Run-length encoding",
+    "brief": "Specify encode_runs(s): return a list of (character,count) tuples for consecutive runs, preserving spaces and case; empty string returns an empty list."
+  },
+  {
+    "intent_id": "INT148",
+    "task": "coding",
+    "difficulty": "medium",
+    "topic": "Transposing a matrix",
+    "brief": "Specify transpose(matrix): transpose a nonempty rectangular integer matrix with at least one column, without mutating input; return lists."
+  },
+  {
+    "intent_id": "INT149",
+    "task": "coding",
+    "difficulty": "medium",
+    "topic": "Integer greatest common divisor",
+    "brief": "Specify gcd(a,b): use Euclid’s algorithm on signed integers, return a nonnegative gcd, and define gcd(0,0)=0."
+  },
+  {
+    "intent_id": "INT150",
+    "task": "coding",
+    "difficulty": "medium",
+    "topic": "First unique character index",
+    "brief": "Specify first_unique_index(s): return the zero-based index of first character occurring exactly once, otherwise -1; case-sensitive, count spaces, O(n) time."
+  },
+  {
+    "intent_id": "INT151",
+    "task": "coding",
+    "difficulty": "hard",
+    "topic": "Shortest path in an unweighted graph",
+    "brief": "Specify shortest_distance(graph,start,goal): graph is an adjacency dictionary of all vertices, directed edges, unweighted; BFS returns edge count or -1 if unreachable; start equals goal gives 0."
+  },
+  {
+    "intent_id": "INT152",
+    "task": "coding",
+    "difficulty": "hard",
+    "topic": "Counting ways to climb stairs",
+    "brief": "Specify count_ways(n): nonnegative integer n, count ordered sequences of 1- or 2-step moves summing to n; n=0 returns 1; require O(n) time and O(1) auxiliary storage."
+  },
+  {
+    "intent_id": "INT153",
+    "task": "coding",
+    "difficulty": "hard",
+    "topic": "Topological ordering",
+    "brief": "Specify topo_order(n,edges): vertices 0..n-1, unique directed edges prerequisite to dependent; return any valid topological list or [] if a cycle exists; deterministic tests check validity, and n=0 gives []."
+  },
+  {
+    "intent_id": "INT154",
+    "task": "coding",
+    "difficulty": "hard",
+    "topic": "Maximum contiguous sum",
+    "brief": "Specify max_subarray_sum(nums): nonempty list of signed integers; find maximum sum of a nonempty contiguous slice in O(n) time, including all-negative inputs."
+  },
+  {
+    "intent_id": "INT155",
+    "task": "coding",
+    "difficulty": "hard",
+    "topic": "Minimum edit distance",
+    "brief": "Specify edit_distance(a,b): case-sensitive strings; return minimum number of single-character insertions, deletions and substitutions, each cost 1; dynamic programming, including empty strings."
+  }
+]

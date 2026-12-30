@@ -1,6 +1,6 @@
 # Project status and next actions
 
-**As of 29 December 2026 (IST).** This ledger supplements
+**As of 30 December 2026 (IST).** This ledger supplements
 [project_roadmap.md](project_roadmap.md). Update it after each checkpoint,
 including the exact latest commit hash and supporting terminal results.
 Do not equate passing tests with completed research.
@@ -10,12 +10,13 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `b49311c` (review
-  infrastructure; 620/620 Windows tests). Roadmap: `37b5bd2`; V3:
-  `5446946`; V2: `542b4d0`. The V4 working snapshot is ready for the
-  owner's local application and verification, not yet confirmed on main.
-- Current proposed candidate: `data/prompts/multilingual_expanded_v4_candidate.jsonl`.
-  SHA-256:
+- Latest owner-confirmed GitHub checkpoint: `4e9e5f9` (Git line-ending
+  fix); V5: `5cba148` (661/661 Windows tests); V4: `664208e`.
+  Review infrastructure: `b49311c`; roadmap: `37b5bd2`; V3: `5446946`;
+  V2: `542b4d0`. V4 and V5 were both pushed successfully.
+- Current candidate: `data/prompts/multilingual_expanded_v5_candidate.jsonl`.
+  SHA-256: `ea9a8160c3948656a25c3ae2bb42359faadf4fbb2af183ab02ba04fe4a89737e`.
+  V4 remains unchanged, SHA-256:
   `0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb`.
   V3 remains unchanged, SHA-256:
   `e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb`.
@@ -32,7 +33,7 @@ Do not equate passing tests with completed research.
   common Tamil reference, 23 additional consistency corrections. Zero
   independent human verification; machine provenance and unreviewed
   status on all 600 V4 records.
-- V4 working verification: 600 valid records; byte-identical regeneration,
+- V4 verification: 600 valid records; byte-identical regeneration,
   zero intent overlaps/exact/normalized/near duplicates in 83,700
   cross-split comparisons, 658/658 tests (38 new). V3 preserved, and
   all 205 private source annotations verified with the read-only
@@ -41,7 +42,15 @@ Do not equate passing tests with completed research.
 - Owner-confirmed GitHub review infrastructure includes row-bound
   annotations, strict decisions, deduplication/supersession, reviewer-type
   labels and private output protection. Actual owner Windows result
-  was 620/620 tests at `b49311c`. V4 Windows test/push pending.
+  was 620/620 tests at `b49311c`. V4 Windows result: 658/658.
+- The owner reported 600/600 V4 AI-assisted review coverage, 0% human
+  coverage and zero contested prompts. V5 applied two Romanized Telugu
+  text fixes and deferred two proposed reference changes. Its 661 tests
+  passed on Windows. A targeted AI-assisted recheck of both edits is
+  documented in [V5 review](dataset_review_v5.md). Historical V4 coverage
+  is fingerprint-bound and is not V5 annotation coverage.
+- The full allocation and 90 intent briefs are prepared. The additional
+  900 prompts are pending authoring and validation.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -77,8 +86,8 @@ pending = not established. This is not an overall completion percentage.
 | Item | State | Evidence / outstanding gate |
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
-| DS06 V4 correction artifact | Verified in working snapshot; candidate linguistic | 62 records, 658 tests, local application and independent V4 review pending |
-| DS06 native review / 1,500-prompt full benchmark | Pending | Solo owner review where fluent; 90 additional intents; preserve assignments |
+| Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared, 900 prompts still pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -106,21 +115,16 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `b49311c`. Next:
+The owner-confirmed baseline is `4e9e5f9`. Next:
 
-1. Apply the V4 patch in PyCharm, verify the original private 205
-   annotations using the read-only manifest verifier, and run the V4
-   validator, audit and full test suite. See [V4 review](dataset_v4_review.md)
-   for exact commands; expected count 658. Stage only the explicit public
-   V4 files. Record the actual Windows result and new commit hash.
-2. Preserve private annotation history. If the solo owner can independently
-   verify a language, use a fresh V4-bound review and a distinct human
-   reviewer ID for genuinely independent decisions; otherwise disclose
-   the gap. Do not turn AI-assisted review into human coverage.
-3. DS06 dataset expansion (High): add 90 intents (900 prompts), with
-   42/9/39 new train/validation/test intents respectively; preserve the
-   existing assignments. Review, validate and audit before a distinct
-   final freeze or explicitly scoped candidate evaluation.
+1. Verify and commit the full allocation and intent briefs. The existing
+   V5 dataset is immutable. See [expansion plan](dataset_expansion_plan.md).
+2. Author 90 additional intent groups in task batches, with English
+   controls, accurate references and nine Indic variants per intent.
+   Preserve the committed allocation and inspect duplicate topics.
+3. Validate the 1,500-prompt candidate and assess linguistic and technical
+   quality. Collect independent review where possible and state any
+   limitation. Keep historical review evidence versioned.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
    and cost approval; then full sweep and sample verification. Routine

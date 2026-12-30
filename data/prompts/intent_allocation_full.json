@@ -1,0 +1,752 @@
+[
+  {
+    "intent_id": "INT006",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT007",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT008",
+    "task": "chat",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT009",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT010",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT011",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT012",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT013",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT014",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT015",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT016",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT017",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT018",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT019",
+    "task": "factual",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT020",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT021",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT022",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT023",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT024",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT025",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT026",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT027",
+    "task": "summarize",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT028",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT029",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT030",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT031",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT032",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT033",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT034",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT035",
+    "task": "translate",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT036",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT037",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT038",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT039",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT040",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT041",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT042",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT043",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT044",
+    "task": "reasoning",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT045",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT046",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT047",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT048",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT049",
+    "task": "math",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT050",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT051",
+    "task": "math",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT052",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT053",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT054",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT055",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT056",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT057",
+    "task": "coding",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT058",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT059",
+    "task": "coding",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT060",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT061",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT062",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT063",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT064",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT065",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT066",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT067",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT068",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT069",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT070",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT071",
+    "task": "chat",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT072",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT073",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT074",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT075",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT076",
+    "task": "chat",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT077",
+    "task": "chat",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT078",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT079",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT080",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT081",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT082",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT083",
+    "task": "factual",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT084",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT085",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT086",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT087",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT088",
+    "task": "factual",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT089",
+    "task": "factual",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT090",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT091",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT092",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT093",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT094",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT095",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT096",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT097",
+    "task": "summarize",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT098",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT099",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT100",
+    "task": "summarize",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT101",
+    "task": "summarize",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT102",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT103",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT104",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT105",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT106",
+    "task": "translate",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT107",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT108",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT109",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT110",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT111",
+    "task": "translate",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT112",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT113",
+    "task": "translate",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT114",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT115",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT116",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT117",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT118",
+    "task": "reasoning",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT119",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT120",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT121",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT122",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT123",
+    "task": "reasoning",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT124",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT125",
+    "task": "reasoning",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT126",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT127",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT128",
+    "task": "math",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT129",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT130",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT131",
+    "task": "math",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT132",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT133",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT134",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT135",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT136",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT137",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT138",
+    "task": "math",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT139",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT140",
+    "task": "math",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT141",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT142",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT143",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT144",
+    "task": "coding",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT145",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT146",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT147",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT148",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT149",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT150",
+    "task": "coding",
+    "split": "val"
+  },
+  {
+    "intent_id": "INT151",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT152",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT153",
+    "task": "coding",
+    "split": "test"
+  },
+  {
+    "intent_id": "INT154",
+    "task": "coding",
+    "split": "train"
+  },
+  {
+    "intent_id": "INT155",
+    "task": "coding",
+    "split": "train"
+  }
+]

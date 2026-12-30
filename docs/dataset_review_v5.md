@@ -29,3 +29,27 @@ original intent allocation. Its 600 records have the same IDs, matrix,
 splits, references and other metadata as V4. The automated lexical
 cross-split audit reports zero findings at threshold 0.90; that check
 cannot rule out semantic paraphrase leakage or establish language quality.
+
+## Owner checkpoint and correction recheck
+
+The owner reported 661 passing tests on Windows after fixing Git line
+endings and pushed V5 at `5cba148` and the compatibility fix at
+`4e9e5f9` (30 December 2026, IST).
+
+An AI-assisted comparison of the eight Telugu and English records for
+INT022 and INT024 against the owner's V5 terminal output confirmed
+the corrected Romanized forms. `pempondisthaayi` matches
+`పెంపొందిస్తాయి` in INT022. The library passage retains free books
+and educational resources, quiet study spaces and reading habits.
+`pempondisthundi` matches `పెంపొందిస్తుంది` in INT024. The sleep
+passage keeps recovery, memory, concentration and regular sleep timing.
+Both prompts preserve the one-sentence requirement and references.
+The latter Telugu wording expresses the idea of improving memory and
+concentration, a slightly stronger phrasing than the English "supports";
+this was already present in the native text and is not a consequence
+of the spelling fix. Neither change warrants another correction here.
+
+This is a targeted recheck of two changed prompts with their sibling
+forms. It is AI-assisted and does not establish independent human
+verification or migrate the historical V4 annotation batch to V5.
+The two deferred INT025 proposals remain recorded in the V5 ledger.

@@ -1,0 +1,35 @@
+{
+  "dataset_name": "multilingual_full_candidate",
+  "target_intents": 150,
+  "target_prompts": 1500,
+  "variants_per_intent": 10,
+  "first_intent_number": 6,
+  "seed": 42,
+  "task_intents": {
+    "chat": 20,
+    "factual": 20,
+    "summarize": 20,
+    "translate": 20,
+    "reasoning": 20,
+    "math": 25,
+    "coding": 25
+  },
+  "split_intents": {
+    "train": 84,
+    "val": 18,
+    "test": 48
+  },
+  "languages": [
+    "en",
+    "te",
+    "ta",
+    "hi"
+  ],
+  "indic_forms": [
+    "native",
+    "romanized",
+    "codemixed"
+  ],
+  "default_provenance": "machine",
+  "default_review_status": "unreviewed"
+}
