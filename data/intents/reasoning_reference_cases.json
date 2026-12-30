@@ -1,0 +1,661 @@
+{
+  "INT114": {
+    "kind": "weekday",
+    "facts": {
+      "start": "Wednesday",
+      "offset": 23,
+      "cycle": 7,
+      "today_index": 0
+    },
+    "expected": {
+      "weekday": "Friday",
+      "weeks": 3,
+      "remaining_days": 2
+    },
+    "prompt_block": "",
+    "reference_block": "23 = 3 × 7 + 2",
+    "prompt_numbers": [
+      "23",
+      "0",
+      "7"
+    ],
+    "reference_numbers": [
+      "3",
+      "2",
+      "23",
+      "3",
+      "7",
+      "2"
+    ]
+  },
+  "INT115": {
+    "kind": "container",
+    "facts": {
+      "capacities": {
+        "A": 14,
+        "B": 18,
+        "C": 19
+      },
+      "volume": 15,
+      "free_min": 4
+    },
+    "expected": {
+      "valid": [
+        "C"
+      ],
+      "remaining": {
+        "A": -1,
+        "B": 3,
+        "C": 4
+      }
+    },
+    "prompt_block": "A: 14\nB: 18\nC: 19",
+    "reference_block": "A: 14 < 15\nB: 18 − 15 = 3 < 4\nC: 19 − 15 = 4",
+    "prompt_numbers": [
+      "3",
+      "15",
+      "4",
+      "14",
+      "18",
+      "19"
+    ],
+    "reference_numbers": [
+      "14",
+      "15",
+      "18",
+      "15",
+      "3",
+      "4",
+      "19",
+      "15",
+      "4"
+    ]
+  },
+  "INT116": {
+    "kind": "contradiction",
+    "facts": {
+      "states": [
+        "on",
+        "off"
+      ],
+      "statement_A": "on",
+      "statement_B": "off",
+      "time": "14:30"
+    },
+    "expected": {
+      "jointly_true": false
+    },
+    "prompt_block": "",
+    "reference_block": "",
+    "prompt_numbers": [
+      "14",
+      "30",
+      "14",
+      "30"
+    ],
+    "reference_numbers": []
+  },
+  "INT117": {
+    "kind": "stock",
+    "facts": {
+      "start": 42,
+      "issued": 17,
+      "received": 8,
+      "minimum": 35
+    },
+    "expected": {
+      "final": 33,
+      "met": false,
+      "shortfall": 2
+    },
+    "prompt_block": "",
+    "reference_block": "42 − 17 + 8 = 33\n35 − 33 = 2",
+    "prompt_numbers": [
+      "42",
+      "17",
+      "8",
+      "35"
+    ],
+    "reference_numbers": [
+      "33",
+      "2",
+      "42",
+      "17",
+      "8",
+      "33",
+      "35",
+      "33",
+      "2"
+    ]
+  },
+  "INT118": {
+    "kind": "intervals",
+    "facts": {
+      "meetings": {
+        "A": [
+          "09:00",
+          "10:00"
+        ],
+        "B": [
+          "09:45",
+          "10:45"
+        ],
+        "C": [
+          "11:00",
+          "12:00"
+        ]
+      },
+      "appointment": [
+        "10:00",
+        "11:00"
+      ]
+    },
+    "expected": {
+      "overlaps": {
+        "B": [
+          "10:00",
+          "10:45"
+        ]
+      },
+      "duration_minutes": {
+        "A": 0,
+        "B": 45,
+        "C": 0
+      }
+    },
+    "prompt_block": "A: [09:00, 10:00)\nB: [09:45, 10:45)\nC: [11:00, 12:00)\nP: [10:00, 11:00)",
+    "reference_block": "",
+    "prompt_numbers": [
+      "09",
+      "00",
+      "10",
+      "00",
+      "09",
+      "45",
+      "10",
+      "45",
+      "11",
+      "00",
+      "12",
+      "00",
+      "10",
+      "00",
+      "11",
+      "00"
+    ],
+    "reference_numbers": [
+      "10",
+      "00",
+      "10",
+      "45"
+    ]
+  },
+  "INT119": {
+    "kind": "points",
+    "facts": {
+      "teams": {
+        "A": [
+          3,
+          2,
+          1
+        ],
+        "B": [
+          2,
+          0,
+          4
+        ],
+        "C": [
+          2,
+          2,
+          2
+        ]
+      },
+      "points": [
+        3,
+        0,
+        1
+      ]
+    },
+    "expected": {
+      "totals": {
+        "A": 10,
+        "B": 10,
+        "C": 8
+      },
+      "first": [
+        "A"
+      ]
+    },
+    "prompt_block": "A: 3, 2, 1\nB: 2, 0, 4\nC: 2, 2, 2",
+    "reference_block": "A: 3 × 3 + 2 × 0 + 1 × 1 = 10\nB: 2 × 3 + 0 × 0 + 4 × 1 = 10\nC: 2 × 3 + 2 × 0 + 2 × 1 = 8",
+    "prompt_numbers": [
+      "3",
+      "0",
+      "1",
+      "3",
+      "2",
+      "1",
+      "2",
+      "0",
+      "4",
+      "2",
+      "2",
+      "2"
+    ],
+    "reference_numbers": [
+      "3",
+      "3",
+      "2",
+      "0",
+      "1",
+      "1",
+      "10",
+      "2",
+      "3",
+      "0",
+      "0",
+      "4",
+      "1",
+      "10",
+      "2",
+      "3",
+      "2",
+      "0",
+      "2",
+      "1",
+      "8"
+    ]
+  },
+  "INT120": {
+    "kind": "necessary_conditions",
+    "facts": {
+      "plants": {
+        "A": [
+          "D",
+          "Y"
+        ],
+        "B": [
+          "W",
+          "Y"
+        ],
+        "C": [
+          "D",
+          "G"
+        ]
+      },
+      "requires": {
+        "H1": [
+          0,
+          "D"
+        ],
+        "H2": [
+          1,
+          "Y"
+        ]
+      }
+    },
+    "expected": {
+      "ruled_out": {
+        "A": [],
+        "B": [
+          "H1"
+        ],
+        "C": [
+          "H2"
+        ]
+      },
+      "cause_proven": false
+    },
+    "prompt_block": "A: D, Y\nB: W, Y\nC: D, G",
+    "reference_block": "",
+    "prompt_numbers": [
+      "1",
+      "2"
+    ],
+    "reference_numbers": [
+      "1",
+      "2"
+    ]
+  },
+  "INT121": {
+    "kind": "subset",
+    "facts": {
+      "items": {
+        "A": [
+          2,
+          [
+            "X"
+          ]
+        ],
+        "B": [
+          3,
+          [
+            "X"
+          ]
+        ],
+        "C": [
+          4,
+          [
+            "Y"
+          ]
+        ],
+        "D": [
+          5,
+          [
+            "Y"
+          ]
+        ]
+      },
+      "size": 2,
+      "limit": 6,
+      "required": [
+        "X",
+        "Y"
+      ]
+    },
+    "expected": {
+      "under_limit": [
+        "AB",
+        "AC"
+      ],
+      "valid": [
+        "AC"
+      ],
+      "weights": {
+        "AB": 5,
+        "AC": 6,
+        "AD": 7,
+        "BC": 7,
+        "BD": 8,
+        "CD": 9
+      }
+    },
+    "prompt_block": "A: 2, X\nB: 3, X\nC: 4, Y\nD: 5, Y",
+    "reference_block": "AB: 5\nAC: 6\nAD: 7\nBC: 7\nBD: 8\nCD: 9",
+    "prompt_numbers": [
+      "2",
+      "6",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "reference_numbers": [
+      "5",
+      "6",
+      "7",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "INT122": {
+    "kind": "path",
+    "facts": {
+      "edges": [
+        [
+          "S",
+          "T",
+          17
+        ],
+        [
+          "S",
+          "A",
+          6
+        ],
+        [
+          "A",
+          "T",
+          5
+        ],
+        [
+          "S",
+          "B",
+          4
+        ],
+        [
+          "B",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "T",
+          3
+        ],
+        [
+          "S",
+          "C",
+          10
+        ]
+      ],
+      "source": "S",
+      "target": "T",
+      "penalty": 4
+    },
+    "expected": {
+      "costs": {
+        "S→T": 17,
+        "S→A→T": 15,
+        "S→B→C→T": 18,
+        "S→C→T": 17
+      },
+      "best": [
+        "S→A→T"
+      ]
+    },
+    "prompt_block": "S→T: 17\nS→A: 6\nA→T: 5\nS→B: 4\nB→C: 3\nC→T: 3\nS→C: 10",
+    "reference_block": "S→T: 17\nS→A→T: 6 + 5 + 4 = 15\nS→B→C→T: 4 + 3 + 3 + 2 × 4 = 18\nS→C→T: 10 + 3 + 4 = 17",
+    "prompt_numbers": [
+      "4",
+      "17",
+      "6",
+      "5",
+      "4",
+      "3",
+      "3",
+      "10"
+    ],
+    "reference_numbers": [
+      "17",
+      "6",
+      "5",
+      "4",
+      "15",
+      "4",
+      "3",
+      "3",
+      "2",
+      "4",
+      "18",
+      "10",
+      "3",
+      "4",
+      "17"
+    ]
+  },
+  "INT123": {
+    "kind": "inclusion_exclusion",
+    "facts": {
+      "total": 50,
+      "a": 31,
+      "b": 27,
+      "both": 12,
+      "reported_union": 49
+    },
+    "expected": {
+      "union": 46,
+      "inconsistent": "reported_union",
+      "neither": 4
+    },
+    "prompt_block": "N = 50\nA = 31\nB = 27\nA∩B = 12\nA∪B = 49",
+    "reference_block": "31 + 27 − 12 = 46 ≤ 50\n49 ≠ 46",
+    "prompt_numbers": [
+      "50",
+      "31",
+      "27",
+      "12",
+      "49"
+    ],
+    "reference_numbers": [
+      "31",
+      "27",
+      "12",
+      "46",
+      "50",
+      "49",
+      "46"
+    ]
+  },
+  "INT124": {
+    "kind": "allocation",
+    "facts": {
+      "supply": [
+        12,
+        10
+      ],
+      "minima": {
+        "A": [
+          3,
+          2
+        ],
+        "B": [
+          4,
+          3
+        ],
+        "C": [
+          2,
+          4
+        ]
+      },
+      "proposal": {
+        "A": [
+          3,
+          1
+        ],
+        "B": [
+          5,
+          4
+        ],
+        "C": [
+          4,
+          6
+        ]
+      }
+    },
+    "expected": {
+      "feasible": false,
+      "violations": [
+        "A.Y.minimum",
+        "Y.supply"
+      ],
+      "proposal_totals": [
+        12,
+        11
+      ],
+      "example": {
+        "A": [
+          3,
+          2
+        ],
+        "B": [
+          4,
+          3
+        ],
+        "C": [
+          2,
+          4
+        ]
+      },
+      "example_totals": [
+        9,
+        9
+      ]
+    },
+    "prompt_block": "(12, 10)\nA: (3, 2)\nB: (4, 3)\nC: (2, 4)\nA: (3, 1)\nB: (5, 4)\nC: (4, 6)",
+    "reference_block": "X: 3 + 5 + 4 = 12 ≤ 12\nY: 1 + 4 + 6 = 11 > 10\nA: 1 < 2\n\nA: (3, 2)\nB: (4, 3)\nC: (2, 4)\nX: 3 + 4 + 2 = 9 ≤ 12\nY: 2 + 3 + 4 = 9 ≤ 10",
+    "prompt_numbers": [
+      "12",
+      "10",
+      "3",
+      "2",
+      "4",
+      "3",
+      "2",
+      "4",
+      "3",
+      "1",
+      "5",
+      "4",
+      "4",
+      "6"
+    ],
+    "reference_numbers": [
+      "3",
+      "5",
+      "4",
+      "12",
+      "12",
+      "1",
+      "4",
+      "6",
+      "11",
+      "10",
+      "1",
+      "2",
+      "3",
+      "2",
+      "4",
+      "3",
+      "2",
+      "4",
+      "3",
+      "4",
+      "2",
+      "9",
+      "12",
+      "2",
+      "3",
+      "4",
+      "9",
+      "10"
+    ]
+  },
+  "INT125": {
+    "kind": "counterexample",
+    "facts": {
+      "premise_divisors": [
+        8,
+        12
+      ],
+      "conclusion_divisor": 48
+    },
+    "expected": {
+      "smallest": 24,
+      "quotients": [
+        3,
+        2
+      ],
+      "remainder": 24
+    },
+    "prompt_block": "",
+    "reference_block": "24 = 8 × 3 = 12 × 2\n0 < 24 < 48",
+    "prompt_numbers": [
+      "8",
+      "12",
+      "48"
+    ],
+    "reference_numbers": [
+      "24",
+      "24",
+      "24",
+      "8",
+      "3",
+      "12",
+      "2",
+      "0",
+      "24",
+      "48"
+    ]
+  }
+}
