@@ -1,0 +1,686 @@
+[
+  {
+    "intent_id": "INT090",
+    "task": "summarize",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 1 sentence without adding outside information; cover repair advice and the visitor requirement: A repair cafe opens on weekends in a community hall. Volunteers give advice on mending broken household items. Each visitor must bring their own broken item.",
+        "reference": "At the weekend repair cafe, volunteers advise visitors on repairs, and each visitor must bring their own broken item.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 1 వాక్యంలో సంగ్రహించండి. ఇందులో మరమ్మతు సలహాలు, సందర్శకులు పాటించాల్సిన నియమం చేర్చండి: వారాంతాల్లో సామూహిక భవనంలో ఒక మరమ్మతు కేంద్రం తెరుస్తారు. పాడైన గృహోపకరణాలను బాగుచేయడానికి స్వచ్ఛంద సేవకులు సలహాలు ఇస్తారు. ప్రతి సందర్శకుడు తనకు చెందిన పాడైన వస్తువును తీసుకురావాలి.",
+        "reference": "వారాంతపు మరమ్మతు కేంద్రంలో స్వచ్ఛంద సేవకులు మరమ్మతు సలహాలు ఇస్తారు; ప్రతి సందర్శకుడు తన పాడైన వస్తువును తీసుకురావాలి.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 1 vaakyamlo sangrahinchandi. Indulo Marammatthu salahaalu, sandarsakulu paatinchaalsina niyamam cherchandi: Vaaraanthaallo saamoohika bhavanamlo oka marammatthu kendram therusthaaru. Paadaina gruhopakaranaalanu baagucheyadaaniki swachchanda sevakulu salahaalu isthaaru. Prathi sandarsakudu thanaku chendina paadaina vasthuvunu teesukuraavaali.",
+        "reference": "Vaaraanthapu marammatthu kendramlo swachchanda sevakulu marammatthu salahaalu isthaaru; prathi sandarsakudu thana paadaina vasthuvunu teesukuraavaali.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 1 sentence lo summarize cheyandi. Indulo repair advice, visitors paatinchaalsina rule include cheyandi: Weekends lo community hall lo repair cafe open avuthundi. Broken household items repair cheyadaaniki volunteers advice isthaaru. Prathi visitor thanade broken item teesukuraavaali.",
+        "reference": "Weekend repair cafe lo volunteers repair advice isthaaru; prathi visitor own broken item teesukuraavaali.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 1 வாக்கியத்தில் சுருக்குங்கள். இதில் பழுதுபார்க்கும் ஆலோசனை, பார்வையாளர்களுக்கான விதி இடம்பெற வேண்டும்: வார இறுதி நாட்களில் ஒரு சமூகக் கூடத்தில் பழுதுபார்க்கும் மையம் திறக்கப்படும். சேதமடைந்த வீட்டுப் பொருட்களைச் சரிசெய்யத் தன்னார்வலர்கள் ஆலோசனை தருவார்கள். ஒவ்வொரு பார்வையாளரும் தனது சேதமடைந்த பொருளைக் கொண்டு வர வேண்டும்.",
+        "reference": "வார இறுதிப் பழுதுபார்க்கும் மையத்தில் தன்னார்வலர்கள் ஆலோசனை தருவார்கள்; ஒவ்வொரு பார்வையாளரும் தனது சேதமடைந்த பொருளைக் கொண்டு வர வேண்டும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 1 vaakkiyaththil surukkungal. Idhil Pazhudhupaarkkum aalosanai, paarvaiyaalargalukkaana vidhi idampera vendum: Vaara irudhi naatkalil oru samoogak koodaththil pazhudhupaarkkum maiyam thirakkappadum. Sedhamadaindha veettup porutkalaich sariseiyath thannaarvalargal aalosanai tharuvaargal. Ovvoru paarvaiyaalarum thanadhu sedhamadaindha porulaik kondu vara vendum.",
+        "reference": "Vaara irudhip pazhudhupaarkkum maiyaththil thannaarvalargal aalosanai tharuvaargal; ovvoru paarvaiyaalarum thanadhu sedhamadaindha porulaik kondu vara vendum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 1 sentence la summarize pannunga. Idhula repair advice, visitors follow panna vendiya rule include pannunga: Weekend la community hall la repair cafe open aagum. Broken household items ah repair panna volunteers advice tharuvaanga. Ovvoru visitor um avanga own broken item ah kondu varanum.",
+        "reference": "Weekend repair cafe la volunteers repair advice tharuvaanga; ovvoru visitor um own broken item ah kondu varanum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 1 वाक्य में सार लिखिए। इसमें मरम्मत की सलाह और आगंतुकों के लिए नियम शामिल कीजिए: सप्ताहांत में एक सामुदायिक भवन में मरम्मत केंद्र खुलता है। स्वयंसेवक खराब घरेलू सामान को ठीक करने की सलाह देते हैं। हर आगंतुक को अपना खराब सामान लाना अनिवार्य है।",
+        "reference": "सप्ताहांत के मरम्मत केंद्र में स्वयंसेवक मरम्मत की सलाह देते हैं और हर आगंतुक को अपना खराब सामान लाना होता है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 1 vaakya mein saar likhiye. Ismein Marammat ki salaah aur aagantukon ke liye niyam shaamil kijiye: Saptaahaant mein ek saamudaayik bhavan mein marammat kendra khulta hai. Swayamsevak kharaab ghareloo saamaan ko theek karne ki salaah dete hain. Har aagantuk ko apna kharaab saamaan laana anivaarya hai.",
+        "reference": "Saptaahaant ke marammat kendra mein swayamsevak marammat ki salaah dete hain aur har aagantuk ko apna kharaab saamaan laana hota hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 1 sentence mein summarize kijiye. Ismein repair advice aur visitors ka rule include kijiye: Weekend par community hall mein repair cafe khulta hai. Volunteers broken household items repair karne ki advice dete hain. Har visitor ko apna broken item laana zaroori hai.",
+        "reference": "Weekend repair cafe mein volunteers repair advice dete hain aur har visitor ko apna broken item laana hota hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT091",
+    "task": "summarize",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 1 sentence without adding outside information; cover the purpose and features of the audio guide: A museum offers an audio guide to help visitors understand its exhibits. Recordings are available in several languages. Visitors can adjust the playback speed.",
+        "reference": "The museum audio guide explains exhibits in several languages with adjustable playback speed.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 1 వాక్యంలో సంగ్రహించండి. ఇందులో శ్రవణ మార్గదర్శిని ప్రయోజనం, సదుపాయాలు చేర్చండి: ప్రదర్శనలోని వస్తువులను సందర్శకులు అర్థం చేసుకోవడానికి సంగ్రహాలయం శ్రవణ మార్గదర్శినిని అందిస్తోంది. ధ్వని రికార్డింగులు పలు భాషల్లో అందుబాటులో ఉన్నాయి. వినే వేగాన్ని సందర్శకులు మార్చుకోవచ్చు.",
+        "reference": "సంగ్రహాలయ శ్రవణ మార్గదర్శిని ప్రదర్శన వస్తువులను పలు భాషల్లో వివరిస్తుంది, వినే వేగాన్ని మార్చుకునే సదుపాయం కల్పిస్తుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 1 vaakyamlo sangrahinchandi. Indulo Sravana maargadarsini prayojanam, sadupaayaalu cherchandi: Pradarsanaloni vasthuvulanu sandarsakulu artham chesukovadaaniki sangrahaalayam sravana maargadarsinini andisthondi. Dhwani namodulu palu bhaashallo andubaatulo unnaayi. Vine vegaanni sandarsakulu maarchukovachchu.",
+        "reference": "Sangrahaalaya sravana maargadarsini pradarsana vasthuvulanu palu bhaashallo vivaristhundi, vine vegaanni maarchukune sadupaayam kalpisthundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 1 sentence lo summarize cheyandi. Indulo audio guide purpose and features include cheyandi: Museum exhibits ni visitors artham chesukovadaaniki audio guide offer chesthondi. Recordings several languages lo available unnaayi. Playback speed ni visitors adjust chesukovachchu.",
+        "reference": "Museum audio guide exhibits ni several languages lo explain chesthundi, playback speed adjust chesukovachchu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 1 வாக்கியத்தில் சுருக்குங்கள். இதில் ஒலி வழிகாட்டியின் நோக்கம், வசதிகள் இடம்பெற வேண்டும்: காட்சிப் பொருட்களைப் பார்வையாளர்கள் புரிந்துகொள்ள ஒரு அருங்காட்சியகம் ஒலி வழிகாட்டியை வழங்குகிறது. பல மொழிகளில் ஒலிப்பதிவுகள் கிடைக்கின்றன. ஒலிப்பதிவைக் கேட்கும் வேகத்தைப் பார்வையாளர்கள் மாற்றிக்கொள்ளலாம்.",
+        "reference": "அருங்காட்சியக ஒலி வழிகாட்டி பல மொழிகளில் காட்சிப் பொருட்களை விளக்குவதுடன் கேட்கும் வேகத்தை மாற்றும் வசதியையும் வழங்குகிறது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 1 vaakkiyaththil surukkungal. Idhil Oli vazhikaattiyin nokkam, vasadhigal idampera vendum: Kaatchip porutkalaip paarvaiyaalargal purindhukolla oru arungaatchiyagam oli vazhikaattiyai vazhangugiradhu. Pala mozhigalil olippadhivugal kidaikkindrana. Olippadhivaik ketkum vegaththaip paarvaiyaalargal maatrikkollalaam.",
+        "reference": "Arungaatchiyaga oli vazhikaatti pala mozhigalil kaatchip porutkalai vilakkuvadhudan ketkum vegaththai maatrum vasadhiyaiyum vazhangugiradhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 1 sentence la summarize pannunga. Idhula audio guide oda purpose um features um include pannunga: Museum exhibits ah visitors purinjukka audio guide offer pannudhu. Recordings pala languages la available ah irukku. Playback speed ah visitors adjust pannikkalaam.",
+        "reference": "Museum audio guide exhibits ah pala languages la explain pannudhu, playback speed adjust panna mudiyum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 1 वाक्य में सार लिखिए। इसमें श्रव्य मार्गदर्शिका का उद्देश्य और सुविधाएँ शामिल कीजिए: एक संग्रहालय दर्शकों को प्रदर्शित वस्तुएँ समझने में सहायता के लिए श्रव्य मार्गदर्शिका उपलब्ध कराता है। ध्वनि रिकॉर्डिंग कई भाषाओं में उपलब्ध हैं। दर्शक सुनने की गति बदल सकते हैं।",
+        "reference": "संग्रहालय की श्रव्य मार्गदर्शिका कई भाषाओं में प्रदर्शित वस्तुओं को समझाती है और सुनने की गति बदलने की सुविधा देती है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 1 vaakya mein saar likhiye. Ismein Shravya maargadarshika ka uddeshya aur suvidhaayen shaamil kijiye: Ek sangrahaalay darshakon ko pradarshit vastuen samajhne mein sahaayata ke liye shravya maargadarshika uplabdh karaata hai. Dhwani recording kai bhaashaaon mein uplabdh hain. Darshak sunne ki gati badal sakte hain.",
+        "reference": "Sangrahaalay ki shravya maargadarshika kai bhaashaaon mein pradarshit vastuon ko samjhaati hai aur sunne ki gati badalne ki suvidha deti hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 1 sentence mein summarize kijiye. Ismein audio guide ka purpose aur features include kijiye: Museum visitors ko exhibits samajhne mein help ke liye audio guide offer karta hai. Recordings kai languages mein available hain. Visitors playback speed adjust kar sakte hain.",
+        "reference": "Museum audio guide kai languages mein exhibits explain karta hai aur playback speed adjust karne ki facility deta hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT092",
+    "task": "summarize",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 1 sentence without adding outside information; cover the labelled packets and the participation limit: A neighborhood group is organizing a seed exchange. Seed packets carry labels naming the plants. Each participant may take at most 3 packets.",
+        "reference": "At the community seed exchange, packets are labelled with plant names and each participant may take at most 3 packets.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 1 వాక్యంలో సంగ్రహించండి. ఇందులో మొక్కల పేర్లు రాసిన పొట్లాలు, పాల్గొనేవారికి పరిమితి చేర్చండి: ఒక కాలనీ బృందం విత్తనాల మార్పిడి కార్యక్రమాన్ని నిర్వహిస్తోంది. విత్తనాల పొట్లాలపై మొక్కల పేర్లు రాసి ఉన్నాయి. పాల్గొనే ప్రతి వ్యక్తి గరిష్ఠంగా 3 పొట్లాలు తీసుకోవచ్చు.",
+        "reference": "సామూహిక విత్తనాల మార్పిడిలో పొట్లాలపై మొక్కల పేర్లు ఉంటాయి; ఒక్కొక్కరు గరిష్ఠంగా 3 పొట్లాలు తీసుకోవచ్చు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 1 vaakyamlo sangrahinchandi. Indulo Mokkala perlu raasina potlaalu, paalgonevaariki parimithi cherchandi: Oka colony brundam vitthanaala maarpidi kaaryakramaanni nirvahisthondi. Vitthanaala potlaalapai mokkala perlu raasi unnaayi. Paalgone prathi vyakthi garishthangaa 3 potlaalu teesukovachchu.",
+        "reference": "Saamoohika vitthanaala maarpidilo potlaalapai mokkala perlu untaayi; okkokkaru garishthangaa 3 potlaalu teesukovachchu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 1 sentence lo summarize cheyandi. Indulo labelled seed packets, participation limit include cheyandi: Oka neighborhood group seed exchange organize chesthondi. Seed packets meeda plant names labels untaayi. Prathi participant maximum 3 packets teesukovachchu.",
+        "reference": "Community seed exchange lo packets meeda plant names labels untaayi; prathi participant maximum 3 packets teesukovachchu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 1 வாக்கியத்தில் சுருக்குங்கள். இதில் தாவரப் பெயர் ஒட்டப்பட்ட பொட்டலங்கள், பங்கேற்பு வரம்பு இடம்பெற வேண்டும்: ஒரு குடியிருப்புப் பகுதி குழு விதைப் பரிமாற்ற நிகழ்ச்சியை ஏற்பாடு செய்கிறது. விதைப் பொட்டலங்களில் தாவரங்களின் பெயர்கள் எழுதப்பட்டுள்ளன. ஒவ்வொரு பங்கேற்பாளரும் அதிகபட்சம் 3 பொட்டலங்களை எடுத்துக்கொள்ளலாம்.",
+        "reference": "சமூக விதைப் பரிமாற்றத்தில் பொட்டலங்களில் தாவரப் பெயர்கள் குறிப்பிடப்படுகின்றன; ஒவ்வொருவரும் அதிகபட்சம் 3 பொட்டலங்களை எடுத்துக்கொள்ளலாம்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 1 vaakkiyaththil surukkungal. Idhil Thaavarap peyar ottappatta pottalangal, pangerpu varambu idampera vendum: Oru kudiyiruppup pagudhi kuzhu vidhaip parimaatra nigazhchiyai erpaadu seigiradhu. Vidhaip pottalangalil thaavarangalin peyargal ezhudhappattullana. Ovvoru pangerpaalarum adhigapatcham 3 pottalangalai eduththukkollalaam.",
+        "reference": "Samooga vidhaip parimaatraththil pottalangalil thaavarap peyargal kurippidappadugindrana; ovvoruvarum adhigapatcham 3 pottalangalai eduththukkollalaam.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 1 sentence la summarize pannunga. Idhula label panna seed packets um participant limit um include pannunga: Oru neighborhood group seed exchange arrange pannudhu. Seed packets mela plant names label pannirukkaanga. Ovvoru participant um maximum 3 packets eduththukkalaam.",
+        "reference": "Community seed exchange la packets mela plant names label pannirukkum; ovvoru participant um maximum 3 packets eduththukkalaam.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 1 वाक्य में सार लिखिए। इसमें पौधों के नाम वाले पैकेट और भाग लेने वालों की सीमा शामिल कीजिए: एक मोहल्ला समूह बीजों के आदान-प्रदान का आयोजन कर रहा है। बीज के पैकेटों पर पौधों के नाम लिखे हैं। प्रत्येक प्रतिभागी अधिकतम 3 पैकेट ले सकता है।",
+        "reference": "सामुदायिक बीज आदान-प्रदान में पैकेटों पर पौधों के नाम लिखे होते हैं और प्रत्येक प्रतिभागी अधिकतम 3 पैकेट ले सकता है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 1 vaakya mein saar likhiye. Ismein Paudhon ke naam vaale packet aur bhaag lene vaalon ki seema shaamil kijiye: Ek mohalla samooh beejon ke aadaan-pradaan ka aayojan kar raha hai. Beej ke packeton par paudhon ke naam likhe hain. Pratyek pratibhaagi adhiktam 3 packet le sakta hai.",
+        "reference": "Saamudaayik beej aadaan-pradaan mein packeton par paudhon ke naam likhe hote hain aur pratyek pratibhaagi adhiktam 3 packet le sakta hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 1 sentence mein summarize kijiye. Ismein labelled seed packets aur participant limit include kijiye: Ek neighborhood group seed exchange organize kar raha hai. Seed packets par plant names ke labels hain. Har participant maximum 3 packets le sakta hai.",
+        "reference": "Community seed exchange mein packets par plant names ke labels hain aur har participant maximum 3 packets le sakta hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT093",
+    "task": "summarize",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 1 sentence without adding outside information; cover drinking water and filter maintenance: Refill stations provide drinking water for reusable bottles. A caretaker checks the filters every month. Filters are replaced when necessary.",
+        "reference": "Refill stations supply drinking water for reusable bottles, with filters checked monthly and replaced when needed.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 1 వాక్యంలో సంగ్రహించండి. ఇందులో తాగునీరు, వడపోత పరికరాల నిర్వహణ చేర్చండి: మళ్లీ ఉపయోగించగల సీసాల్లో నింపుకోవడానికి నీటి కేంద్రాలు తాగునీటిని అందిస్తాయి. ఒక నిర్వాహకుడు ప్రతి నెలా వడపోత పరికరాలను తనిఖీ చేస్తారు. అవసరమైతే వాటిని మారుస్తారు.",
+        "reference": "మళ్లీ ఉపయోగించగల సీసాల కోసం నీటి కేంద్రాలు తాగునీటిని అందిస్తూ, వడపోత పరికరాలను నెలనెలా తనిఖీ చేసి అవసరమైతే మారుస్తాయి.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 1 vaakyamlo sangrahinchandi. Indulo Thaaguneeru, vadapotha parikaraala nirvahana cherchandi: Mallee upayoginchagala seesaallo nimpukovadaaniki neeti kendraalu thaaguneetini andisthaayi. Oka nirvaahakudu prathi nelaa vadapotha parikaraalanu thanikhee chesthaaru. Avasaramaithe vaatini maarusthaaru.",
+        "reference": "Mallee upayoginchagala seesaala kosam neeti kendraalu thaaguneetini andisthoo, vadapotha parikaraalanu nelanelaa thanikhee chesi avasaramaithe maarusthaayi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 1 sentence lo summarize cheyandi. Indulo drinking water, filter maintenance include cheyandi: Reusable bottles nimpukovadaaniki refill stations drinking water provide chesthaayi. Caretaker prathi nela filters check chesthaaru. Avasaramaithe filters replace chesthaaru.",
+        "reference": "Refill stations reusable bottles ki drinking water provide chesthaayi; filters monthly check chesi avasaramaithe replace chesthaaru.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 1 வாக்கியத்தில் சுருக்குங்கள். இதில் குடிநீர், வடிகட்டி பராமரிப்பு இடம்பெற வேண்டும்: மீண்டும் பயன்படுத்தக்கூடிய புட்டிகளில் நிரப்புவதற்காக நீர் நிரப்பு நிலையங்கள் குடிநீர் வழங்குகின்றன. பராமரிப்பாளர் ஒவ்வொரு மாதமும் வடிகட்டிகளைச் சோதிக்கிறார். தேவைப்படும்போது அவை மாற்றப்படுகின்றன.",
+        "reference": "மீண்டும் பயன்படுத்தக்கூடிய புட்டிகளுக்கு நீர் நிரப்பு நிலையங்கள் குடிநீர் வழங்குவதோடு வடிகட்டிகள் மாதந்தோறும் சோதிக்கப்பட்டுத் தேவைக்கேற்ப மாற்றப்படுகின்றன.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 1 vaakkiyaththil surukkungal. Idhil Kudineer, vadikatti paraamarippu idampera vendum: Meendum payanpaduththakkoodiya puttigalil nirappuvadharkaaga neer nirappu nilaiyangal kudineer vazhangugindrana. Paraamarippaalar ovvoru maadhamum vadikattigalaich sodhikkiraar. Thevaippadumbodhu avai maatrappadugindrana.",
+        "reference": "Meendum payanpaduththakkoodiya puttigalukku neer nirappu nilaiyangal kudineer vazhanguvadhodu vadikattigal maadhandhorum sodhikkappattuth thevaikkerpa maatrappadugindrana.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 1 sentence la summarize pannunga. Idhula drinking water um filter maintenance um include pannunga: Reusable bottles la fill panna refill stations drinking water provide pannudhu. Caretaker ovvoru maadhamum filters check pannuvaar. Thevaippatta filters replace pannappadum.",
+        "reference": "Refill stations reusable bottles ku drinking water provide pannudhu; filters monthly check panni thevaippatta replace pannuvaanga.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 1 वाक्य में सार लिखिए। इसमें पीने का पानी और फ़िल्टर का रखरखाव शामिल कीजिए: पानी भरने के केंद्र दोबारा इस्तेमाल होने वाली बोतलों के लिए पीने का पानी देते हैं। देखभाल करने वाला कर्मचारी हर महीने फ़िल्टर की जाँच करता है। आवश्यकता पड़ने पर फ़िल्टर बदले जाते हैं।",
+        "reference": "पानी भरने के केंद्र दोबारा इस्तेमाल होने वाली बोतलों के लिए पेयजल देते हैं और उनके फ़िल्टर हर महीने जाँचे तथा ज़रूरत पर बदले जाते हैं।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 1 vaakya mein saar likhiye. Ismein Peene ka paani aur filter ka rakh-rakhaav shaamil kijiye: Paani bharne ke kendra dobaara istemaal hone vaali botalon ke liye peene ka paani dete hain. Dekhbhaal karne vaala karmachaari har maheene filter ki jaanch karta hai. Aavashyakta padne par filter badle jaate hain.",
+        "reference": "Paani bharne ke kendra dobaara istemaal hone vaali botalon ke liye peyjal dete hain aur unke filter har maheene jaanche tatha zaroorat par badle jaate hain.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 1 sentence mein summarize kijiye. Ismein drinking water aur filter maintenance include kijiye: Refill stations reusable bottles ke liye drinking water provide karte hain. Caretaker har maheene filters check karta hai. Zaroorat padne par filters replace kiye jaate hain.",
+        "reference": "Refill stations reusable bottles ke liye drinking water provide karte hain, aur filters monthly check aur zaroorat par replace hote hain.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT094",
+    "task": "summarize",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 2 sentences without adding outside information; cover the order of the steps and the mandatory safety inspection: Students must first register their science fair projects. Teachers then check each project for safety. Only projects that pass this inspection may be displayed. Judges assess the approved displays.",
+        "reference": "Students first register their projects, which must then pass the teachers' safety inspection before being displayed. Judges assess the approved displays.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 2 వాక్యాల్లో సంగ్రహించండి. ఇందులో దశల క్రమం, తప్పనిసరి భద్రతా తనిఖీ చేర్చండి: విద్యార్థులు ముందుగా విజ్ఞాన ప్రదర్శన కోసం తమ ప్రాజెక్టులను నమోదు చేసుకోవాలి. తర్వాత ఉపాధ్యాయులు ప్రతి ప్రాజెక్టును భద్రత కోసం తనిఖీ చేస్తారు. ఈ తనిఖీలో ఉత్తీర్ణమైన ప్రాజెక్టులనే ప్రదర్శించవచ్చు. న్యాయనిర్ణేతలు అనుమతి పొందిన ప్రదర్శనలను మూల్యాంకనం చేస్తారు.",
+        "reference": "విద్యార్థులు ముందుగా ప్రాజెక్టులను నమోదు చేసుకోవాలి; ఉపాధ్యాయుల భద్రతా తనిఖీలో ఉత్తీర్ణమైన ప్రాజెక్టులనే ప్రదర్శించవచ్చు. తర్వాత అనుమతి పొందిన ప్రదర్శనలను న్యాయనిర్ణేతలు మూల్యాంకనం చేస్తారు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 2 vaakyaallo sangrahinchandi. Indulo Dasala kramam, thappanisari bhadrathaa thanikhee cherchandi: Vidyaarthulu mundugaa vignana pradarsana kosam thama projectlanu namodu chesukovaali. Tharvaatha upaadhyaayulu prathi projectnu bhadratha kosam thanikhee chesthaaru. Ee thanikheelo uttheernamaina projectlane pradarsinchavachchu. Nyaayanirnethalu anumathi pondina pradarsanalanu moolyaankanam chesthaaru.",
+        "reference": "Vidyaarthulu mundugaa projectlanu namodu chesukovaali; upaadhyaayula bhadrathaa thanikheelo uttheernamaina projectlane pradarsinchavachchu. Tharvaatha anumathi pondina pradarsanalanu nyaayanirnethalu moolyaankanam chesthaaru.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 2 sentences lo summarize cheyandi. Indulo steps order, mandatory safety inspection include cheyandi: Students first science fair projects register chesukovaali. Tharvaatha teachers prathi project safety check chesthaaru. Ee inspection pass ayina projects maatrame display cheyavachchu. Judges approved displays ni assess chesthaaru.",
+        "reference": "Students first projects register chesukovaali; teachers safety inspection pass ayina projects maatrame display cheyavachchu. Tharvaatha judges approved displays ni assess chesthaaru.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 2 வாக்கியங்களில் சுருக்குங்கள். இதில் நடவடிக்கைகளின் வரிசை, கட்டாய பாதுகாப்புச் சோதனை இடம்பெற வேண்டும்: மாணவர்கள் முதலில் அறிவியல் கண்காட்சிக்கான தங்கள் திட்டங்களைப் பதிவு செய்ய வேண்டும். பின்னர் ஆசிரியர்கள் ஒவ்வொரு திட்டத்தின் பாதுகாப்பையும் சோதிப்பார்கள். இச்சோதனையில் தேர்ச்சி பெற்ற திட்டங்களை மட்டுமே காட்சிப்படுத்தலாம். அனுமதிக்கப்பட்ட காட்சிகளை நடுவர்கள் மதிப்பிடுவார்கள்.",
+        "reference": "மாணவர்கள் முதலில் திட்டங்களைப் பதிவு செய்ய வேண்டும்; ஆசிரியர்களின் பாதுகாப்புச் சோதனையில் தேர்ச்சி பெற்ற திட்டங்களை மட்டுமே காட்சிப்படுத்தலாம். பின்னர் அனுமதிக்கப்பட்ட காட்சிகளை நடுவர்கள் மதிப்பிடுவார்கள்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 2 vaakkiyangalil surukkungal. Idhil Nadavadikkaigalin varisai, kattaaya paadhugaappuch sodhanai idampera vendum: Maanavargal mudhalil ariviyal kankaatchikkaana thangal thittangalaip padhivu seiyya vendum. Pinnar aasiriyargal ovvoru thittaththin paadhugaappaiyum sodhippaargal. Ichchodhanaiyil therchchi petra thittangalai mattume kaatchippaduththalaam. Anumadhikkappatta kaatchigalai naduvargal madhippiduvaargal.",
+        "reference": "Maanavargal mudhalil thittangalaip padhivu seiyya vendum; aasiriyargalin paadhugaappuch sodhanaiyil therchchi petra thittangalai mattume kaatchippaduththalaam. Pinnar anumadhikkappatta kaatchigalai naduvargal madhippiduvaargal.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 2 sentences la summarize pannunga. Idhula steps oda order um mandatory safety inspection um include pannunga: Students first science fair projects register pannanum. Appuram teachers ovvoru project oda safety ah check pannuvaanga. Indha inspection pass aana projects mattum display pannalaam. Judges approved displays ah assess pannuvaanga.",
+        "reference": "Students first projects register pannanum; teachers oda safety inspection pass aana projects mattum display pannalaam. Appuram judges approved displays ah assess pannuvaanga.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 2 वाक्यों में सार लिखिए। इसमें चरणों का क्रम और अनिवार्य सुरक्षा जाँच शामिल कीजिए: विद्यार्थियों को पहले विज्ञान मेले की अपनी परियोजनाओं का पंजीकरण करना होगा। फिर शिक्षक प्रत्येक परियोजना की सुरक्षा जाँच करेंगे। केवल जाँच में सफल परियोजनाएँ प्रदर्शित की जा सकती हैं। निर्णायक स्वीकृत प्रदर्शनों का मूल्यांकन करेंगे।",
+        "reference": "विद्यार्थी पहले परियोजनाओं का पंजीकरण करें और शिक्षकों की सुरक्षा जाँच में सफल परियोजनाएँ ही प्रदर्शित करें। फिर निर्णायक स्वीकृत प्रदर्शनों का मूल्यांकन करेंगे।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 2 vaakyon mein saar likhiye. Ismein Charanon ka kram aur anivaarya suraksha jaanch shaamil kijiye: Vidyaarthiyon ko pehle vigyaan mele ki apni pariyojanaaon ka panjikaran karna hoga. Phir shikshak pratyek pariyojana ki suraksha jaanch karenge. Keval jaanch mein safal pariyojanaayen pradarshit ki ja sakti hain. Nirnaayak sweekrit pradarshanon ka moolyaankan karenge.",
+        "reference": "Vidyaarthi pehle pariyojanaaon ka panjikaran karein aur shikshakon ki suraksha jaanch mein safal pariyojanaayen hi pradarshit karein. Phir nirnaayak sweekrit pradarshanon ka moolyaankan karenge.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 2 sentences mein summarize kijiye. Ismein steps ka order aur mandatory safety inspection include kijiye: Students ko pehle science fair projects register karne hain. Phir teachers har project ka safety check karenge. Sirf inspection pass karne vaale projects display kiye ja sakte hain. Judges approved displays assess karenge.",
+        "reference": "Students pehle projects register karein aur teachers ki safety inspection pass karne vaale projects hi display karein. Phir judges approved displays assess karenge.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT095",
+    "task": "summarize",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 2 sentences without adding outside information; cover the bicycle return procedure and maintenance safeguard: Users of a bicycle share must return bicycles to a free dock and make sure the lock is secure. If a lock is damaged, users must report it and use another dock. Staff inspect locks every week and take faulty docks out of service.",
+        "reference": "Return a shared bicycle to a free dock with a secure lock, reporting damaged locks and using another dock instead. Staff check locks weekly and take faulty docks out of service.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 2 వాక్యాల్లో సంగ్రహించండి. ఇందులో సైకిల్ తిరిగి ఇచ్చే విధానం, నిర్వహణలో భద్రతా చర్య చేర్చండి: సామూహిక సైకిళ్లను వాడేవారు ఖాళీగా ఉన్న నిలుపు స్థానంలో వాటిని తిరిగి ఉంచి, తాళం బిగుసుకుందని నిర్ధారించుకోవాలి. తాళం పాడైతే ఆ విషయాన్ని తెలియజేసి మరో నిలుపు స్థానాన్ని వాడాలి. సిబ్బంది ప్రతి వారం తాళాలను తనిఖీ చేసి, లోపాలున్న నిలుపు స్థానాలను ఉపయోగం నుంచి తొలగిస్తారు.",
+        "reference": "సామూహిక సైకిల్‌ను ఖాళీ నిలుపు స్థానంలో ఉంచి తాళం బిగుసుకుందని చూసుకోవాలి; తాళం పాడైతే తెలియజేసి మరో స్థానాన్ని వాడాలి. సిబ్బంది వారానికోసారి తాళాలను తనిఖీ చేసి లోపాలున్న స్థానాలను ఉపయోగం నుంచి తొలగిస్తారు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 2 vaakyaallo sangrahinchandi. Indulo Cycle tirigi ichche vidhaanam, nirvahanalo bhadrathaa charya cherchandi: Saamoohika cyclelanu vaadevaaru khaaleegaa unna nilupu sthaanamlo vaatini tirigi unchi, thaalam bigusukundani nirdhaarinchukovaali. Thaalam paadaithe aa vishayaanni theliyajesi maro nilupu sthaanaanni vaadaali. Sibbandi prathi vaaram thaalaalanu thanikhee chesi, lopaalu unna nilupu sthaanaalanu upayogam nunchi tholagisthaaru.",
+        "reference": "Saamoohika cyclenu khaalee nilupu sthaanamlo unchi thaalam bigusukundani choosukovaali; thaalam paadaithe theliyajesi maro sthaanaanni vaadaali. Sibbandi vaaraanikosaari thaalaalanu thanikhee chesi lopaalu unna sthaanaalanu upayogam nunchi tholagisthaaru.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 2 sentences lo summarize cheyandi. Indulo bicycle return procedure, maintenance safeguard include cheyandi: Shared bicycles ni free dock lo return chesi lock secure gaa undani confirm chesukovaali. Lock damaged aithe report chesi vere dock vaadaali. Staff prathi vaaram locks inspect chesi faulty docks ni service nunchi remove chesthaaru.",
+        "reference": "Shared bicycle ni free dock lo secure lock tho return cheyaali; damaged lock unte report chesi vere dock vaadaali. Staff weekly locks check chesi faulty docks ni service nunchi remove chesthaaru.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 2 வாக்கியங்களில் சுருக்குங்கள். இதில் மிதிவண்டியைத் திருப்பித் தரும் முறை, பராமரிப்புப் பாதுகாப்பு நடவடிக்கை இடம்பெற வேண்டும்: பகிர்வுத் திட்ட மிதிவண்டிகளைப் பயன்படுத்துவோர் காலியான நிறுத்துமிடத்தில் அவற்றைத் திருப்பி வைத்து பூட்டு உறுதியாக இருப்பதைச் சரிபார்க்க வேண்டும். பூட்டு சேதமடைந்தால் அதைப் புகாரளித்து வேறு நிறுத்துமிடத்தைப் பயன்படுத்த வேண்டும். பணியாளர்கள் வாரந்தோறும் பூட்டுகளைச் சோதித்து பழுதான நிறுத்துமிடங்களைப் பயன்பாட்டிலிருந்து நீக்குவார்கள்.",
+        "reference": "பகிர்வு மிதிவண்டியை காலியான நிறுத்துமிடத்தில் வைத்து பூட்டு உறுதியாக இருப்பதைச் சரிபார்க்க வேண்டும்; சேதமடைந்த பூட்டைப் புகாரளித்து வேறு நிறுத்துமிடத்தைப் பயன்படுத்த வேண்டும். பணியாளர்கள் வாரந்தோறும் பூட்டுகளைச் சோதித்து பழுதான நிறுத்துமிடங்களைப் பயன்பாட்டிலிருந்து நீக்குவார்கள்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 2 vaakkiyangalil surukkungal. Idhil Midhivandiyaith thiruppith tharum murai, paraamarippup paadhugaappu nadavadikkai idampera vendum: Pagirvuth thitta midhivandigalaip payanpaduththuvor kaaliyaana niruththumidaththil avatraith thiruppi vaiththu poottu urudhiyaaga iruppadhaich saripaarkka vendum. Poottu sedhamadaindhaal adhaip pugaaraliththu veru niruththumidaththaip payanpaduththa vendum. Paniyaalargal vaarandhorum poottugalaich sodhiththu pazhudhaana niruththumidangalaip payanpaattilirundhu neekkuvaargal.",
+        "reference": "Pagirvu midhivandiyai kaaliyaana niruththumidaththil vaiththu poottu urudhiyaaga iruppadhaich saripaarkka vendum; sedhamadaindha poottai pugaaraliththu veru niruththumidaththaip payanpaduththa vendum. Paniyaalargal vaarandhorum poottugalaich sodhiththu pazhudhaana niruththumidangalaip payanpaattilirundhu neekkuvaargal.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 2 sentences la summarize pannunga. Idhula cycle return procedure um maintenance safeguard um include pannunga: Shared bicycles ah free dock la return panni lock secure ah irukkaa nu check pannanum. Lock damage aayirundhaa report panni vera dock use pannanum. Staff weekly locks inspect panni faulty docks ah service la irundhu remove pannuvaanga.",
+        "reference": "Shared bicycle ah free dock la secure ah lock panni return pannanum; damaged lock ah report panni vera dock use pannanum. Staff weekly locks check panni faulty docks ah service la irundhu remove pannuvaanga.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 2 वाक्यों में सार लिखिए। इसमें साइकिल लौटाने की प्रक्रिया और रखरखाव की सावधानी शामिल कीजिए: साझा साइकिल के उपयोगकर्ताओं को उसे खाली स्टैंड पर लौटाना है और सुनिश्चित करना है कि ताला ठीक से बंद है। अगर ताला खराब हो तो उसकी सूचना दें और दूसरा स्टैंड इस्तेमाल करें। कर्मचारी हर सप्ताह तालों की जाँच करते हैं और खराब स्टैंडों को सेवा से हटा देते हैं।",
+        "reference": "साझा साइकिल खाली स्टैंड पर लौटाकर ताला ठीक से बंद करें; खराब ताले की सूचना देकर दूसरा स्टैंड इस्तेमाल करें। कर्मचारी साप्ताहिक जाँच में तालों को देखते हैं और खराब स्टैंडों को सेवा से हटाते हैं।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 2 vaakyon mein saar likhiye. Ismein Cycle lautaane ki prakriya aur rakh-rakhaav ki saavadhaani shaamil kijiye: Saajha cycle ke upyogkartaaon ko use khaali stand par lautaana hai aur sunishchit karna hai ki taala theek se band hai. Agar taala kharaab ho to uski soochna dein aur doosra stand istemaal karein. Karmachaari har saptaah taalon ki jaanch karte hain aur kharaab standon ko seva se hata dete hain.",
+        "reference": "Saajha cycle khaali stand par lautaakar taala theek se band karein; kharaab taale ki soochna dekar doosra stand istemaal karein. Karmachaari saaptaahik jaanch mein taalon ko dekhte hain aur kharaab standon ko seva se hataate hain.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 2 sentences mein summarize kijiye. Ismein bicycle return procedure aur maintenance safeguard include kijiye: Shared bicycle ko free dock par return karke lock secure hai ya nahin check karna hai. Lock damaged ho to report karke doosra dock use karna hai. Staff har hafte locks inspect karte hain aur faulty docks service se hataate hain.",
+        "reference": "Shared bicycle free dock par secure lock ke saath return karein; damaged lock report karke doosra dock use karein. Staff weekly locks check karke faulty docks service se hataate hain.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT096",
+    "task": "summarize",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 2 sentences without adding outside information; cover the form improvements and the planned user testing: A team updated its digital forms with clear field labels. People can move between fields using only a keyboard. Error messages now describe the problem and how to correct it. The team plans to test the updated forms with users before release.",
+        "reference": "The updated forms have clear labels, keyboard navigation and error messages that explain corrections. The team plans user testing before release.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 2 వాక్యాల్లో సంగ్రహించండి. ఇందులో ఫారాల్లో చేసిన మెరుగుదలలు, ప్రణాళికలో ఉన్న వినియోగదారుల పరీక్ష చేర్చండి: ఒక బృందం తన డిజిటల్ ఫారాల్లో ప్రతి ఖాళీకి స్పష్టమైన పేరు పెట్టింది. కీబోర్డు మాత్రమే ఉపయోగించి ఒక ఖాళీ నుంచి మరో ఖాళీకి వెళ్లవచ్చు. తప్పులు తెలిపే సందేశాలు ఇప్పుడు సమస్యను, దాన్ని సరిచేసే విధానాన్ని వివరిస్తాయి. విడుదలకు ముందు కొత్త ఫారాలను వినియోగదారులతో పరీక్షించాలని బృందం భావిస్తోంది.",
+        "reference": "మెరుగుపరిచిన ఫారాల్లో స్పష్టమైన పేర్లు, కీబోర్డుతో సంచరించే సదుపాయం, తప్పులను సరిచేసే విధానాన్ని తెలిపే సందేశాలు ఉన్నాయి. విడుదలకు ముందు వినియోగదారులతో పరీక్షించాలని బృందం భావిస్తోంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 2 vaakyaallo sangrahinchandi. Indulo Formlalo chesina merugudalaalu, pranaalikalo unna viniyogadaarula pareeksha cherchandi: Oka brundam thana digital formlalo prathi khaaleeki spashtamaina peru pettindi. Keyboard maathrame upayoginchi oka khaalee nunchi maro khaaleeki vellavachchu. Thappulu thelipe sandesaalu ippudu samasyanu, daanni sarichese vidhaanaanni vivaristhaayi. Vidudalaku mundu kottha formlanu viniyogadaarulatho pareekshinchaalani brundam bhaavisthondi.",
+        "reference": "Meruguparichina formlalo spashtamaina perlu, keyboardtho sancharinche sadupaayam, thappulanu sarichese vidhaanaanni thelipe sandesaalu unnaayi. Vidudalaku mundu viniyogadaarulatho pareekshinchaalani brundam bhaavisthondi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 2 sentences lo summarize cheyandi. Indulo form improvements, planned user testing include cheyandi: Oka team digital forms ni clear field labels tho update chesindi. Users keyboard maatrame use chesi fields madhya move avvachchu. Error messages ippudu problem, daanni correct chese vidhaanam explain chesthaayi. Release mundu updated forms ni users tho test cheyaalani team plan chesthondi.",
+        "reference": "Updated forms lo clear labels, keyboard navigation, corrections explain chese error messages unnaayi. Release mundu user testing cheyaalani team plan chesthondi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 2 வாக்கியங்களில் சுருக்குங்கள். இதில் படிவ மேம்பாடுகள், திட்டமிட்ட பயனர் சோதனை இடம்பெற வேண்டும்: ஒரு குழு மின்னணுப் படிவங்களில் தெளிவான புலப் பெயர்களைச் சேர்த்துள்ளது. விசைப்பலகையை மட்டுமே பயன்படுத்திப் புலங்களுக்கு இடையே செல்ல முடியும். பிழைச் செய்திகள் இப்போது பிரச்சினையையும் அதைச் சரிசெய்யும் முறையையும் விளக்குகின்றன. வெளியிடுவதற்கு முன் புதுப்பித்த படிவங்களைப் பயனர்களிடம் சோதிக்கக் குழு திட்டமிட்டுள்ளது.",
+        "reference": "புதுப்பித்த படிவங்களில் தெளிவான புலப் பெயர்கள், விசைப்பலகை வழிச் செல்லும் வசதி, திருத்த முறையை விளக்கும் பிழைச் செய்திகள் உள்ளன. வெளியிடும் முன் பயனர்களிடம் சோதிக்கக் குழு திட்டமிட்டுள்ளது.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 2 vaakkiyangalil surukkungal. Idhil Padiva membaadugal, thittamitta payanar sodhanai idampera vendum: Oru kuzhu minnanup padivangalil thelivaana pulap peyargalaich serththulladhu. Visaippalagaiyai mattume payanpaduththip pulangalukku idaiye sella mudiyum. Pizhaich seidhigal ippodhu pirachchinaiyaiyum adhaich sariseiyum muraiyaiyum vilakkugindrana. Veliyiduvadharku mun pudhuppiththa padivangalaip payanargalidam sodhikkak kuzhu thittamittulladhu.",
+        "reference": "Pudhuppiththa padivangalil thelivaana pulap peyargal, visaippalagai vazhich sellum vasadhi, thiruththa muraiyai vilakkum pizhaich seidhigal ullana. Veliyidum mun payanargalidam sodhikkak kuzhu thittamittulladhu.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 2 sentences la summarize pannunga. Idhula form improvements um planned user testing um include pannunga: Oru team digital forms la clear field labels add panni update pannirukku. Keyboard mattum use panni fields naduvula move aagalaam. Error messages ippo problem um adha correct panra way um explain pannudhu. Release ku munnaadi updated forms ah users kooda test panna team plan pannirukku.",
+        "reference": "Updated forms la clear labels, keyboard navigation, correction ah explain panra error messages irukku. Release ku munnaadi user testing panna team plan pannirukku.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 2 वाक्यों में सार लिखिए। इसमें प्रपत्रों में सुधार और प्रस्तावित उपयोगकर्ता परीक्षण शामिल कीजिए: एक दल ने अपने डिजिटल प्रपत्रों में प्रत्येक खाने के लिए स्पष्ट नाम जोड़े हैं। केवल कुंजीपटल का उपयोग करके एक खाने से दूसरे खाने में जा सकते हैं। त्रुटि संदेश अब समस्या और उसे सुधारने का तरीका बताते हैं। दल जारी करने से पहले नए प्रपत्रों का उपयोगकर्ताओं के साथ परीक्षण करने की योजना बना रहा है।",
+        "reference": "सुधारे गए प्रपत्रों में स्पष्ट नाम, कुंजीपटल से खानों के बीच जाने की सुविधा और सुधार का तरीका बताने वाले त्रुटि संदेश हैं। दल जारी करने से पहले उपयोगकर्ता परीक्षण की योजना बना रहा है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 2 vaakyon mein saar likhiye. Ismein Prapatron mein sudhaar aur prastaavit upyogkarta pareekshan shaamil kijiye: Ek dal ne apne digital prapatron mein pratyek khaane ke liye spasht naam jode hain. Keval kunjeepatal ka upyog karke ek khaane se doosre khaane mein ja sakte hain. Truti sandesh ab samasya aur use sudhaarne ka tareeka bataate hain. Dal jaari karne se pehle naye prapatron ka upyogkartaaon ke saath pareekshan karne ki yojana bana raha hai.",
+        "reference": "Sudhaare gaye prapatron mein spasht naam, kunjeepatal se khaanon ke beech jaane ki suvidha aur sudhaar ka tareeka bataane vaale truti sandesh hain. Dal jaari karne se pehle upyogkarta pareekshan ki yojana bana raha hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 2 sentences mein summarize kijiye. Ismein form improvements aur planned user testing include kijiye: Ek team ne digital forms mein clear field labels add kiye hain. Users sirf keyboard se fields ke beech move kar sakte hain. Error messages ab problem aur usko correct karne ka tareeka bataate hain. Team release se pehle updated forms ko users ke saath test karne ka plan bana rahi hai.",
+        "reference": "Updated forms mein clear labels, keyboard navigation aur correction bataane vaale error messages hain. Team release se pehle user testing plan kar rahi hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT097",
+    "task": "summarize",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 2 sentences without adding outside information; cover accepted scraps, excluded plastics and the collection schedule: A community collects fruit and vegetable scraps to make compost. Plastic bags and plastic wrappers are not accepted. Residents can drop off scraps at the community entrance every Wednesday.",
+        "reference": "The community accepts fruit and vegetable scraps for compost but excludes plastic bags and wrappers. Collection takes place at the community entrance every Wednesday.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 2 వాక్యాల్లో సంగ్రహించండి. ఇందులో స్వీకరించే ఆహార వ్యర్థాలు, తీసుకోని ప్లాస్టిక్ వస్తువులు, సేకరణ సమయం చేర్చండి: ఒక కాలనీలో కంపోస్టు తయారీ కోసం పండ్లు, కూరగాయల మిగులు భాగాలను సేకరిస్తారు. ప్లాస్టిక్ సంచులు, చుట్టే ప్లాస్టిక్ కాగితాలను స్వీకరించరు. ప్రతి బుధవారం కాలనీ ప్రవేశద్వారం వద్ద నివాసితులు ఈ వ్యర్థాలను అందజేయవచ్చు.",
+        "reference": "కంపోస్టు కోసం కాలనీలో పండ్లు, కూరగాయల మిగులు భాగాలను స్వీకరిస్తారు, కానీ ప్లాస్టిక్ సంచులు, చుట్టే ప్లాస్టిక్ కాగితాలను తీసుకోరు. ప్రతి బుధవారం కాలనీ ప్రవేశద్వారం వద్ద సేకరణ జరుగుతుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 2 vaakyaallo sangrahinchandi. Indulo Sweekarinche aahaara vyarthaalu, teesukoni plastic vasthuvulu, sekarana samayam cherchandi: Oka colonylo compost thayaaree kosam pandlu, kooragaayala migulu bhaagaalanu sekaristhaaru. Plastic sanchulu, chutte plastic kaagithaalanu sweekarincharu. Prathi budhavaaram colony pravesadwaaram vadda nivaasithulu ee vyarthaalanu andajeyavachchu.",
+        "reference": "Compost kosam colonylo pandlu, kooragaayala migulu bhaagaalanu sweekaristhaaru, kaani plastic sanchulu, chutte plastic kaagithaalanu teesukoru. Prathi budhavaaram colony pravesadwaaram vadda sekarana jaruguthundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 2 sentences lo summarize cheyandi. Indulo accepted food scraps, excluded plastics, collection schedule include cheyandi: Oka community compost kosam fruit and vegetable scraps collect chesthondi. Plastic bags and wrappers accept cheyaru. Prathi Wednesday community entrance vadda residents scraps drop off cheyavachchu.",
+        "reference": "Community compost kosam fruit and vegetable scraps accept chesthundi, plastic bags and wrappers accept cheyadu. Prathi Wednesday community entrance vadda collection untundi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 2 வாக்கியங்களில் சுருக்குங்கள். இதில் ஏற்கப்படும் உணவுக் கழிவுகள், விலக்கப்படும் பிளாஸ்டிக் பொருட்கள், சேகரிப்பு நாள் இடம்பெற வேண்டும்: ஒரு குடியிருப்பில் மக்கிய உரம் தயாரிக்கப் பழம் மற்றும் காய்கறிக் கழிவுகள் சேகரிக்கப்படுகின்றன. பிளாஸ்டிக் பைகளும் பிளாஸ்டிக் உறைகளும் ஏற்கப்படுவதில்லை. ஒவ்வொரு புதன்கிழமையும் குடியிருப்பின் நுழைவாயிலில் குடியிருப்பவர்கள் கழிவுகளை ஒப்படைக்கலாம்.",
+        "reference": "குடியிருப்பில் மக்கிய உரத்திற்காகப் பழம் மற்றும் காய்கறிக் கழிவுகள் ஏற்கப்படுகின்றன, ஆனால் பிளாஸ்டிக் பைகளும் உறைகளும் ஏற்கப்படுவதில்லை. ஒவ்வொரு புதன்கிழமையும் குடியிருப்பின் நுழைவாயிலில் சேகரிப்பு நடைபெறும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 2 vaakkiyangalil surukkungal. Idhil Erkappadum unavuk kazhivugal, vilakkappadum plastic porutkal, segarippu naal idampera vendum: Oru kudiyiruppil makkiya uram thayaarikkap pazham matrum kaaigarik kazhivugal segarikkappadugindrana. Plastic paigalum plastic uraigalum erkappaduvadhillai. Ovvoru pudhankizhamaiyum kudiyiruppin nuzhaivaayilil kudiyiruppavargal kazhivugalai oppadaikkalaam.",
+        "reference": "Kudiyiruppil makkiya uraththirkaagap pazham matrum kaaigarik kazhivugal erkappadugindrana, aanaal plastic paigalum uraigalum erkappaduvadhillai. Ovvoru pudhankizhamaiyum kudiyiruppin nuzhaivaayilil segarippu nadaiperum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 2 sentences la summarize pannunga. Idhula accepted food scraps, excluded plastics, collection schedule include pannunga: Oru community compost panna fruit and vegetable scraps collect pannudhu. Plastic bags um wrappers um accept panna maattaanga. Ovvoru Wednesday um community entrance la residents scraps drop off pannalaam.",
+        "reference": "Community compost ku fruit and vegetable scraps accept pannum, aana plastic bags um wrappers um accept pannaadhu. Ovvoru Wednesday um community entrance la collection nadakkum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 2 वाक्यों में सार लिखिए। इसमें स्वीकार किए जाने वाले खाद्य अवशेष, वर्जित प्लास्टिक और संग्रह का समय शामिल कीजिए: एक आवासीय समुदाय खाद बनाने के लिए फलों और सब्ज़ियों के अवशेष इकट्ठे करता है। प्लास्टिक की थैलियाँ और प्लास्टिक के रैपर स्वीकार नहीं किए जाते। निवासी हर बुधवार को समुदाय के प्रवेश द्वार पर अवशेष जमा कर सकते हैं।",
+        "reference": "समुदाय खाद के लिए फलों और सब्ज़ियों के अवशेष स्वीकार करता है, लेकिन प्लास्टिक की थैलियाँ और रैपर नहीं। हर बुधवार को समुदाय के प्रवेश द्वार पर संग्रह होता है।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 2 vaakyon mein saar likhiye. Ismein Sweekaar kiye jaane vaale khaadya avashesh, varjit plastic aur sangrah ka samay shaamil kijiye: Ek aavaaseeya samudaay khaad banaane ke liye phalon aur sabziyon ke avashesh ikattha karta hai. Plastic ki thailiyaan aur plastic ke wrapper sweekaar nahin kiye jaate. Nivaasi har budhvaar ko samudaay ke pravesh dwaar par avashesh jama kar sakte hain.",
+        "reference": "Samudaay khaad ke liye phalon aur sabziyon ke avashesh sweekaar karta hai, lekin plastic ki thailiyaan aur wrapper nahin. Har budhvaar ko samudaay ke pravesh dwaar par sangrah hota hai.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 2 sentences mein summarize kijiye. Ismein accepted food scraps, excluded plastics aur collection schedule include kijiye: Ek community compost banaane ke liye fruit aur vegetable scraps collect karti hai. Plastic bags aur wrappers accept nahin kiye jaate. Residents har Wednesday community entrance par scraps drop off kar sakte hain.",
+        "reference": "Community compost ke liye fruit aur vegetable scraps accept karti hai, lekin plastic bags aur wrappers nahin. Har Wednesday community entrance par collection hota hai.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT098",
+    "task": "summarize",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 3 sentences without adding outside information; cover the restoration work and aim, seasonal monitoring, and possible land-use tradeoff: A coastal village plans to restore a wetland by planting native grasses and removing invasive plants. The team hopes to improve habitat for local birds.\n\nVolunteers will record plant survival and bird visits after each season. The results will guide further planting.\n\nThe project may reduce land available for nearby grazing, so the council will discuss alternative grazing sites with affected farmers.",
+        "reference": "Planting native grasses and removing invasive plants is intended to improve habitat for local birds. Seasonal records of plant survival and bird visits will guide further planting. Because the project may reduce grazing land, the council will discuss alternative sites with affected farmers.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 3 వాక్యాల్లో సంగ్రహించండి. ఇందులో పునరుద్ధరణ పనులు, లక్ష్యం, ఋతువారీ పరిశీలన, భూ వినియోగంపై సంభావ్య ప్రభావం చేర్చండి: ఒక తీరప్రాంత గ్రామం స్థానిక గడ్డి జాతులను నాటి, ఆక్రమణ స్వభావం గల మొక్కలను తొలగించి చిత్తడి నేలను పునరుద్ధరించాలని యోచిస్తోంది. స్థానిక పక్షుల నివాసాన్ని మెరుగుపరచాలని బృందం ఆశిస్తోంది.\n\nప్రతి ఋతువు తర్వాత స్వచ్ఛంద సేవకులు బతికి ఉన్న మొక్కల వివరాలను, పక్షుల రాకలను నమోదు చేస్తారు. ఆ ఫలితాల ఆధారంగా మరిన్ని మొక్కలు నాటుతారు.\n\nఈ ప్రాజెక్టు వల్ల సమీపంలోని మేత భూమి తగ్గవచ్చు, కాబట్టి ప్రభావిత రైతులతో ప్రత్యామ్నాయ మేత ప్రదేశాల గురించి గ్రామ మండలి చర్చిస్తుంది.",
+        "reference": "స్థానిక గడ్డి జాతులను నాటడం, ఆక్రమణ స్వభావం గల మొక్కలను తొలగించడం ద్వారా స్థానిక పక్షుల నివాసాన్ని మెరుగుపరచాలనుకుంటున్నారు. మొక్కల మనుగడ, పక్షుల రాకల ఋతువారీ నమోదులు తదుపరి మొక్కల పెంపకానికి దిశానిర్దేశం చేస్తాయి. మేత భూమి తగ్గవచ్చు కాబట్టి ప్రభావిత రైతులతో ప్రత్యామ్నాయ ప్రదేశాల గురించి మండలి చర్చిస్తుంది.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 3 vaakyaallo sangrahinchandi. Indulo Punaruddharana panulu, lakshyam, ruthuvaaree pariseelana, bhoo viniyogampai sambhaavya prabhaavam cherchandi: Oka teerapraantha graamam sthaanika gaddi jaathulanu naati, aakramana swabhaavam gala mokkalanu tholaginchi chitthadi nelanu punaruddharinchaalani yochisthondi. Sthaanika pakshula nivaasaanni meruguparachaalani brundam aasisthondi.\n\nPrathi ruthuvu tharvaatha swachchanda sevakulu batiki unna mokkala vivaraalanu, pakshula raakalanu namodu chesthaaru. Aa phalithaala aadhaarangaa marinni mokkalu naatuthaaru.\n\nEe project valla sameepamlo unna metha bhoomi thaggavachchu, kaabatti prabhaavitha raithulatho prathyaamnaaya metha pradesaala gurinchi graama mandali charchisthundi.",
+        "reference": "Sthaanika gaddi jaathulanu naatadam, aakramana swabhaavam gala mokkalanu tholaginchadam dwaaraa sthaanika pakshula nivaasaanni meruguparachaalanukuntunnaaru. Mokkala manugada, pakshula raakala ruthuvaaree namodulu thadupari mokkala pempakaaniki disaanirdesam chesthaayi. Metha bhoomi thaggavachchu kaabatti prabhaavitha raithulatho prathyaamnaaya pradesaala gurinchi mandali charchisthundi.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 3 sentences lo summarize cheyandi. Indulo restoration work and aim, seasonal monitoring, possible land-use tradeoff include cheyandi: Oka coastal village native grasses naati, invasive plants remove chesi wetland restore cheyaalani plan chesthondi. Local birds habitat improve avuthundani team aasisthondi.\n\nPrathi season tharvaatha volunteers plant survival, bird visits record chesthaaru. Aa results future planting ki guide chesthaayi.\n\nProject valla nearby grazing land thaggavachchu, kaabatti council affected farmers tho alternative grazing sites gurinchi discuss chesthundi.",
+        "reference": "Native grasses naatadam, invasive plants remove cheyadam local birds habitat improve cheyadaaniki. Seasonal plant survival and bird visits records future planting ki guide chesthaayi. Grazing land thaggavachchu kaabatti council affected farmers tho alternative sites discuss chesthundi.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 3 வாக்கியங்களில் சுருக்குங்கள். இதில் மீட்புப் பணிகளும் நோக்கமும், பருவகாலக் கண்காணிப்பு, நிலப் பயன்பாட்டில் ஏற்படக்கூடிய பாதிப்பு இடம்பெற வேண்டும்: ஒரு கடலோர கிராமம் உள்ளூர் புல் வகைகளை நட்டு, ஆக்கிரமிப்புத் தாவரங்களை அகற்றி ஈரநிலத்தை மீட்டெடுக்கத் திட்டமிடுகிறது. உள்ளூர் பறவைகளின் வாழிடத்தை மேம்படுத்தக் குழு நம்பிக்கை கொண்டுள்ளது.\n\nஒவ்வொரு பருவத்திற்குப் பிறகும் தன்னார்வலர்கள் தாவரங்களின் உயிர்வாழ்வையும் பறவைகளின் வருகையையும் பதிவு செய்வார்கள். அந்த முடிவுகள் அடுத்தகட்ட நடவுப் பணிகளுக்கு வழிகாட்டும்.\n\nஇத்திட்டத்தால் அருகிலுள்ள மேய்ச்சல் நிலம் குறையக்கூடும், எனவே பாதிக்கப்படும் விவசாயிகளுடன் மாற்று மேய்ச்சல் இடங்களைப் பற்றி ஊராட்சி விவாதிக்கும்.",
+        "reference": "உள்ளூர் புல் வகைகளை நடுவதும் ஆக்கிரமிப்புத் தாவரங்களை அகற்றுவதும் உள்ளூர் பறவைகளின் வாழிடத்தை மேம்படுத்தும் நோக்கம் கொண்டவை. தாவர உயிர்வாழ்வு, பறவை வருகை பற்றிய பருவகாலப் பதிவுகள் அடுத்தகட்ட நடவுக்கு வழிகாட்டும். மேய்ச்சல் நிலம் குறையக்கூடும் என்பதால் பாதிக்கப்படும் விவசாயிகளுடன் மாற்று இடங்களைப் பற்றி ஊராட்சி விவாதிக்கும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 3 vaakkiyangalil surukkungal. Idhil Meetpup panigalum nokkamum, paruvakaalak kankaanippu, nilap payanpaattil erpadakkoodiya paadhippu idampera vendum: Oru kadalora graamam ulloor pul vagaigalai nattu, aakkiramipputh thaavarangalai agatri eeranilaththai meettedukkath thittamidugiradhu. Ulloor paravaigalin vaazhidaththai membaduththak kuzhu nambikkai kondulladhu.\n\nOvvoru paruvaththirkup piragum thannaarvalargal thaavarangalin uyirvaazhvaiyum paravaigalin varugaiyaiyum padhivu seivaargal. Andha mudivugal aduththakatta nadavup panigalukku vazhikaattum.\n\nIththittaththaal arugilulla meichchal nilam kuraiyakkoodum, enave paadhikkappadum vivasaayigaludan maatru meichchal idangalaip patri ooraatchi vivaadhikkum.",
+        "reference": "Ulloor pul vagaigalai naduvadhum aakkiramipputh thaavarangalai agatruvadhum ulloor paravaigalin vaazhidaththai membaduththum nokkam kondavai. Thaavara uyirvaazhvu, paravai varugai patriya paruvakaalap padhivugal aduththakatta nadavukku vazhikaattum. Meichchal nilam kuraiyakkoodum enbadhaal paadhikkappadum vivasaayigaludan maatru idangalaip patri ooraatchi vivaadhikkum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 3 sentences la summarize pannunga. Idhula restoration work and aim, seasonal monitoring, possible land-use tradeoff include pannunga: Oru coastal village native grasses nattu, invasive plants ah remove panni wetland ah restore panna plan pannudhu. Local birds oda habitat improve aaganum nu team nambudhu.\n\nOvvoru season mudinjadhum volunteers plant survival, bird visits ah record pannuvaanga. Andha results future planting ku guide pannum.\n\nProject naala pakkathula irukkura grazing land kuraiyalaam, adhanaala council affected farmers kooda alternative grazing sites pathi discuss pannum.",
+        "reference": "Native grasses naduradhum invasive plants ah remove panradhum local birds habitat ah improve panra nokkaththukkaaga. Seasonal plant survival and bird visits records future planting ku guide pannum. Grazing land kuraiyalaam, adhanaala council affected farmers kooda alternative sites pathi discuss pannum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 3 वाक्यों में सार लिखिए। इसमें बहाली के काम और उद्देश्य, मौसमी निगरानी और भूमि उपयोग पर संभावित असर शामिल कीजिए: एक तटीय गाँव स्थानीय घास की प्रजातियाँ लगाकर और आक्रामक पौधे हटाकर आर्द्रभूमि को बहाल करने की योजना बना रहा है। दल को उम्मीद है कि स्थानीय पक्षियों का आवास बेहतर होगा।\n\nहर ऋतु के बाद स्वयंसेवक पौधों के जीवित रहने और पक्षियों के आने का विवरण दर्ज करेंगे। ये परिणाम आगे के रोपण का मार्गदर्शन करेंगे।\n\nपरियोजना से आसपास की चराई की ज़मीन कम हो सकती है, इसलिए परिषद प्रभावित किसानों से वैकल्पिक चराई स्थलों पर चर्चा करेगी।",
+        "reference": "स्थानीय घास लगाने और आक्रामक पौधे हटाने का उद्देश्य स्थानीय पक्षियों का आवास बेहतर बनाना है। पौधों के जीवित रहने और पक्षियों के आने के मौसमी अभिलेख आगे के रोपण का मार्गदर्शन करेंगे। चराई की ज़मीन कम हो सकती है, इसलिए परिषद प्रभावित किसानों से वैकल्पिक स्थलों पर चर्चा करेगी।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 3 vaakyon mein saar likhiye. Ismein Bahaali ke kaam aur uddeshya, mausami nigraani aur bhoomi upyog par sambhaavit asar shaamil kijiye: Ek tateeya gaanv sthaaneeya ghaas ki prajaatiyaan lagaakar aur aakraamak paudhe hataakar aardrabhoomi ko bahaal karne ki yojana bana raha hai. Dal ko ummeed hai ki sthaaneeya pakshiyon ka aavaas behtar hoga.\n\nHar ritu ke baad swayamsevak paudhon ke jeevit rehne aur pakshiyon ke aane ka vivaran darj karenge. Ye parinaam aage ke ropan ka maargadarshan karenge.\n\nPariyojana se aaspaas ki charaai ki zameen kam ho sakti hai, isliye parishad prabhaavit kisaanon se vaikalpik charaai sthalon par charcha karegi.",
+        "reference": "Sthaaneeya ghaas lagaane aur aakraamak paudhe hataane ka uddeshya sthaaneeya pakshiyon ka aavaas behtar banaana hai. Paudhon ke jeevit rehne aur pakshiyon ke aane ke mausami abhilekh aage ke ropan ka maargadarshan karenge. Charaai ki zameen kam ho sakti hai, isliye parishad prabhaavit kisaanon se vaikalpik sthalon par charcha karegi.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 3 sentences mein summarize kijiye. Ismein restoration work aur aim, seasonal monitoring aur possible land-use tradeoff include kijiye: Ek coastal village native grasses lagaakar aur invasive plants hataakar wetland restore karne ka plan bana raha hai. Team ko ummeed hai ki local birds ka habitat improve hoga.\n\nHar season ke baad volunteers plant survival aur bird visits record karenge. Ye results future planting ko guide karenge.\n\nProject se nearby grazing land kam ho sakti hai, isliye council affected farmers ke saath alternative grazing sites discuss karegi.",
+        "reference": "Native grasses lagaane aur invasive plants hataane ka aim local birds ka habitat improve karna hai. Seasonal plant survival aur bird visits records future planting ko guide karenge. Grazing land kam ho sakti hai, isliye council affected farmers se alternative sites discuss karegi.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT099",
+    "task": "summarize",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 3 sentences without adding outside information; cover the preservation benefit, exhibition constraint and mitigation: A museum wants to display fragile textiles. Prolonged light exposure may fade their colors, so the museum uses low lighting. Humidity is controlled to reduce damage to the textiles. The textiles will be shown for only 4 weeks to limit light exposure and then moved to a dark storage room.",
+        "reference": "Low lighting and controlled humidity reduce the risk of damage to fragile textiles. Display is limited to 4 weeks to reduce light exposure. The textiles are then kept in a dark storage room.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 3 వాక్యాల్లో సంగ్రహించండి. ఇందులో పరిరక్షణ ప్రయోజనం, ప్రదర్శన పరిమితి, నష్ట నివారణ చర్య చేర్చండి: ఒక సంగ్రహాలయం సున్నితమైన వస్త్రాలను ప్రదర్శించాలని కోరుకుంటోంది. ఎక్కువసేపు వెలుతురు పడితే వాటి రంగులు వెలిసిపోవచ్చు, అందుకే తక్కువ వెలుతురును ఉపయోగిస్తారు. వస్త్రాలకు నష్టం తగ్గించడానికి తేమను నియంత్రిస్తారు. వెలుతురు ప్రభావాన్ని పరిమితం చేసేందుకు వస్త్రాలను కేవలం 4 వారాలు ప్రదర్శించి, తర్వాత చీకటి నిల్వ గదిలోకి తరలిస్తారు.",
+        "reference": "తక్కువ వెలుతురు, నియంత్రిత తేమ సున్నితమైన వస్త్రాలకు నష్టం కలిగే ప్రమాదాన్ని తగ్గిస్తాయి. వెలుతురు ప్రభావాన్ని తగ్గించేందుకు ప్రదర్శనను 4 వారాలకు పరిమితం చేస్తారు. ఆ తర్వాత వస్త్రాలను చీకటి నిల్వ గదిలో ఉంచుతారు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 3 vaakyaallo sangrahinchandi. Indulo Parirakshana prayojanam, pradarsana parimithi, nashta nivaarana charya cherchandi: Oka sangrahaalayam sunnithamaina vasthraalanu pradarsinchaalani korukuntundi. Ekkuvasepu veluthuru padithe vaati rangulu velisipovachchu, anduke thakkuva veluthurunu upayogisthaaru. Vasthraalaku nashtam thagginchadaaniki themanu niyanthristhaaru. Veluthuru prabhaavaanni parimitham chesenduku vasthraalanu kevalam 4 vaaraalu pradarsinchi, tharvaatha cheekati nilva gadiloki tharalisthaaru.",
+        "reference": "Thakkuva veluthuru, niyanthritha thema sunnithamaina vasthraalaku nashtam kalige pramaadaanni thaggisthaayi. Veluthuru prabhaavaanni thagginchenduku pradarsananu 4 vaaraalaku parimitham chesthaaru. Aa tharvaatha vasthraalanu cheekati nilva gadilo unchuthaaru.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 3 sentences lo summarize cheyandi. Indulo preservation benefit, exhibition constraint, mitigation include cheyandi: Oka museum fragile textiles ni display cheyaalanukuntundi. Prolonged light exposure valla colors fade avvachchu, anduke low lighting use chesthaaru. Textiles damage thagginchadaaniki humidity control chesthaaru. Light exposure limit cheyadaaniki kevalam 4 weeks display chesi, tharvaatha dark storage room ki move chesthaaru.",
+        "reference": "Low lighting and controlled humidity fragile textiles damage risk ni thaggisthaayi. Light exposure thagginchadaaniki display 4 weeks ke limit chesthaaru. Tharvaatha textiles ni dark storage room lo unchuthaaru.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 3 வாக்கியங்களில் சுருக்குங்கள். இதில் பாதுகாப்பின் பயன், காட்சிக் கால வரம்பு, சேதத்தைத் தணிக்கும் நடவடிக்கை இடம்பெற வேண்டும்: ஒரு அருங்காட்சியகம் எளிதில் சேதமடையக்கூடிய துணிகளை காட்சிப்படுத்த விரும்புகிறது. நீண்ட நேரம் ஒளி படுவதால் அவற்றின் நிறம் மங்கக்கூடும், எனவே குறைந்த ஒளியைப் பயன்படுத்துகிறது. துணிகளின் சேதத்தைக் குறைக்க ஈரப்பதம் கட்டுப்படுத்தப்படுகிறது. ஒளி படும் காலத்தைக் குறைக்கத் துணிகளை 4 வாரங்கள் மட்டும் காட்சிப்படுத்தி, பின்னர் இருண்ட சேமிப்பு அறைக்கு மாற்றுவார்கள்.",
+        "reference": "குறைந்த ஒளியும் கட்டுப்படுத்தப்பட்ட ஈரப்பதமும் எளிதில் சேதமடையும் துணிகளின் சேத அபாயத்தைக் குறைக்கின்றன. ஒளி படும் காலத்தைக் குறைக்கக் காட்சி 4 வாரங்களுக்கு மட்டுப்படுத்தப்படுகிறது. பின்னர் துணிகளை இருண்ட சேமிப்பு அறையில் வைப்பார்கள்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 3 vaakkiyangalil surukkungal. Idhil Paadhugaappin payan, kaatchik kaala varambu, sedhaththaith thanikkum nadavadikkai idampera vendum: Oru arungaatchiyagam elidhil sedhamadaiyakkoodiya thunigalaik kaatchippaduththa virumbugiradhu. Neenda neram oli paduvadhaal avatrin niram mangakkoodum, enave kuraindha oliyaip payanpaduththugiradhu. Thunigalin sedhaththaik kuraikka eerappadham kattuppaduththappadugiradhu. Oli padum kaalaththaik kuraikkath thunigalai 4 vaarangal mattum kaatchippaduththi, pinnar irunda semippu araikku maatruvaargal.",
+        "reference": "Kuraindha oliyum kattuppaduththappatta eerappadhamum elidhil sedhamadaiyum thunigalin sedha abaayaththaik kuraikkindrana. Oli padum kaalaththaik kuraikkak kaatchi 4 vaarangalukku mattuppaduththappadugiradhu. Pinnar thunigalai irunda semippu araiyil vaippaargal.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 3 sentences la summarize pannunga. Idhula preservation benefit, exhibition constraint, mitigation include pannunga: Oru museum fragile textiles ah display panna virumbudhu. Long light exposure naala colors fade aagalaam, adhanaala low lighting use pannudhu. Textiles damage ah kuraikka humidity control pannuvaanga. Light exposure limit panna 4 weeks mattum display panni, appuram dark storage room ku maaththuvaanga.",
+        "reference": "Low lighting um controlled humidity um fragile textiles oda damage risk ah kuraikkum. Light exposure ah kuraikka display 4 weeks ku limit pannuvaanga. Appuram textiles ah dark storage room la vaippaanga.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 3 वाक्यों में सार लिखिए। इसमें संरक्षण का लाभ, प्रदर्शनी की सीमा और नुकसान कम करने का उपाय शामिल कीजिए: एक संग्रहालय नाज़ुक कपड़ों को प्रदर्शित करना चाहता है। लंबे समय तक रोशनी पड़ने से उनके रंग फीके पड़ सकते हैं, इसलिए संग्रहालय कम रोशनी का इस्तेमाल करता है। कपड़ों को नुकसान कम करने के लिए आर्द्रता नियंत्रित की जाती है। रोशनी का असर सीमित करने के लिए कपड़े केवल 4 सप्ताह प्रदर्शित करके अँधेरे भंडारण कक्ष में भेजे जाएँगे।",
+        "reference": "कम रोशनी और नियंत्रित आर्द्रता नाज़ुक कपड़ों को नुकसान होने का जोखिम घटाती हैं। रोशनी का असर कम करने के लिए प्रदर्शन 4 सप्ताह तक सीमित है। फिर कपड़े अँधेरे भंडारण कक्ष में रखे जाते हैं।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 3 vaakyon mein saar likhiye. Ismein Sanrakshan ka laabh, pradarshani ki seema aur nuksaan kam karne ka upaay shaamil kijiye: Ek sangrahaalay naazuk kapdon ko pradarshit karna chahta hai. Lambe samay tak roshni padne se unke rang pheeke pad sakte hain, isliye sangrahaalay kam roshni ka istemaal karta hai. Kapdon ko nuksaan kam karne ke liye aardrata niyantrit ki jaati hai. Roshni ka asar seemit karne ke liye kapde keval 4 saptaah pradarshit karke andhere bhandaaran kaksh mein bheje jaayenge.",
+        "reference": "Kam roshni aur niyantrit aardrata naazuk kapdon ko nuksaan hone ka jokhim ghataati hain. Roshni ka asar kam karne ke liye pradarshan 4 saptaah tak seemit hai. Phir kapde andhere bhandaaran kaksh mein rakhe jaate hain.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 3 sentences mein summarize kijiye. Ismein preservation benefit, exhibition constraint aur mitigation include kijiye: Ek museum fragile textiles display karna chahta hai. Long light exposure se colors fade ho sakte hain, isliye low lighting use karta hai. Textiles ka damage kam karne ke liye humidity control hoti hai. Light exposure limit karne ke liye sirf 4 weeks display karke textiles dark storage room mein move kiye jaayenge.",
+        "reference": "Low lighting aur controlled humidity fragile textiles ka damage risk ghataati hain. Light exposure kam karne ke liye display 4 weeks tak limited hai. Phir textiles dark storage room mein rakhe jaate hain.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT100",
+    "task": "summarize",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 3 sentences without adding outside information; cover offline access, synchronization, outdated-content risk and proposed update safeguard: An educational app lets students download lessons and study without internet access. The app synchronizes periodically when a connection is available. Lessons may become outdated between synchronizations. Developers propose showing the revision date and warning students if a lesson has not been updated for 30 days. When back online, students can download revised lessons.",
+        "reference": "Students can download lessons for offline study, with periodic synchronization when connected. Content may become outdated between synchronizations. Developers propose displaying revision dates and warnings for lessons not updated for 30 days, and students can download revisions when online.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 3 వాక్యాల్లో సంగ్రహించండి. ఇందులో అంతర్జాలం లేకుండా చదవడం, సమాచార సమకాలీకరణ, పాత సమాచారం ప్రమాదం, ప్రతిపాదిత నవీకరణ జాగ్రత్త చేర్చండి: ఒక విద్యా అనువర్తనంలో విద్యార్థులు పాఠాలను దించుకుని అంతర్జాలం లేకుండానే చదువుకోవచ్చు. అంతర్జాల అనుసంధానం అందుబాటులో ఉన్నప్పుడు అనువర్తనం క్రమానుగతంగా సమాచారాన్ని సమకాలీకరిస్తుంది. సమకాలీకరణల మధ్య పాఠాలు పాతబడవచ్చు. పాఠం సవరించిన తేదీని చూపించాలని, 30 రోజులు నవీకరించని పాఠం గురించి విద్యార్థులకు హెచ్చరిక ఇవ్వాలని రూపకర్తలు ప్రతిపాదిస్తున్నారు. మళ్లీ అంతర్జాలం అందుబాటులోకి వచ్చినప్పుడు సవరించిన పాఠాలను దించుకోవచ్చు.",
+        "reference": "విద్యార్థులు పాఠాలను దించుకుని అంతర్జాలం లేకుండా చదవవచ్చు; అనుసంధానం ఉన్నప్పుడు క్రమానుగతంగా సమాచారం సమకాలీకరించబడుతుంది. సమకాలీకరణల మధ్య సమాచారం పాతబడవచ్చు. సవరణ తేదీలు చూపడం, 30 రోజులు నవీకరించని పాఠాలకు హెచ్చరిక ఇవ్వడం రూపకర్తల ప్రతిపాదనలు; అంతర్జాలం ఉన్నప్పుడు సవరించిన పాఠాలను దించుకోవచ్చు.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 3 vaakyaallo sangrahinchandi. Indulo Antharjaalam lekundaa chadavadam, samaachaara samakaaleekarana, paatha samaachaaram pramaadam, prathipaaditha naveekarana jaagrattha cherchandi: Oka vidyaa anuvartananlo vidyaarthulu paathaalanu dinchukuni antharjaalam lekundaane chaduvukovachchu. Antharjaala anusandhaanam andubaatulo unnappudu anuvartanam kramaanugathangaa samaachaaraanni samakaaleekaristhundi. Samakaaleekaranala madhya paathaalu paathabadavachchu. Paatham savarinchina thedeeni choopinchaalani, 30 rojulu naveekarinchani paatham gurinchi vidyaarthulaku hechcharika ivvaalani roopakarthalu prathipaadisthunnaaru. Mallee antharjaalam andubaatuloki vachchinappudu savarinchina paathaalanu dinchukovachchu.",
+        "reference": "Vidyaarthulu paathaalanu dinchukuni antharjaalam lekundaa chadavavachchu; anusandhaanam unnappudu kramaanugathangaa samaachaaram samakaaleekarinchabaduthundi. Samakaaleekaranala madhya samaachaaram paathabadavachchu. Savarana thedeelu choopadam, 30 rojulu naveekarinchani paathaalaku hechcharika ivvadam roopakarthala prathipaadanalu; antharjaalam unnappudu savarinchina paathaalanu dinchukovachchu.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 3 sentences lo summarize cheyandi. Indulo offline access, synchronization, outdated content risk, proposed update safeguard include cheyandi: Oka educational app lo students lessons download chesi internet lekundaa study cheyavachchu. Connection available unnappudu app periodically sync avuthundi. Syncs madhya lessons outdated avvachchu. Lesson revision date display cheyaalani, 30 rojulu update kaani lesson ki students ni warn cheyaalani developers propose chesthunnaaru. Mallee online ayinappudu revised lessons download cheyavachchu.",
+        "reference": "Students lessons download chesi offline lo study cheyavachchu; connection unte periodic sync avuthundi. Syncs madhya content outdated avvachchu. Revision dates display cheyadam, 30 rojulu update kaani lessons ki warnings ivvadam developers proposals; online lo revised lessons download cheyavachchu.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 3 வாக்கியங்களில் சுருக்குங்கள். இதில் இணையமில்லாப் பயன்பாடு, ஒத்திசைவு, பழைய உள்ளடக்க அபாயம், பரிந்துரைக்கப்பட்ட புதுப்பிப்புப் பாதுகாப்பு இடம்பெற வேண்டும்: ஒரு கல்விச் செயலி மாணவர்களுக்குப் பாடங்களைப் பதிவிறக்கி இணையமின்றிப் படிக்கும் வசதியை வழங்குகிறது. இணைய இணைப்பு கிடைக்கும்போது செயலி அவ்வப்போது ஒத்திசைக்கிறது. ஒத்திசைவுகளுக்கு இடையில் பாடங்கள் பழையதாகிவிடக்கூடும். திருத்தப்பட்ட தேதியைக் காட்டவும் 30 நாட்களாகப் புதுப்பிக்கப்படாத பாடம் குறித்து மாணவர்களை எச்சரிக்கவும் உருவாக்குநர்கள் முன்மொழிகின்றனர். மீண்டும் இணையம் கிடைக்கும்போது திருத்தப்பட்ட பாடங்களைப் பதிவிறக்கலாம்.",
+        "reference": "மாணவர்கள் பாடங்களைப் பதிவிறக்கி இணையமின்றிப் படிக்கலாம்; இணைய இணைப்பின்போது அவ்வப்போது ஒத்திசைவு நடைபெறும். ஒத்திசைவுகளுக்கு இடையில் உள்ளடக்கம் பழையதாகிவிடக்கூடும். திருத்தத் தேதிகளையும் 30 நாட்களாகப் புதுப்பிக்கப்படாத பாடங்களுக்கான எச்சரிக்கைகளையும் காட்ட உருவாக்குநர்கள் முன்மொழிகின்றனர்; இணையம் கிடைக்கும்போது திருத்திய பாடங்களைப் பதிவிறக்கலாம்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 3 vaakkiyangalil surukkungal. Idhil Inaiyamillaap payanpaadu, oththisaivu, pazhaiya ulladakka abaayam, parindhuraikkappatta pudhuppippup paadhugaappu idampera vendum: Oru kalvich seyali maanavargalukkup paadangalaip padhivirakki inaiyamindrip padikkum vasadhiyai vazhangugiradhu. Inaiya inaippu kidaikkumbodhu seyali avvappodhu oththisaikkiradhu. Oththisaivugalukku idaiyil paadangal pazhaiyadhaagividakkoodum. Thiruththappatta thedhiyaik kaattavum 30 naatkalaagap pudhuppikkappadaadha paadam kuriththu maanavargalai echcharikkavum uruvaakkunargal munmozhigindranar. Meendum inaiyam kidaikkumbodhu thiruththappatta paadangalaip padhivirakkalaam.",
+        "reference": "Maanavargal paadangalaip padhivirakki inaiyamindrip padikkalaam; inaiya inaippinbodhu avvappodhu oththisaivu nadaiperum. Oththisaivugalukku idaiyil ulladakkam pazhaiyadhaagividakkoodum. Thiruththath thedhigalaiyum 30 naatkalaagap pudhuppikkappadaadha paadangalukkaana echcharikkaigalaiyum kaatta uruvaakkunargal munmozhigindranar; inaiyam kidaikkumbodhu thiruththiya paadangalaip padhivirakkalaam.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 3 sentences la summarize pannunga. Idhula offline access, synchronization, outdated content risk, proposed update safeguard include pannunga: Oru educational app la students lessons download panni internet illaama padikkalaam. Connection kidaikkumbodhu app periodic ah sync aagum. Syncs naduvula lessons outdated aagalaam. Revision date show pannavum 30 naalaa update aagaadha lesson ku students ah warn pannavum developers propose pannuraanga. Marubadiyum online aagumbodhu revised lessons download pannalaam.",
+        "reference": "Students lessons download panni offline la padikkalaam; connection irukkumbodhu periodic sync aagum. Syncs naduvula content outdated aagalaam. Revision dates um 30 naalaa update aagaadha lessons ku warnings um show panna developers propose pannuraanga; online la revised lessons download pannalaam.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 3 वाक्यों में सार लिखिए। इसमें ऑफ़लाइन अध्ययन, समकालिकरण, सामग्री पुरानी होने का जोखिम और प्रस्तावित अद्यतन सावधानी शामिल कीजिए: एक शैक्षिक ऐप विद्यार्थियों को पाठ डाउनलोड करके इंटरनेट के बिना पढ़ने देता है। कनेक्शन उपलब्ध होने पर ऐप समय-समय पर डेटा का समकालिकरण करता है। समकालिकरण के बीच पाठ पुराने हो सकते हैं। विकासकर्ता संशोधन की तारीख दिखाने और 30 दिनों से अद्यतन न हुए पाठ के बारे में विद्यार्थियों को चेतावनी देने का प्रस्ताव रखते हैं। फिर से इंटरनेट मिलने पर विद्यार्थी संशोधित पाठ डाउनलोड कर सकते हैं।",
+        "reference": "विद्यार्थी पाठ डाउनलोड करके ऑफ़लाइन पढ़ सकते हैं और कनेक्शन मिलने पर समय-समय पर समकालिकरण होता है। समकालिकरण के बीच सामग्री पुरानी हो सकती है। विकासकर्ताओं का प्रस्ताव है कि संशोधन की तारीख और 30 दिनों से अद्यतन न हुए पाठ की चेतावनी दिखाई जाए; इंटरनेट मिलने पर संशोधित पाठ डाउनलोड किए जा सकते हैं।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 3 vaakyon mein saar likhiye. Ismein Offline adhyayan, samkaalikaran, saamagri puraani hone ka jokhim aur prastaavit adyatan saavadhaani shaamil kijiye: Ek shaikshik app vidyaarthiyon ko paath download karke internet ke bina padhne deta hai. Connection uplabdh hone par app samay-samay par data ka samkaalikaran karta hai. Samkaalikaran ke beech paath puraane ho sakte hain. Vikaaskarta sanshodhan ki taareekh dikhaane aur 30 dinon se adyatan na hue paath ke baare mein vidyaarthiyon ko chetaavni dene ka prastaav rakhte hain. Phir se internet milne par vidyaarthi sanshodhit paath download kar sakte hain.",
+        "reference": "Vidyaarthi paath download karke offline padh sakte hain aur connection milne par samay-samay par samkaalikaran hota hai. Samkaalikaran ke beech saamagri puraani ho sakti hai. Vikaaskartaaon ka prastaav hai ki sanshodhan ki taareekh aur 30 dinon se adyatan na hue paath ki chetaavni dikhaai jaaye; internet milne par sanshodhit paath download kiye ja sakte hain.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 3 sentences mein summarize kijiye. Ismein offline access, synchronization, outdated content risk aur proposed update safeguard include kijiye: Ek educational app students ko lessons download karke bina internet ke study karne deta hai. Connection available hone par app periodically sync hota hai. Syncs ke beech lessons outdated ho sakte hain. Developers revision date show karne aur 30 din se update na hue lesson par students ko warn karne ka proposal dete hain. Dobara online hone par students revised lessons download kar sakte hain.",
+        "reference": "Students lessons download karke offline study kar sakte hain aur connection milne par periodic sync hota hai. Syncs ke beech content outdated ho sakta hai. Developers revision dates aur 30 din se update na hue lessons ki warnings show karna propose karte hain; online hone par revised lessons download kiye ja sakte hain.",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT101",
+    "task": "summarize",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Summarize in exactly 3 sentences without adding outside information; cover the alert benefit, costs and false alarms, and mandatory manual confirmation: Sensors installed on building pipes send alerts when they detect unusual water flow. The alerts help staff notice possible leaks earlier. Installing the sensors involves costs. Normal changes in water flow can also cause false alarms. Staff must manually confirm a leak before arranging repairs.",
+        "reference": "Unusual water-flow alerts help staff notice possible leaks earlier. Sensors have installation costs, and normal flow changes can trigger false alarms. Staff must manually confirm a leak before arranging repairs.",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "బయటి సమాచారాన్ని జోడించకుండా సరిగ్గా 3 వాక్యాల్లో సంగ్రహించండి. ఇందులో హెచ్చరికల ప్రయోజనం, ఖర్చులు, తప్పుడు హెచ్చరికలు, స్వయంగా నిర్ధారించాల్సిన నియమం చేర్చండి: భవనంలోని నీటి గొట్టాలకు అమర్చిన సంవేదకాలు అసాధారణ నీటి ప్రవాహాన్ని గుర్తించినప్పుడు హెచ్చరికలు పంపుతాయి. సాధ్యమైన లీకేజీలను సిబ్బంది ముందుగానే గుర్తించడానికి హెచ్చరికలు సహాయపడతాయి. సంవేదకాలను అమర్చడానికి ఖర్చవుతుంది. సాధారణ నీటి ప్రవాహ మార్పుల వల్ల కూడా తప్పుడు హెచ్చరికలు రావచ్చు. మరమ్మతులకు ఏర్పాట్లు చేసే ముందు సిబ్బంది స్వయంగా పరిశీలించి లీకేజీని నిర్ధారించాలి.",
+        "reference": "అసాధారణ నీటి ప్రవాహ హెచ్చరికలు సాధ్యమైన లీకేజీలను ముందుగా గుర్తించడానికి సిబ్బందికి సహాయపడతాయి. సంవేదకాల అమరికకు ఖర్చవుతుంది, సాధారణ ప్రవాహ మార్పులతో తప్పుడు హెచ్చరికలు రావచ్చు. మరమ్మతులకు ఏర్పాట్లు చేసే ముందు సిబ్బంది స్వయంగా పరిశీలించి లీకేజీని నిర్ధారించాలి.",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Bayati samaachaaraanni jodinchakundaa sariggaa 3 vaakyaallo sangrahinchandi. Indulo Hechcharikala prayojanam, kharchulu, thappudu hechcharikalu, swayamgaa nirdhaarinchaalsina niyamam cherchandi: Bhavanamloni neeti gottaalaku amarchina samvedakaalu asaadhaarana neeti pravaahaanni gurthinchinappudu hechcharikalu pamputhaayi. Saadhyamaina leakageelanu sibbandi mundugaane gurthinchadaaniki hechcharikalu sahaayapadathaayi. Samvedakaalanu amarchadaaniki kharchavuthundi. Saadhaarana neeti pravaaha maarpula valla koodaa thappudu hechcharikalu raavachchu. Marammatthulaku erpaatlu chese mundu sibbandi swayamgaa pariseelinchi leakageeni nirdhaarinchaali.",
+        "reference": "Asaadhaarana neeti pravaaha hechcharikalu saadhyamaina leakageelanu mundugaa gurthinchadaaniki sibbandiki sahaayapadathaayi. Samvedakaala amarikaku kharchavuthundi, saadhaarana pravaaha maarpulatho thappudu hechcharikalu raavachchu. Marammatthulaku erpaatlu chese mundu sibbandi swayamgaa pariseelinchi leakageeni nirdhaarinchaali.",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Outside information add cheyakundaa exactly 3 sentences lo summarize cheyandi. Indulo alert benefit, installation costs and false alarms, mandatory manual confirmation include cheyandi: Building water pipes ki install chesina sensors unusual water flow detect chesthe alerts pampisthaayi. Possible leaks ni staff early gaa notice cheyadaaniki alerts help chesthaayi. Sensors install cheyadaaniki costs untaayi. Normal water flow changes valla koodaa false alarms raavachchu. Repairs arrange chese mundu staff manually check chesi leak confirm cheyaali.",
+        "reference": "Unusual water flow alerts possible leaks ni staff early gaa notice cheyadaaniki help chesthaayi. Sensors installation costs untaayi, normal flow changes valla false alarms raavachchu. Repairs arrange chese mundu staff manually check chesi leak confirm cheyaali.",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "வெளித் தகவலைச் சேர்க்காமல் சரியாக 3 வாக்கியங்களில் சுருக்குங்கள். இதில் எச்சரிக்கையின் பயன், செலவுகள் மற்றும் தவறான எச்சரிக்கைகள், நேரடிச் சரிபார்ப்பின் கட்டாயம் இடம்பெற வேண்டும்: கட்டடக் குழாய்களில் பொருத்தப்பட்ட உணரிகள் வழக்கத்திற்கு மாறான நீரோட்டத்தைக் கண்டறியும்போது எச்சரிக்கைகளை அனுப்புகின்றன. சாத்தியமான கசிவுகளைப் பணியாளர்கள் முன்கூட்டியே கவனிக்க இந்த எச்சரிக்கைகள் உதவுகின்றன. உணரிகளை நிறுவுவதற்குச் செலவாகும். நீரோட்டத்தின் சாதாரண மாற்றங்களாலும் தவறான எச்சரிக்கைகள் ஏற்படலாம். பழுதுபார்ப்புக்கு ஏற்பாடு செய்யும் முன் பணியாளர்கள் நேரடியாகச் சோதித்துக் கசிவை உறுதிப்படுத்த வேண்டும்.",
+        "reference": "வழக்கத்திற்கு மாறான நீரோட்ட எச்சரிக்கைகள் சாத்தியமான கசிவுகளை முன்கூட்டியே கவனிக்கப் பணியாளர்களுக்கு உதவுகின்றன. உணரிகளை நிறுவச் செலவாகும், சாதாரண நீரோட்ட மாற்றங்களால் தவறான எச்சரிக்கைகள் ஏற்படலாம். பழுதுபார்ப்புக்கு ஏற்பாடு செய்யும் முன் பணியாளர்கள் நேரடியாகச் சோதித்துக் கசிவை உறுதிப்படுத்த வேண்டும்.",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Velith thagavalaich serkkaamal sariyaaga 3 vaakkiyangalil surukkungal. Idhil Echcharikkaiyin payan, selavugal matrum thavaraana echcharikkaigal, neradich saripaarppin kattaayam idampera vendum: Kattadak kuzhaaygalil poruththappatta unarigal vazhakkaththirku maaraana neerottaththaik kandariyumbodhu echcharikkaigalai anuppugindrana. Saaththiyamaana kasivugalaip paniyaalargal munkootiye kavanikka indha echcharikkaigal udhavugindrana. Unarigalai niruvuvadharkuch selavaagum. Neerottaththin saadhaarana maatrangalaalum thavaraana echcharikkaigal erpadalaam. Pazhudhupaarppukku erpaadu seiyyum mun paniyaalargal neradiyaagach sodhiththuk kasivai urudhippaduththa vendum.",
+        "reference": "Vazhakkaththirku maaraana neerotta echcharikkaigal saaththiyamaana kasivugalai munkootiye kavanikkap paniyaalargalukku udhavugindrana. Unarigalai niruvach selavaagum, saadhaarana neerotta maatrangalaal thavaraana echcharikkaigal erpadalaam. Pazhudhupaarppukku erpaadu seiyyum mun paniyaalargal neradiyaagach sodhiththuk kasivai urudhippaduththa vendum.",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Outside information add pannaama exactly 3 sentences la summarize pannunga. Idhula alert benefit, installation costs and false alarms, mandatory manual confirmation include pannunga: Building pipes la install pannina sensors unusual water flow detect pannumbodhu alerts anuppum. Possible leaks ah staff seekkiramaa notice panna alerts help pannum. Sensors install panna cost irukku. Normal water flow changes naalayum false alarms varalaam. Repairs arrange panradhukku munnaadi staff manually check panni leak ah confirm pannanum.",
+        "reference": "Unusual water flow alerts possible leaks ah staff seekkiramaa notice panna help pannum. Sensors ku installation cost irukku, normal flow changes naala false alarms varalaam. Repairs arrange panradhukku munnaadi staff manually check panni leak ah confirm pannanum.",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "बाहरी जानकारी जोड़े बिना ठीक 3 वाक्यों में सार लिखिए। इसमें चेतावनी का लाभ, खर्च और ग़लत चेतावनियाँ तथा स्वयं जाँचकर पुष्टि करने की अनिवार्यता शामिल कीजिए: इमारत की पाइपों पर लगे संवेदक पानी का असामान्य प्रवाह पहचानने पर चेतावनी भेजते हैं। इनसे कर्मचारियों को संभावित रिसाव का जल्दी पता लगाने में मदद मिलती है। संवेदक लगाने का खर्च होता है। सामान्य प्रवाह में बदलाव से भी ग़लत चेतावनियाँ आ सकती हैं। मरम्मत का प्रबंध करने से पहले कर्मचारियों को स्वयं जाँचकर रिसाव की पुष्टि करनी होगी।",
+        "reference": "पानी के असामान्य प्रवाह की चेतावनियाँ कर्मचारियों को संभावित रिसाव का जल्दी पता लगाने में मदद करती हैं। संवेदक लगाने का खर्च होता है और सामान्य प्रवाह में बदलाव से ग़लत चेतावनियाँ आ सकती हैं। मरम्मत का प्रबंध करने से पहले कर्मचारियों को स्वयं जाँचकर रिसाव की पुष्टि करनी होगी।",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Baahari jaankaari jode bina theek 3 vaakyon mein saar likhiye. Ismein Chetaavni ka laabh, kharch aur galat chetaavniyaan tatha swayam jaanchkar pushti karne ki anivaaryata shaamil kijiye: Imaarat ki pipeon par lage samvedak paani ka asaamaanya pravaah pehchaanne par chetaavni bhejte hain. Inse karmachaariyon ko sambhaavit risaav ka jaldi pata lagaane mein madad milti hai. Samvedak lagaane ka kharch hota hai. Saamaanya pravaah mein badlaav se bhi galat chetaavniyaan aa sakti hain. Marammat ka prabandh karne se pehle karmachaariyon ko swayam jaanchkar risaav ki pushti karni hogi.",
+        "reference": "Paani ke asaamaanya pravaah ki chetaavniyaan karmachaariyon ko sambhaavit risaav ka jaldi pata lagaane mein madad karti hain. Samvedak lagaane ka kharch hota hai aur saamaanya pravaah mein badlaav se galat chetaavniyaan aa sakti hain. Marammat ka prabandh karne se pehle karmachaariyon ko swayam jaanchkar risaav ki pushti karni hogi.",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Outside information add kiye bina exactly 3 sentences mein summarize kijiye. Ismein alert benefit, installation costs aur false alarms, mandatory manual confirmation include kijiye: Building pipes par install kiye gaye sensors unusual water flow detect karne par alerts bhejte hain. Alerts staff ko possible leaks jaldi notice karne mein help karte hain. Sensors install karne ka cost hota hai. Normal water flow changes se bhi false alarms aa sakte hain. Repairs arrange karne se pehle staff ko manually check karke leak confirm karna hoga.",
+        "reference": "Unusual water flow alerts staff ko possible leaks jaldi notice karne mein help karte hain. Sensors ki installation cost hoti hai aur normal flow changes se false alarms aa sakte hain. Repairs arrange karne se pehle staff ko manually check karke leak confirm karna hoga.",
+        "reference_type": "short_answer"
+      }
+    }
+  }
+]
