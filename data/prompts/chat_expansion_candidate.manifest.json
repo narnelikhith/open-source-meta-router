@@ -1,0 +1,45 @@
+{
+  "manifest_version": 1,
+  "dataset_version": "multilingual_full_candidate",
+  "dataset_file": "chat_expansion_candidate.jsonl",
+  "schema_versions": [
+    2
+  ],
+  "generator_model": "ChatGPT",
+  "generator_version": null,
+  "generation_date": "2026-12-30",
+  "generation_prompt_version": "expansion_chat_2026_12_30",
+  "manifest_created_at": "2026-12-30T09:11:54.625520+00:00",
+  "split_seed": 42,
+  "intent_count": 12,
+  "prompt_count": 120,
+  "target_intents": 150,
+  "target_prompts": 1500,
+  "language_counts": {
+    "en": 12,
+    "hi": 36,
+    "ta": 36,
+    "te": 36
+  },
+  "task_counts": {
+    "chat": 120
+  },
+  "form_counts": {
+    "english": 12,
+    "codemixed": 36,
+    "native": 36,
+    "romanized": 36
+  },
+  "split_counts": {
+    "test": 50,
+    "train": 60,
+    "val": 10
+  },
+  "provenance_counts": {
+    "machine": 120
+  },
+  "review_status_counts": {
+    "unreviewed": 120
+  },
+  "dataset_sha256": "f6cc623dac747d3f1ad00e185d69902c71a37a2a22590c5cb1fa6754d2234b0f"
+}

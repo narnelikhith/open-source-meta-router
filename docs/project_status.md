@@ -10,11 +10,11 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `4e9e5f9` (Git line-ending
-  fix); V5: `5cba148` (661/661 Windows tests); V4: `664208e`.
+- Latest owner-confirmed GitHub checkpoint: `d150a97` (full expansion
+  plan, 664/664 Windows tests); `4e9e5f9` (Git line-ending fix); V5: `5cba148` (661/661 Windows tests); V4: `664208e`.
   Review infrastructure: `b49311c`; roadmap: `37b5bd2`; V3: `5446946`;
   V2: `542b4d0`. V4 and V5 were both pushed successfully.
-- Current candidate: `data/prompts/multilingual_expanded_v5_candidate.jsonl`.
+- Historical base candidate: `data/prompts/multilingual_expanded_v5_candidate.jsonl`.
   SHA-256: `ea9a8160c3948656a25c3ae2bb42359faadf4fbb2af183ab02ba04fe4a89737e`.
   V4 remains unchanged, SHA-256:
   `0f4ac57fb8607f46fe6f0924c6122d3a65b722b832d97b63259d067fba15dbfb`.
@@ -50,7 +50,11 @@ Do not equate passing tests with completed research.
   documented in [V5 review](dataset_review_v5.md). Historical V4 coverage
   is fingerprint-bound and is not V5 annotation coverage.
 - The full allocation and 90 intent briefs are prepared. The additional
-  900 prompts are pending authoring and validation.
+  900 prompts were planned. The first 12-intent chat batch adds 120
+  candidate prompts; 720/1500 prompts (48% of the size target) now exist
+  across V5 and that batch. 78 more intents (780 prompts) remain.
+  See [chat expansion](chat_expansion.md). Owner-side installation and
+  new-batch independent review are pending.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -87,7 +91,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared, 900 prompts still pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; first 120 new chat prompts authored; 780 prompts still pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -115,13 +119,13 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `4e9e5f9`. Next:
+The owner-confirmed baseline is `d150a97`. Next:
 
-1. Verify and commit the full allocation and intent briefs. The existing
-   V5 dataset is immutable. See [expansion plan](dataset_expansion_plan.md).
-2. Author 90 additional intent groups in task batches, with English
-   controls, accurate references and nine Indic variants per intent.
-   Preserve the committed allocation and inspect duplicate topics.
+1. Install, validate and commit the first chat expansion batch. The
+   full allocation/briefs are already committed. V5 remains immutable.
+2. Author the remaining 78 intent groups in six task batches, with
+   English controls, accurate references and nine Indic variants per
+   intent. Preserve the committed allocation and inspect duplicate topics.
 3. Validate the 1,500-prompt candidate and assess linguistic and technical
    quality. Collect independent review where possible and state any
    limitation. Keep historical review evidence versioned.
