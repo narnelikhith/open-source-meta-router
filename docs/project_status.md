@@ -10,7 +10,8 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `dbcf1c2` (translation expansion,
+- Latest owner-confirmed GitHub checkpoint: `00bfc42` (reasoning expansion,
+  704/704 Windows tests); `dbcf1c2` (translation expansion,
   687/687 Windows tests); `82e7630` (summarization expansion,
   677/677 Windows tests); `5400c19` (factual expansion,
   672/672 Windows tests); `4ad1df2` (chat expansion, 668/668 Windows tests); `d150a97` (full expansion plan,
@@ -25,9 +26,9 @@ Do not equate passing tests with completed research.
   `e501b658637b5b1011e8438346796de3ecad3c39d72b0e7e6cc4262bea2370eb`.
   V2 SHA-256:
   `229b2a32f60f06174b4a85c73ced382967b8828cf645497d14cb440980ec59e2`.
-- 60 intent groups, 600 records, 420/90/90 train/validation/test;
-  target is 150 intents, 1,500 records including controls. Dataset size is
-  40% of target, not 40% overall project completion.
+- Historical V5 base: 60 intent groups, 600 records, 420/90/90 train/validation/test;
+  target is 150 intents, 1,500 records including controls. The base alone
+  represents 40% of the size target, not overall project completion.
 - V3 source review: 205 fingerprint- and row-bound AI-assisted annotations
   (166 accept, 29 proposed corrections, ten uncertain INT037 rows).
   V4 reconciles all 205 with no duplicate/conflicting decisions; 62 changed
@@ -52,18 +53,22 @@ Do not equate passing tests with completed research.
   passed on Windows. A targeted AI-assisted recheck of both edits is
   documented in [V5 review](dataset_review_v5.md). Historical V4 coverage
   is fingerprint-bound and is not V5 annotation coverage.
-- The full allocation and 90 intent briefs are prepared. The chat, factual,
-  summarization, translation and reasoning batches each add 12 intents and
-  120 candidate prompts; 1200/1500 prompts (80% of the size target) now exist
-  across V5 and the five batches. 30 additional intents (300 prompts) remain.
+- The full allocation and 90 intent briefs are prepared. The five
+  chat/factual/summarization/translation/reasoning batches add 60 intents
+  and 600 prompts; mathematics adds 15 intents and 150 prompts.
+  Across V5 and six expansion batches, 1,350/1,500 prompts (90% of the
+  size target) now exist. 15 coding intents (150 prompts) remain.
   See [chat expansion](chat_expansion.md), [factual expansion](factual_expansion.md),
   [summarization expansion](summarization_expansion.md),
-  [translation expansion](translation_expansion.md) and
-  [reasoning expansion](reasoning_expansion.md). Translation includes all
-  twelve directed pairs and an instruction-independent payload audit.
-  Reasoning adds twelve executable reference solution checks and tests
-  shared numeric/table facts across all variants. Reasoning installation
-  and independent linguistic review remain pending.
+  [translation expansion](translation_expansion.md),
+  [reasoning expansion](reasoning_expansion.md), and
+  [mathematics expansion](mathematics_expansion.md). Translation includes
+  all twelve directed pairs and an instruction-independent payload audit.
+  Reasoning adds twelve executable reference solution checks. Mathematics
+  adds 15 exact reference computations, signed numeric payload and unit/
+  constraint checks. Combined validation covers 1,350 records and the
+  lexical audit records zero findings across 510,200 cross-split pairs.
+  Mathematics installation and independent linguistic review remain pending.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -100,7 +105,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 600 new chat/factual/summarization/translation/reasoning prompts authored; 300 prompts still pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 750 new chat/factual/summarization/translation/reasoning/math prompts authored; 150 coding prompts pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -128,14 +133,15 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `dbcf1c2`. Next:
+The owner-confirmed baseline is `00bfc42`. Next:
 
-1. Install, validate and commit the reasoning expansion batch. The
-   full allocation/briefs, chat, factual, summarization and translation batches
-   are already committed. V5 remains immutable.
-2. Author the remaining 30 intent groups in two task batches, with
-   English controls, accurate references and nine Indic variants per
-   intent. Preserve the committed allocation and inspect duplicate topics.
+1. Install, validate and commit the mathematics expansion batch. The full
+   allocation/briefs and chat, factual, summarization, translation and
+   reasoning batches are already committed. V5 remains immutable.
+2. Author the remaining 15 coding intent groups (INT141–INT155), with
+   executable reference tests, edge cases, precise constraints, English
+   controls and nine Indic variants per intent. Preserve the committed
+   allocation and inspect duplicate topics.
 3. Validate the 1,500-prompt candidate and assess linguistic and technical
    quality. Collect independent review where possible and state any
    limitation. Keep historical review evidence versioned.

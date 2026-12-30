@@ -1,0 +1,295 @@
+{
+  "INT126": {
+    "kind": "fraction_subtract",
+    "facts": {
+      "left": [
+        7,
+        12
+      ],
+      "right": [
+        1,
+        8
+      ]
+    },
+    "expected": "11/24",
+    "unit": "dimensionless",
+    "format": "simplified_fraction",
+    "numbers": [
+      "7",
+      "12",
+      "1",
+      "8"
+    ],
+    "expression": "7/12 − 1/8"
+  },
+  "INT127": {
+    "kind": "convert_volume",
+    "facts": {
+      "litres": "2.75",
+      "ml_per_litre": 1000
+    },
+    "expected": "2750",
+    "unit": "millilitres",
+    "format": "integer",
+    "numbers": [
+      "1000",
+      "2.75"
+    ]
+  },
+  "INT128": {
+    "kind": "mean",
+    "facts": {
+      "observations": [
+        12,
+        18,
+        21,
+        29,
+        35
+      ]
+    },
+    "expected": "23",
+    "unit": "dimensionless",
+    "format": "integer",
+    "numbers": [
+      "12",
+      "18",
+      "21",
+      "29",
+      "35"
+    ]
+  },
+  "INT129": {
+    "kind": "square_perimeter",
+    "facts": {
+      "side_cm": "13.5"
+    },
+    "expected": "54",
+    "unit": "centimetres",
+    "format": "integer",
+    "numbers": [
+      "13.5"
+    ]
+  },
+  "INT130": {
+    "kind": "power_division",
+    "facts": {
+      "base": 2,
+      "numerator_exponent": 6,
+      "denominator_exponent": 2
+    },
+    "expected": "16",
+    "unit": "dimensionless",
+    "format": "integer",
+    "numbers": [
+      "2",
+      "6",
+      "2",
+      "2"
+    ],
+    "expression": "2^6 / 2^2"
+  },
+  "INT131": {
+    "kind": "next_coincidence",
+    "facts": {
+      "periods_minutes": [
+        18,
+        24
+      ],
+      "start_together": true
+    },
+    "expected": "72",
+    "unit": "minutes",
+    "format": "integer",
+    "numbers": [
+      "18",
+      "24"
+    ]
+  },
+  "INT132": {
+    "kind": "annulus_area",
+    "facts": {
+      "outer_radius_cm": 7,
+      "inner_radius_cm": 3,
+      "concentric": true
+    },
+    "expected": "40*pi",
+    "unit": "square_centimetres",
+    "format": "exact_pi",
+    "numbers": [
+      "7",
+      "3"
+    ]
+  },
+  "INT133": {
+    "kind": "distinct_permutations",
+    "facts": {
+      "word": "BALLOON",
+      "use_all_letters": true,
+      "identical_indistinguishable": true
+    },
+    "expected": "1260",
+    "unit": "arrangements",
+    "format": "integer",
+    "numbers": [],
+    "expression": "BALLOON"
+  },
+  "INT134": {
+    "kind": "combined_rates",
+    "facts": {
+      "pump_hours": [
+        6,
+        4
+      ],
+      "initial_fraction": "0",
+      "outflow_rate": "0",
+      "constant_rates": true,
+      "simultaneous": true
+    },
+    "expected": "12/5",
+    "unit": "hours",
+    "format": "simplified_fraction",
+    "numbers": [
+      "6",
+      "4"
+    ]
+  },
+  "INT135": {
+    "kind": "median",
+    "facts": {
+      "data": [
+        3,
+        8,
+        10,
+        12,
+        25,
+        30
+      ],
+      "append": 17
+    },
+    "expected": "12",
+    "unit": "dimensionless",
+    "format": "integer",
+    "numbers": [
+      "3",
+      "8",
+      "10",
+      "12",
+      "25",
+      "30",
+      "17"
+    ]
+  },
+  "INT136": {
+    "kind": "hypergeometric",
+    "facts": {
+      "green": 5,
+      "yellow": 7,
+      "draws": 3,
+      "exact_green": 2,
+      "replacement": false,
+      "uniform": true
+    },
+    "expected": "7/22",
+    "unit": "probability",
+    "format": "simplified_fraction",
+    "numbers": [
+      "5",
+      "7",
+      "3",
+      "2"
+    ]
+  },
+  "INT137": {
+    "kind": "modular_power",
+    "facts": {
+      "base": 7,
+      "exponent": 202,
+      "divisor": 13
+    },
+    "expected": "4",
+    "unit": "dimensionless",
+    "format": "integer",
+    "numbers": [
+      "7",
+      "202",
+      "13"
+    ],
+    "expression": "7^202"
+  },
+  "INT138": {
+    "kind": "expected_score",
+    "facts": {
+      "face_scores": [
+        4,
+        4,
+        1,
+        1,
+        -2,
+        -2
+      ],
+      "fair": true,
+      "rolls": 1
+    },
+    "expected": "1",
+    "unit": "points_per_roll",
+    "format": "integer",
+    "numbers": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "4",
+      "1",
+      "5",
+      "6",
+      "−2"
+    ]
+  },
+  "INT139": {
+    "kind": "triangle_area",
+    "facts": {
+      "vertices": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    "expected": "19/2",
+    "unit": "square_units",
+    "format": "simplified_fraction",
+    "numbers": [
+      "1",
+      "2",
+      "5",
+      "3",
+      "2",
+      "7"
+    ],
+    "expression": "(1, 2), (5, 3), (2, 7)"
+  },
+  "INT140": {
+    "kind": "geometric_sum",
+    "facts": {
+      "first_term": 3,
+      "ratio": 2,
+      "terms": 8
+    },
+    "expected": "765",
+    "unit": "dimensionless",
+    "format": "integer",
+    "numbers": [
+      "3",
+      "2",
+      "8"
+    ]
+  }
+}

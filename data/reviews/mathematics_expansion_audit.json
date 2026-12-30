@@ -1,0 +1,47 @@
+{
+  "audit_version": 1,
+  "prompt_count": 1350,
+  "intent_count": 135,
+  "similarity_threshold": 0.9,
+  "minimum_near_duplicate_length": 20,
+  "cross_split_pairs": 510200,
+  "intent_overlap": [],
+  "exact_duplicates": [],
+  "normalized_duplicates": [],
+  "near_duplicates": [],
+  "finding_counts": {
+    "intent_overlap": 0,
+    "exact_duplicates": 0,
+    "normalized_duplicates": 0,
+    "near_duplicates": 0
+  },
+  "dataset_file": "V5 + chat + factual + summarization + translation + reasoning + mathematics (concatenation)",
+  "dataset_sha256": "aa35b21eaa975a87cb9c29242504b123c0d341880d8896aaa3e7be7a7c4bcd75",
+  "component_sha256": {
+    "multilingual_expanded_v5_candidate.jsonl": "ea9a8160c3948656a25c3ae2bb42359faadf4fbb2af183ab02ba04fe4a89737e",
+    "chat_expansion_candidate.jsonl": "f6cc623dac747d3f1ad00e185d69902c71a37a2a22590c5cb1fa6754d2234b0f",
+    "factual_expansion_candidate.jsonl": "a1bded815f6aff46d98d383503de927732b0e184ae34e3fbdf73c89314b0d23c",
+    "summarization_expansion_candidate.jsonl": "e7f9584c1e9ec1af4e6ea369e3adc9a6655f2448a9db72c9d05951d3aa81e73a",
+    "translation_expansion_candidate.jsonl": "56e20be0af591ffa7aa3bc8ce275e4fe352a7052956186b2ddfafd4ccf153013",
+    "reasoning_expansion_candidate.jsonl": "fdd4767f8c941ec7641d755fcfa064d900c170ce141ba798e917106dfcec89ab",
+    "mathematics_expansion_candidate.jsonl": "46ff5f6c1fe9fe25560e9f809257b9cb6a985f2e216002fb505d16313e888e9b"
+  },
+  "translation_content_audit": {
+    "audit_version": 1,
+    "similarity_threshold": 0.9,
+    "minimum_near_duplicate_length": 20,
+    "cross_split_pairs": 432,
+    "intent_overlap": [],
+    "exact_duplicates": [],
+    "normalized_duplicates": [],
+    "near_duplicates": [],
+    "finding_counts": {
+      "intent_overlap": 0,
+      "exact_duplicates": 0,
+      "normalized_duplicates": 0,
+      "near_duplicates": 0
+    },
+    "payload_count": 40,
+    "translation_intent_count": 20
+  }
+}
