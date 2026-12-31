@@ -1,0 +1,40 @@
+{
+  "audit_version": 1,
+  "cross_split_pairs": 640800,
+  "dataset_file": "multilingual_corrected_candidate.jsonl",
+  "dataset_sha256": "a16c65781bb4d9e6b5a0ba893fe326b1c4573b27cc05ad803a26ee22691c9849",
+  "exact_duplicates": [],
+  "finding_counts": {
+    "exact_duplicates": 0,
+    "intent_overlap": 0,
+    "near_duplicates": 0,
+    "normalized_duplicates": 0
+  },
+  "intent_count": 150,
+  "intent_overlap": [],
+  "minimum_near_duplicate_length": 20,
+  "near_duplicates": [],
+  "normalized_duplicates": [],
+  "parent_dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "prompt_count": 1500,
+  "semantic_leakage_adjudication_complete": false,
+  "similarity_threshold": 0.9,
+  "translation_content_audit": {
+    "audit_version": 1,
+    "cross_split_pairs": 432,
+    "exact_duplicates": [],
+    "finding_counts": {
+      "exact_duplicates": 0,
+      "intent_overlap": 0,
+      "near_duplicates": 0,
+      "normalized_duplicates": 0
+    },
+    "intent_overlap": [],
+    "minimum_near_duplicate_length": 20,
+    "near_duplicates": [],
+    "normalized_duplicates": [],
+    "payload_count": 40,
+    "similarity_threshold": 0.9,
+    "translation_intent_count": 20
+  }
+}

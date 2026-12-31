@@ -1,0 +1,156 @@
+{
+  "changed_field_counts": {
+    "reference": 11,
+    "text": 10
+  },
+  "changed_fields": 21,
+  "changed_intent_context_record_ids": [
+    "INT023_en_english",
+    "INT023_hi_codemixed",
+    "INT023_hi_native",
+    "INT023_hi_romanized",
+    "INT023_ta_codemixed",
+    "INT023_ta_native",
+    "INT023_ta_romanized",
+    "INT023_te_codemixed",
+    "INT023_te_native",
+    "INT023_te_romanized",
+    "INT142_en_english",
+    "INT142_hi_codemixed",
+    "INT142_hi_native",
+    "INT142_hi_romanized",
+    "INT142_ta_codemixed",
+    "INT142_ta_native",
+    "INT142_ta_romanized",
+    "INT142_te_codemixed",
+    "INT142_te_native",
+    "INT142_te_romanized"
+  ],
+  "changed_intent_ids": [
+    "INT023",
+    "INT142"
+  ],
+  "changed_record_ids": [
+    "INT023_en_english",
+    "INT142_en_english",
+    "INT142_hi_codemixed",
+    "INT142_hi_native",
+    "INT142_hi_romanized",
+    "INT142_ta_codemixed",
+    "INT142_ta_native",
+    "INT142_ta_romanized",
+    "INT142_te_codemixed",
+    "INT142_te_native",
+    "INT142_te_romanized"
+  ],
+  "current_review_approval_not_inherited": true,
+  "dataset_file": "multilingual_corrected_candidate.jsonl",
+  "dataset_sha256": "a16c65781bb4d9e6b5a0ba893fe326b1c4573b27cc05ad803a26ee22691c9849",
+  "dataset_version": "multilingual_corrected_candidate",
+  "decision_manifest_sha256": "3fd4a4f6c31d8f05c490f9b715f942d52106253041c20d5f61b1404c55dd5410",
+  "difficulty_counts": {
+    "easy": 510,
+    "hard": 460,
+    "medium": 530
+  },
+  "embedding_evidence_parent_only": true,
+  "final_quality_audit_complete": false,
+  "form_counts": {
+    "codemixed": 450,
+    "english": 150,
+    "native": 450,
+    "romanized": 450
+  },
+  "identical_records_not_identical_context_count": 9,
+  "independent_human_verification": false,
+  "intent_count": 150,
+  "language_counts": {
+    "en": 150,
+    "hi": 450,
+    "ta": 450,
+    "te": 450
+  },
+  "manifest_version": 1,
+  "new_embedding_screen_required": true,
+  "original_proposals_applied_or_refined": 11,
+  "original_proposals_deferred": 6,
+  "owner_confirmed_source_commit": "ab373b7",
+  "parent_dataset": "multilingual_full_candidate.jsonl",
+  "parent_dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "prompt_count": 1500,
+  "proposal_manifest_sha256": "252f49d7a3d7734ad6bfa623bc8f4d9d7e083c9add0f860aadf42e06027f73de",
+  "provenance_counts": {
+    "machine": 1500
+  },
+  "record_fingerprints": {
+    "INT023_en_english": {
+      "after": "3bec8b8787b2baa5b79dcf126b9fc973454cc1553156243ef429fdc67b584900",
+      "before": "4022fafe74d7ed14a863bc51b19fed4d9e23a160f655130d7209fc32467563c5"
+    },
+    "INT142_en_english": {
+      "after": "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+      "before": "0d83adc5bff98e466e64e79f990192d3291ea465a32c8c264ef8679dfc82accd"
+    },
+    "INT142_hi_codemixed": {
+      "after": "6334406f0306a4c80fe8d3d791795e9bee750a145f585fa1e8b50bb6f02e5289",
+      "before": "dde5d123d6bbef4b587e554fbeeb1711d1aecedd691673523457b93643d77179"
+    },
+    "INT142_hi_native": {
+      "after": "8ae26823e74e2a3f176c845614f22801a9622ce9a5f3216c80c7f08d0d76ec9e",
+      "before": "b8bd10416a7cd028bcdde4127a43b49cbe7c824fb599666872ce46cd756a6174"
+    },
+    "INT142_hi_romanized": {
+      "after": "69fa7dd3ee912edb74851ac17d7a79124125be84015e2bfb22d4a3f165541f84",
+      "before": "247b36971fd62866a0b50b19fa54473c143d33cc68de1014752e5e4ca661bfa5"
+    },
+    "INT142_ta_codemixed": {
+      "after": "1921e580bdc57f9c30812d4df1268433a59412bc72d151eb1076272ee50e167e",
+      "before": "44e87ff748dcb860c89461c88802e2919816d4e40b73a593c254e517dc03b538"
+    },
+    "INT142_ta_native": {
+      "after": "c3e29b9964648f4cc8f23fe0d9d19d48ea517610f32c1098eb1fd6fcca9c363e",
+      "before": "ffec5aca2642ea2110db472dba63ef4dc7178ce95d489243eb879e232e0936f5"
+    },
+    "INT142_ta_romanized": {
+      "after": "3e917035d76d2b4edb5014d73730d5db6add9643fe694c3a6f941ac87fcb5b06",
+      "before": "278a0a6cd11910e80cf595f1bed473eed3df38ca9011128dddcd5d2a0ecb7da6"
+    },
+    "INT142_te_codemixed": {
+      "after": "519f290a87d2f02fc7181cb1a4f24089ac46a5fc38646a032ab638f37984c5fc",
+      "before": "275063179083e162d7b333b14bfe7a5bb98d8d4803544860c2554213c9f2354c"
+    },
+    "INT142_te_native": {
+      "after": "7b564848c53f9f6a6a3c55cf61f8e8ffc11c5d651050a22db43eef8dd7eb164e",
+      "before": "6b8ffc2c45496a8a88273d851dbaaece409ebcf3507fbc2a7611083c023d3e72"
+    },
+    "INT142_te_romanized": {
+      "after": "1b8096a9cbc6706ad665bcd1de866df77090a78c31ba8d36047de1c2d0f38552",
+      "before": "fd19485cb11b8647b956a270241953e2223a989d77c2109f9aad78ac36bbe0a6"
+    }
+  },
+  "reference_type_counts": {
+    "exact": 270,
+    "none": 200,
+    "short_answer": 830,
+    "translation": 200
+  },
+  "review_status_counts": {
+    "unreviewed": 1500
+  },
+  "split_counts": {
+    "test": 480,
+    "train": 840,
+    "val": 180
+  },
+  "status": "candidate_unfrozen",
+  "task_counts": {
+    "chat": 200,
+    "coding": 250,
+    "factual": 200,
+    "math": 250,
+    "reasoning": 200,
+    "summarize": 200,
+    "translate": 200
+  },
+  "unchanged_record_and_context_count": 1480
+}

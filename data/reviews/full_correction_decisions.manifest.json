@@ -1,0 +1,242 @@
+{
+  "dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "decisions": [
+    {
+      "changes": [
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_en_english",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "0d83adc5bff98e466e64e79f990192d3291ea465a32c8c264ef8679dfc82accd"
+        },
+        {
+          "after": "Write a Python 3 function following this specification. Return the result instead of printing it.\ncelsius_to_fahrenheit(c)\nConvert a finite real Celsius value to Fahrenheit using 9*c/5+32. Assume a finite integer or floating-point input for which the exact mathematical result lies within the finite floating-point range. Return a float without additional rounding to decimal places.",
+          "before": "Write a Python 3 function following this specification. Return the result instead of printing it.\ncelsius_to_fahrenheit(c)\nConvert a finite real Celsius value to Fahrenheit using 9*c/5+32. Assume an integer or floating-point input for which this calculation stays within the finite floating-point range; do not round the result.",
+          "field": "text",
+          "prompt_id": "INT142_en_english",
+          "proposal_after": null,
+          "source_record_sha256": "0d83adc5bff98e466e64e79f990192d3291ea465a32c8c264ef8679dfc82accd"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_hi_codemixed",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "dde5d123d6bbef4b587e554fbeeb1711d1aecedd691673523457b93643d77179"
+        },
+        {
+          "after": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ko 9*c/5+32 formula se Fahrenheit mein convert kijiye. Finite integer ya float input maaniye jiska exact mathematical result finite floating-point range mein ho. Decimal places tak extra rounding kiye bina float return kijiye.",
+          "before": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ko 9*c/5+32 formula se Fahrenheit mein convert kijiye. Integer ya float input maaniye jiske liye calculation finite floating-point range mein rahe. Result round mat kijiye.",
+          "field": "text",
+          "prompt_id": "INT142_hi_codemixed",
+          "proposal_after": null,
+          "source_record_sha256": "dde5d123d6bbef4b587e554fbeeb1711d1aecedd691673523457b93643d77179"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_hi_native",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "b8bd10416a7cd028bcdde4127a43b49cbe7c824fb599666872ce46cd756a6174"
+        },
+        {
+          "after": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ncelsius_to_fahrenheit(c)\nसीमित वास्तविक सेल्सियस मान को 9*c/5+32 सूत्र से फ़ारेनहाइट में बदलें। इनपुट ऐसी सीमित पूर्णांक या फ़्लोटिंग पॉइंट संख्या मानें जिसका सटीक गणितीय परिणाम सीमित फ़्लोटिंग पॉइंट परास में हो। दशमलव स्थानों तक अतिरिक्त पूर्णांकन किए बिना फ़्लोटिंग पॉइंट परिणाम लौटाएँ।",
+          "before": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ncelsius_to_fahrenheit(c)\nसीमित वास्तविक सेल्सियस मान को 9*c/5+32 सूत्र से फ़ारेनहाइट में बदलें। इनपुट ऐसा पूर्णांक या फ़्लोटिंग पॉइंट संख्या मानें जिसके लिए गणना सीमित फ़्लोटिंग पॉइंट परास में रहे। परिणाम पर कोई अतिरिक्त पूर्णांकन न करें।",
+          "field": "text",
+          "prompt_id": "INT142_hi_native",
+          "proposal_after": null,
+          "source_record_sha256": "b8bd10416a7cd028bcdde4127a43b49cbe7c824fb599666872ce46cd756a6174"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_hi_romanized",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "247b36971fd62866a0b50b19fa54473c143d33cc68de1014752e5e4ca661bfa5"
+        },
+        {
+          "after": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ncelsius_to_fahrenheit(c)\nSeemit vaastavik Celsius maan ko 9*c/5+32 sootra se Fahrenheit mein badlein. Input aisi seemit poornank ya floating point sankhya maanein jiska sateek ganiteeya parinaam seemit floating point paraas mein ho. Dashamlav sthaanon tak atirikt poornankan kiye bina floating point parinaam lautaayein.",
+          "before": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ncelsius_to_fahrenheit(c)\nSeemit vaastavik Celsius maan ko 9*c/5+32 sootra se Fahrenheit mein badlein. Input aisa poornank ya floating point sankhya maanein jiske liye ganana seemit floating point paraas mein rahe. Parinaam ko round na karein.",
+          "field": "text",
+          "prompt_id": "INT142_hi_romanized",
+          "proposal_after": null,
+          "source_record_sha256": "247b36971fd62866a0b50b19fa54473c143d33cc68de1014752e5e4ca661bfa5"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_ta_codemixed",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "44e87ff748dcb860c89461c88802e2919816d4e40b73a593c254e517dc03b538"
+        },
+        {
+          "after": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ai 9*c/5+32 formula moolama Fahrenheit aa convert pannunga. Input finite integer alladhu float, exact mathematical result finite floating-point range kulla irukkum nu assume pannunga. Decimal places ku extra rounding pannaama float return pannunga.",
+          "before": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ai 9*c/5+32 formula moolama Fahrenheit aa convert pannunga. Input integer alladhu float, calculation finite floating-point range kulla irukkum nu assume pannunga. Result ai round panna vendaam.",
+          "field": "text",
+          "prompt_id": "INT142_ta_codemixed",
+          "proposal_after": null,
+          "source_record_sha256": "44e87ff748dcb860c89461c88802e2919816d4e40b73a593c254e517dc03b538"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_ta_native",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "ffec5aca2642ea2110db472dba63ef4dc7178ce95d489243eb879e232e0936f5"
+        },
+        {
+          "after": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ncelsius_to_fahrenheit(c)\nவரையறுக்கப்பட்ட மெய்யெண் செல்சியஸ் மதிப்பை 9*c/5+32 என்ற சூத்திரத்தால் ஃபாரன்ஹீட்டாக மாற்றுங்கள். உள்ளீடு வரையறுக்கப்பட்ட முழு எண் அல்லது மிதக்கும் புள்ளி எண் என்றும், அதன் துல்லியமான கணித விடை வரையறுக்கப்பட்ட மிதக்கும் புள்ளி வரம்புக்குள் இருக்கும் என்றும் கொள்ளுங்கள். தசம இடங்களுக்கு ஏற்ப கூடுதல் தோராயமாக்கல் செய்யாமல் மிதக்கும் புள்ளி எண்ணைத் திருப்பிக் கொடுங்கள்.",
+          "before": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ncelsius_to_fahrenheit(c)\nவரையறுக்கப்பட்ட மெய்யெண் செல்சியஸ் மதிப்பை 9*c/5+32 என்ற சூத்திரத்தால் ஃபாரன்ஹீட்டாக மாற்றுங்கள். கொடுக்கப்படும் முழு எண் அல்லது மிதக்கும் புள்ளி எண்ணுக்கு இந்தக் கணக்கீடு வரையறுக்கப்பட்ட மிதக்கும் புள்ளி வரம்புக்குள் இருக்கும் எனக் கொள்ளுங்கள். விடையைத் தசம இடங்களுக்கு ஏற்ப தோராயமாக்க வேண்டாம்.",
+          "field": "text",
+          "prompt_id": "INT142_ta_native",
+          "proposal_after": null,
+          "source_record_sha256": "ffec5aca2642ea2110db472dba63ef4dc7178ce95d489243eb879e232e0936f5"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_ta_romanized",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "278a0a6cd11910e80cf595f1bed473eed3df38ca9011128dddcd5d2a0ecb7da6"
+        },
+        {
+          "after": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ncelsius_to_fahrenheit(c)\nVaraiyarukkappatta meyyen Celsius madhippai 9*c/5+32 endra sooththiraththaal Fahrenheit aaga maatrungal. Ulleedu varaiyarukkappatta muzhu en alladhu midhakkum pulli en endrum, adhan thulliyamaana kanidha vidai varaiyarukkappatta midhakkum pulli varambukkul irukkum endrum kollungal. Thasama idangalukku erpa koodudhal thoraayamaakkal seyyaamal midhakkum pulli ennai thiruppi kodungal.",
+          "before": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ncelsius_to_fahrenheit(c)\nVaraiyarukkappatta meyyen Celsius madhippai 9*c/5+32 endra sooththiraththaal Fahrenheit aaga maatrungal. Kodukkappadum muzhu en alladhu midhakkum pulli ennukku indha kanakkeedu varaiyarukkappatta midhakkum pulli varambukkul irukkum ena kollungal. Vidaiyai thasama idangalukku erpa thoraayamaakka vendaam.",
+          "field": "text",
+          "prompt_id": "INT142_ta_romanized",
+          "proposal_after": null,
+          "source_record_sha256": "278a0a6cd11910e80cf595f1bed473eed3df38ca9011128dddcd5d2a0ecb7da6"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_te_codemixed",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "275063179083e162d7b333b14bfe7a5bb98d8d4803544860c2554213c9f2354c"
+        },
+        {
+          "after": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ni 9*c/5+32 formula tho Fahrenheit loki convert cheyandi. Input finite integer ledaa float ani, exact mathematical result finite floating-point range lone untundani assume cheyandi. Decimal places ki additional rounding cheyakundaa float ni return cheyandi.",
+          "before": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ni 9*c/5+32 formula tho Fahrenheit loki convert cheyandi. Input integer ledaa float ani, calculation finite floating-point range lone untundani assume cheyandi. Result ni round cheyakandi.",
+          "field": "text",
+          "prompt_id": "INT142_te_codemixed",
+          "proposal_after": null,
+          "source_record_sha256": "275063179083e162d7b333b14bfe7a5bb98d8d4803544860c2554213c9f2354c"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_te_native",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "6b8ffc2c45496a8a88273d851dbaaece409ebcf3507fbc2a7611083c023d3e72"
+        },
+        {
+          "after": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ncelsius_to_fahrenheit(c)\nపరిమిత వాస్తవ సెల్సియస్ విలువను 9*c/5+32 సూత్రంతో ఫారన్‌హీట్‌లోకి మార్చండి. ఇచ్చిన విలువ పరిమిత పూర్ణాంకం లేదా ఫ్లోటింగ్ పాయింట్ సంఖ్య అని, దాని ఖచ్చితమైన గణిత ఫలితం పరిమిత ఫ్లోటింగ్ పాయింట్ పరిధిలో ఉంటుందని భావించండి. దశాంశ స్థానాలకు అదనంగా రౌండ్ చేయకుండా ఫ్లోటింగ్ పాయింట్ సంఖ్యను తిరిగి ఇవ్వండి.",
+          "before": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ncelsius_to_fahrenheit(c)\nపరిమిత వాస్తవ సెల్సియస్ విలువను 9*c/5+32 సూత్రంతో ఫారన్‌హీట్‌లోకి మార్చండి. ఇచ్చిన పూర్ణాంకం లేదా దశాంశ సంఖ్యకు ఈ గణన పరిమిత ఫ్లోటింగ్ పాయింట్ పరిధిలో ఉంటుందని భావించండి. ఫలితాన్ని రౌండ్ చేయవద్దు.",
+          "field": "text",
+          "prompt_id": "INT142_te_native",
+          "proposal_after": null,
+          "source_record_sha256": "6b8ffc2c45496a8a88273d851dbaaece409ebcf3507fbc2a7611083c023d3e72"
+        },
+        {
+          "after": "def celsius_to_fahrenheit(c):\n    from fractions import Fraction\n    return float(Fraction(c) * 9 / 5 + 32)\n",
+          "before": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+          "field": "reference",
+          "prompt_id": "INT142_te_romanized",
+          "proposal_after": "def celsius_to_fahrenheit(c):\n    return c / 5 * 9 + 32\n",
+          "source_record_sha256": "fd19485cb11b8647b956a270241953e2223a989d77c2109f9aad78ac36bbe0a6"
+        },
+        {
+          "after": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ncelsius_to_fahrenheit(c)\nParimitha vaasthava Celsius viluvanu 9*c/5+32 soothramtho Fahrenheit loki maarchandi. Ichchina viluva parimitha poornaankam ledaa floating point sankhya ani, daani khachchithamaina ganitha phalitham parimitha floating point paridhilo untundani bhaavinchandi. Dasaamsa sthaanalaku adanangaa round cheyakundaa floating point sankhyanu thirigi ivvandi.",
+          "before": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ncelsius_to_fahrenheit(c)\nParimitha vaasthava Celsius viluvanu 9*c/5+32 soothramtho Fahrenheit loki maarchandi. Ichchina poornaankam ledaa dasaamsa sankhyaku ee ganana parimitha floating point paridhilo untundani bhaavinchandi. Phalithaanni round cheyavaddu.",
+          "field": "text",
+          "prompt_id": "INT142_te_romanized",
+          "proposal_after": null,
+          "source_record_sha256": "fd19485cb11b8647b956a270241953e2223a989d77c2109f9aad78ac36bbe0a6"
+        }
+      ],
+      "decision": "applied_with_refinement",
+      "finding_id": "QA001",
+      "original_proposal_count": 10,
+      "reason": "Overflow reproduced at c=5e307 and -5e307. Clarify the exact-result domain across all ten prompts and use exact standard-library rational arithmetic followed by a single float conversion. At the largest valid floating-point input near 9.98718408256842e307, the divide-first proposal differs from the correctly rounded result by one ULP."
+    },
+    {
+      "changes": [
+        {
+          "after": "Solar panels generate electricity from sunlight and can reduce household electricity bills and dependence on fossil fuels.",
+          "before": "Solar panels generate electricity from sunlight, reducing electricity bills and dependence on fossil fuels.",
+          "field": "reference",
+          "prompt_id": "INT023_en_english",
+          "proposal_after": "Solar panels generate electricity from sunlight and can reduce household electricity bills and dependence on fossil fuels.",
+          "source_record_sha256": "4022fafe74d7ed14a863bc51b19fed4d9e23a160f655130d7209fc32467563c5"
+        }
+      ],
+      "decision": "applied_as_proposed",
+      "finding_id": "QA002",
+      "original_proposal_count": 1,
+      "reason": "The passage says can reduce, not that reduction always occurs. Preserve possibility and household scope in the English summary."
+    },
+    {
+      "changes": [],
+      "decision": "deferred",
+      "finding_id": "QA003",
+      "original_proposal_count": 2,
+      "reason": "Meaning recoverable; proposed native/Romanized Tamil style change is not proved necessary without fluent review."
+    },
+    {
+      "changes": [],
+      "decision": "deferred",
+      "finding_id": "QA004",
+      "original_proposal_count": 2,
+      "reason": "Meaning recoverable; proposed native/Romanized Tamil style change is not proved necessary without fluent review."
+    },
+    {
+      "changes": [],
+      "decision": "deferred",
+      "finding_id": "QA005",
+      "original_proposal_count": 2,
+      "reason": "Meaning recoverable; proposed native/Romanized Tamil style change is not proved necessary without fluent review."
+    },
+    {
+      "changes": [],
+      "decision": "deferred",
+      "finding_id": "QA006",
+      "original_proposal_count": 0,
+      "reason": "Two historical Telugu verb alternatives are stylistic; no demonstrated error and no independent fluent adjudication."
+    },
+    {
+      "changes": [],
+      "decision": "open_protocol",
+      "finding_id": "QA007",
+      "original_proposal_count": 0,
+      "reason": "Response language versus script fidelity must be explicitly defined in the judge rubric before the model sweep; no silent prompt changes."
+    },
+    {
+      "changes": [],
+      "decision": "open_protocol",
+      "finding_id": "QA008",
+      "original_proposal_count": 0,
+      "reason": "Difficulty calibration needs development-set outcome evidence. Preserve approved labels, do not tune on test results."
+    },
+    {
+      "changes": [],
+      "decision": "not_an_error",
+      "finding_id": "QA009",
+      "original_proposal_count": 0,
+      "reason": "Ordinal number words and digit 3 express the same seating constraint. Do not introduce unnatural numeral substitutions."
+    }
+  ],
+  "independent_human_verification": false,
+  "proposal_manifest_sha256": "252f49d7a3d7734ad6bfa623bc8f4d9d7e083c9add0f860aadf42e06027f73de",
+  "review_type": "ai_assisted",
+  "version": 1
+}

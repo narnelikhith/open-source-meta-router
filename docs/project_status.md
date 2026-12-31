@@ -10,7 +10,7 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `1f1dc23` (quality audit, 818/818 Windows tests); `71713ba` (full consolidation,
+- Latest owner-confirmed GitHub checkpoint: `ab373b7` (embedding audit and triage, 842/842 Windows tests); `1f1dc23` (quality audit, 818/818 Windows tests); `71713ba` (full consolidation,
   797/797 Windows tests); `2a0f655` (coding expansion,
   770/770 Windows tests); `0b13d7d` (mathematics expansion,
   724/724 Windows tests); `00bfc42` (reasoning expansion,
@@ -170,16 +170,28 @@ Sixty targeted AI-assisted control/payload comparisons are recorded.
 All final leakage decisions and dataset quality gates remain open. See
 [semantic leakage triage](embedding_triage.md).
 
+## Correction reconciliation follow-on
+
+The corrected unfrozen candidate preserves all 1,500 IDs and metadata.
+Of the 17 original field proposals, 11 are applied/refined and six deferred.
+Ten explicit Celsius domain clarifications accompany the reference fix;
+one English summary reference restores modality. Eleven records changed,
+affecting two intent contexts (20 rows); no review approval is inherited.
+Lexical audits pass on the revised candidate. A first-pass 414-pair
+control screen retains all parent P1/P2 evidence, with 176 related-family
+pairs and 13 pairs touching revised contexts. No variant-level clearance
+or independent human review was performed. See
+[correction reconciliation](dataset_corrections.md).
+
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The latest owner-confirmed GitHub baseline is `1f1dc23`. Next:
+The latest owner-confirmed GitHub baseline is `ab373b7`. Next:
 
-1. Verify the embedding audit and triage patches on Windows against the
-   existing actual cache; run the full test suite and commit the audit
-   infrastructure and public summaries only.
-2. Continue variant-level review of prioritized pairs and existing correction
-   proposals; reconcile version-bound evidence, preserve the parent candidate,
-   and re-audit any revised candidate.
+1. Verify the corrected candidate and priority-control review patch on Windows;
+   run the full regression suite and commit the correction artifacts only.
+2. Run a version-bound embedding screen for the corrected candidate, continue
+   variant-level review of prioritized pairs, and resolve open linguistic
+   and protocol limitations. Preserve the parent and all historical evidence.
 3. Freeze only after the quality gate has been completed and documented.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing

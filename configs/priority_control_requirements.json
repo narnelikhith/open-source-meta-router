@@ -1,0 +1,935 @@
+{
+  "assessment_type": "ai_assisted_control_requirements",
+  "controls": {
+    "INT006": {
+      "control_sha256": "437098ca1ff15a101f9d48a4096bfaac3721dc0eaae9a141e5ffbcdb1ecd36ec",
+      "families": [
+        "message"
+      ],
+      "requirement": "short cheerful close-friend birthday greeting"
+    },
+    "INT007": {
+      "control_sha256": "585b199c26bda559e9974b0171346cf32766930135a557fb70f3fc0917c1cdf7",
+      "families": [
+        "daily_plan"
+      ],
+      "requirement": "three morning productivity habits"
+    },
+    "INT008": {
+      "control_sha256": "3dcdfebb607d213876b21cdcc0b7cdc24e5fbd3e3c9ee55c346b9bb9cc98ae28",
+      "families": [
+        "budget_activity"
+      ],
+      "requirement": "three inexpensive indoor phone-free hobbies"
+    },
+    "INT009": {
+      "control_sha256": "672522055e096d5cbb376532a24b71979d3d917a1b41e809a892a5d8806c56ab",
+      "families": [
+        "daily_plan"
+      ],
+      "requirement": "three assignments across five days of two-hour study with breaks"
+    },
+    "INT010": {
+      "control_sha256": "68013b05ff2e716ddcb6cf22f5da05d720c5cec066b488471bbfc8e951c9b2a3",
+      "families": [
+        "budget_activity",
+        "event_plan"
+      ],
+      "requirement": "one-day outing for four within ₹2000 including travel and food"
+    },
+    "INT011": {
+      "control_sha256": "ebed96756edcd565376f0cbcfc7cc7bb877a48801f209306d05a5b12277c3889",
+      "families": [
+        "conflict"
+      ],
+      "requirement": "fair resolution of division of project work without blame"
+    },
+    "INT012": {
+      "control_sha256": "8524c962ccf5802a9207d2b2295c96ebadc23d55134a5ed078e44472bb12955e",
+      "families": [
+        "daily_plan"
+      ],
+      "requirement": "weekly classes and three evening shifts with seven hours sleep nightly and ten weekly study hours"
+    },
+    "INT013": {
+      "control_sha256": "21575e5e683f153c74fdc0427fbc08fafcabef8633650bc174d9edbac85286b5",
+      "families": [
+        "event_plan",
+        "resource_allocation"
+      ],
+      "requirement": "two-hour cleanup for twelve volunteers within ₹1500 with safety and rain alternative"
+    },
+    "INT015": {
+      "control_sha256": "d351b30c4277fc2acc4f9b07a55fad604e0905cf5c51bc7ae6639d8782119774",
+      "families": [
+        "astronomy"
+      ],
+      "requirement": "identify largest solar-system planet"
+    },
+    "INT020": {
+      "control_sha256": "3a7291ea1d3d439a4aac82ac21bd9ba153b143484f133092fbcbddd4f4d584f5",
+      "families": [
+        "cell_biology"
+      ],
+      "requirement": "oxygen final electron acceptor and ATP production via proton gradient"
+    },
+    "INT025": {
+      "control_sha256": "2f6d115c736cff3d9b9ea37d276326820113366d8e8e17e2262510ce565ef0e8",
+      "families": [
+        "summary_transport"
+      ],
+      "requirement": "benefits of buses/trains and limits of unreliable schedules and overcrowding in two sentences"
+    },
+    "INT026": {
+      "control_sha256": "7ee4387f15393be734b409aa7035d21758558a1949f43144ee28617c19cc407b",
+      "families": [
+        "summary_privacy"
+      ],
+      "requirement": "digital data collection risk and permissions/sharing/password precautions in two sentences"
+    },
+    "INT027": {
+      "control_sha256": "24a3d522daafd17f9139dfa49eaf5bc37c623f379d2894f6fd99530258c030fe",
+      "families": [
+        "summary_repair"
+      ],
+      "requirement": "e-waste contamination, repair, authorized recycling in two sentences"
+    },
+    "INT028": {
+      "control_sha256": "5c300ddb998c1eb70308f761dedcf8aea773e04cc0fa81edc924be41e524a1df",
+      "families": [
+        "summary_ecology"
+      ],
+      "requirement": "crop rotation, drip irrigation, compost, cost/training/yield barriers in three sentences"
+    },
+    "INT029": {
+      "control_sha256": "8f69c2005ed864efb84fcb7802c053da8a68c476e17194c9251c2800d67a662f",
+      "families": [
+        "summary_energy"
+      ],
+      "requirement": "weather-dependent renewables, storage cost/capacity, transmission and demand management in three sentences"
+    },
+    "INT030": {
+      "control_sha256": "e0af08e0daed7e98909655a7c89e03b36bd3c68c58a79d04e4fd25c2492d940f",
+      "families": [
+        "translation_instruction"
+      ],
+      "requirement": "request close room window before leaving, English to Hindi"
+    },
+    "INT031": {
+      "control_sha256": "279ebfef115644eeeb8c00ff4d14c93689ead46896a2c6ec6f131cc4b212153d",
+      "families": [
+        "translation_personal"
+      ],
+      "requirement": "younger brother likes evening reading, English to Telugu"
+    },
+    "INT033": {
+      "control_sha256": "2bb1acf17d6f376c98d72ab2b3f77b1dcdd929fc6e763c903604369d404ef83d",
+      "families": [
+        "translation_notice"
+      ],
+      "requirement": "rain postpones meeting, new date tomorrow, previous registration valid, Telugu to English"
+    },
+    "INT034": {
+      "control_sha256": "aec1c475245bdeac2d01febe8d92685cc211f36d8bd3f9044164c989fa2729b1",
+      "families": [
+        "translation_notice"
+      ],
+      "requirement": "library weekday 9am–6pm and two-week book return, Tamil to English"
+    },
+    "INT035": {
+      "control_sha256": "53a193182af99046bf61a421e1b5788ef3da3bfba3122ede81f9473ef87220dc",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "lost ID report to office, temporary pass until replacement, Hindi to Telugu"
+    },
+    "INT038": {
+      "control_sha256": "8565ddcbc3dadcb50d0a344104cd7ff7e65eb467b7bc4f3bcb446601d74ae297",
+      "families": [
+        "deduction"
+      ],
+      "requirement": "rose implies flower implies water requirement"
+    },
+    "INT039": {
+      "control_sha256": "0a4eabfc32bc960b7f9d5de626010e63931b21447638c79941042204b0b42ea9",
+      "families": [
+        "ordering"
+      ],
+      "requirement": "rank Arun, Meena, Ravi shortest to tallest"
+    },
+    "INT040": {
+      "control_sha256": "1bfcb91b92237b4d0a90a711d21aff1dab122d823850b93614c359b3b6715f46",
+      "families": [
+        "eligibility"
+      ],
+      "requirement": "identity card without permission letter insufficient for lab entry"
+    },
+    "INT041": {
+      "control_sha256": "4643d4fc0eab0d19541812571d997877b832fdb53fc0b138191ed796736627de",
+      "families": [
+        "ordering",
+        "precedence"
+      ],
+      "requirement": "four tasks A B C D with B immediately after A and D after C"
+    },
+    "INT042": {
+      "control_sha256": "dbc92d9a0a8de292cbde1a00afe63e009c5f6042492fcb9d7aa82aab0376ba4e",
+      "families": [
+        "deduction",
+        "causal_reasoning"
+      ],
+      "requirement": "stopped machine does not prove power failure"
+    },
+    "INT043": {
+      "control_sha256": "8b91418fbf24b25538a03aba163e339321babdde1eae54979831f6c647f167ef",
+      "families": [
+        "eligibility"
+      ],
+      "requirement": "marks 80 attendance 90% and deadline; compare three scholarship applicants"
+    },
+    "INT044": {
+      "control_sha256": "2d4109f9168b8d4a8ccc17301b070fa22b323a09b75d107fe9997f2a0f473736",
+      "families": [
+        "ordering",
+        "precedence"
+      ],
+      "requirement": "five seats, C third, A immediately left, E right end, B not adjacent to A"
+    },
+    "INT045": {
+      "control_sha256": "a80c1fb2dfe71fd1516b356310582ff5b0acb0d28c7afeb99d2061f6265b4cea",
+      "families": [
+        "deduction"
+      ],
+      "requirement": "three boxes, exactly one statement true, prize location"
+    },
+    "INT046": {
+      "control_sha256": "7b4d04109a8fc68a09b1ed2114866956b1166b2f258197f26dd496b14000b764",
+      "families": [
+        "integer_arithmetic"
+      ],
+      "requirement": "compute 48+36−19"
+    },
+    "INT048": {
+      "control_sha256": "ea5c5a0bfe884103bfcc4bfb63cf80af0a0e14c57a4c7fb80dee040f03099a3f",
+      "families": [
+        "ratio"
+      ],
+      "requirement": "compute red balls in 64 with red:blue 3:5"
+    },
+    "INT049": {
+      "control_sha256": "df380d6495e21b2a8dcb7f5356436215a163700898efb29f2cb997f4e87dc030",
+      "families": [
+        "equations"
+      ],
+      "requirement": "solve one linear equation 3(2x−5)+4=25"
+    },
+    "INT051": {
+      "control_sha256": "a3a6f75e600885987a81116a6ead618bb823262bfd2ccf85f3472eb21c86ef96",
+      "families": [
+        "geometry"
+      ],
+      "requirement": "hypotenuse for right-triangle legs 9 and 12 cm"
+    },
+    "INT052": {
+      "control_sha256": "a86d3298cf1a35ef3a39d55f90f4105e30576bbb710e4218e95e6a0ec9dde2b3",
+      "families": [
+        "progression"
+      ],
+      "requirement": "sum first 20 terms of arithmetic progression 7, step 4"
+    },
+    "INT053": {
+      "control_sha256": "4c2e5aaaaefc2e36e8c275bfc51794130d7e0104c63d1a947513b9fad3aa3830",
+      "families": [
+        "equations"
+      ],
+      "requirement": "x+y solving simultaneous equations 2x+3y=19 and 4x−y=3"
+    },
+    "INT054": {
+      "control_sha256": "ad0fb5763e956491cb70f0eb30892bae84378da9f9dad1e4c705afcfffaf34b1",
+      "families": [
+        "probability"
+      ],
+      "requirement": "conditional defective item came from machine B using production and defect rates"
+    },
+    "INT055": {
+      "control_sha256": "764f7cc1e003035fd433b07bac96b8e2dceb2fab20b0f858c5c4c4a2519dcd3b",
+      "families": [
+        "geometry",
+        "optimization"
+      ],
+      "requirement": "maximize rectangular area with 60m fencing on three sides"
+    },
+    "INT056": {
+      "control_sha256": "6774753f6e462fdb889130cbb47d96702d7520ba71b9daae447ae5912ef4b797",
+      "families": [
+        "integer_predicate",
+        "divisibility"
+      ],
+      "requirement": "boolean evenness of integer"
+    },
+    "INT057": {
+      "control_sha256": "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+      "families": [
+        "string_operation"
+      ],
+      "requirement": "return string characters reversed"
+    },
+    "INT058": {
+      "control_sha256": "1977bc9c5781f25a18ce479882bb8c3f283445cf4777579302b426dff23ee8ff",
+      "families": [
+        "list_operation",
+        "optimization"
+      ],
+      "requirement": "largest item in nonempty integer list"
+    },
+    "INT059": {
+      "control_sha256": "8c6f8317b29205e3dba96430c844c20cc517c8bdbcdc391c84ded480efb29e9b",
+      "families": [
+        "list_operation",
+        "search"
+      ],
+      "requirement": "binary search sorted distinct integer list, return target index or −1"
+    },
+    "INT060": {
+      "control_sha256": "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea",
+      "families": [
+        "integer_predicate",
+        "divisibility"
+      ],
+      "requirement": "boolean primality including n below 2"
+    },
+    "INT061": {
+      "control_sha256": "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+      "families": [
+        "string_operation",
+        "frequency"
+      ],
+      "requirement": "global character counts dictionary, case and spaces retained"
+    },
+    "INT062": {
+      "control_sha256": "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+      "families": [
+        "list_operation",
+        "frequency"
+      ],
+      "requirement": "remove integer duplicates stably, return new list"
+    },
+    "INT063": {
+      "control_sha256": "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7",
+      "families": [
+        "string_operation"
+      ],
+      "requirement": "valid nesting of three bracket types, boolean including empty"
+    },
+    "INT064": {
+      "control_sha256": "f4350a3a89e0d95fa99ca26e694f487e5177abd3f100ef83c6dff93729253616",
+      "families": [
+        "intervals",
+        "list_operation"
+      ],
+      "requirement": "merge closed overlapping or endpoint-sharing intervals, not merely adjacent"
+    },
+    "INT065": {
+      "control_sha256": "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+      "families": [
+        "string_operation",
+        "frequency",
+        "optimization"
+      ],
+      "requirement": "longest contiguous no-repeat substring length, O(n) sliding window"
+    },
+    "INT066": {
+      "control_sha256": "8f74ee45c5e862421b34bbd4bb920f38d0fef846f2f803f99be690afa263bd29",
+      "families": [
+        "message"
+      ],
+      "requirement": "polite message returning borrowed calculator tomorrow with thanks"
+    },
+    "INT067": {
+      "control_sha256": "17d4389b91344b9c150da9cdc16940d4ee16b2c2907ba83a37f708c65715f182",
+      "families": [
+        "message"
+      ],
+      "requirement": "three-line student introduction for first club meeting"
+    },
+    "INT068": {
+      "control_sha256": "cc694ca2cfa1521244a08fd12af66e4cda0cb706bfc6592eb4faf71afc4ffba6",
+      "families": [
+        "budget_activity"
+      ],
+      "requirement": "four desk-organization tips using existing household items"
+    },
+    "INT069": {
+      "control_sha256": "3c3b30f3f6d7637ccb4f1c8a867b484b944e9b6fa2cc1cb60358e1b6327fb4df",
+      "families": [
+        "message"
+      ],
+      "requirement": "warm neighbor welcome note without personal questions"
+    },
+    "INT070": {
+      "control_sha256": "bac9e434b82c1266ea2a61698b92fe7a4ae364dec81a8a47dd3c69818ca497fc",
+      "families": [
+        "message"
+      ],
+      "requirement": "lecturer feedback request about presentation structure/clarity without grade change"
+    },
+    "INT071": {
+      "control_sha256": "15be06767cb3eb831e15f466b3bd722793f309e9e0f369d2e6ca11a2d88dafd3",
+      "families": [
+        "conflict",
+        "message"
+      ],
+      "requirement": "acknowledge friend’s competition loss and two supportive suggestions without minimizing"
+    },
+    "INT073": {
+      "control_sha256": "7af8eb8c367631abbba571b6078f9a0524258febfd9b9a3334585defd5a78d35",
+      "families": [
+        "event_plan",
+        "daily_plan"
+      ],
+      "requirement": "45-minute six-person reading club with introductions, individual opinions and vote"
+    },
+    "INT074": {
+      "control_sha256": "bfeed8d97d0bdf0c20c19b74f9d05b52cf098cf1d95621d609932cf147815a5f",
+      "families": [
+        "daily_plan",
+        "conflict"
+      ],
+      "requirement": "four-week three-roommate kitchen rota, Tuesday/Thursday restrictions, swaps and missed duties"
+    },
+    "INT075": {
+      "control_sha256": "06647a101e2959b49720c2eaa259036e7f56e69f2f64149f60dd3b1f35b31b7e",
+      "families": [
+        "event_plan",
+        "resource_allocation"
+      ],
+      "requirement": "two-hour 30-visitor exhibition, accessibility, signs, quiet area, four organizer roles"
+    },
+    "INT076": {
+      "control_sha256": "7a6b7e94d3b1980c468215322abed6d5d1588b9a2e9546681fb9b81f4fc3d651",
+      "families": [
+        "daily_plan",
+        "conflict"
+      ],
+      "requirement": "share room 3–5pm with two uninterrupted 45-minute slots and ten-minute transition"
+    },
+    "INT077": {
+      "control_sha256": "f9c14622fe414cfcaaeeed20ecb3b50325b79e0dfe9986098bb5716b710675f1",
+      "families": [
+        "event_plan",
+        "resource_allocation"
+      ],
+      "requirement": "eight-volunteer orientation with roles, communication, accessibility and reporting"
+    },
+    "INT078": {
+      "control_sha256": "1d46b451ddf226b89e0236617c39be3ac1c0a93c959ca844abd46e624c75ac63",
+      "families": [
+        "sound"
+      ],
+      "requirement": "why ordinary sound cannot propagate in vacuum"
+    },
+    "INT079": {
+      "control_sha256": "f036b140af7d8abc37e79f7662bf5717f334d25878978e74a0bc7a0d3035590f",
+      "families": [
+        "water_physics"
+      ],
+      "requirement": "freezing point pure water at standard atmospheric pressure"
+    },
+    "INT082": {
+      "control_sha256": "9b8f58a2c844d3104433d5f3f398a2a2f14fcf6acdd6d1e24d56385be7674e42",
+      "families": [
+        "astronomy"
+      ],
+      "requirement": "seasons caused by axial tilt and incidence of sunlight"
+    },
+    "INT083": {
+      "control_sha256": "02382b9b5cdac6da10ba934522c95a18467b8ae0fc7bfc8fc73d0c032db48ff9",
+      "families": [
+        "water_physics"
+      ],
+      "requirement": "evaporative cooling through energy distribution of liquid particles"
+    },
+    "INT087": {
+      "control_sha256": "7218a889c8e2be30956789a1e3010db749f815d2925e89b03e293253a513e706",
+      "families": [
+        "cell_biology"
+      ],
+      "requirement": "compare mitosis meiosis purpose, nuclear divisions, chromosome count and variation"
+    },
+    "INT088": {
+      "control_sha256": "18f20c7054e2fc022eb3ed0127e58e45e3b073eaec6e600a2c2d75fd6d34296c",
+      "families": [
+        "sound"
+      ],
+      "requirement": "Doppler frequency approaching and receding source in stationary medium"
+    },
+    "INT090": {
+      "control_sha256": "d0927135006fead65c3f169b32a642ef33be8e18c186cc4dec0dfc8950ae7597",
+      "families": [
+        "summary_repair"
+      ],
+      "requirement": "one sentence about weekend repair cafe advice and bringing own broken item"
+    },
+    "INT091": {
+      "control_sha256": "24d12b9641842b5738bc08498855b42d6b7a169a62cb204ed61e1148f1c0f08c",
+      "families": [
+        "summary_museum"
+      ],
+      "requirement": "one sentence museum guide purpose, languages and adjustable speed"
+    },
+    "INT092": {
+      "control_sha256": "6412f7e5bfa2c96e49f58b14373549749b185c5e527cd1318ff0ab17507e74ad",
+      "families": [
+        "summary_ecology"
+      ],
+      "requirement": "one sentence seed exchange labels and three-packet maximum"
+    },
+    "INT093": {
+      "control_sha256": "e92785c2e11aa36cca0e41e453e2e52e0cb8395ce07dc422767c36a8e12a7dbe",
+      "families": [
+        "summary_water"
+      ],
+      "requirement": "one sentence refill stations and monthly filter checks/replacement"
+    },
+    "INT094": {
+      "control_sha256": "eb5300512aeb4310aea2653512920cf51eea32c4c2037ed46c7c4f8355ee1f29",
+      "families": [
+        "summary_procedure"
+      ],
+      "requirement": "two sentences science fair registration, safety approval before display, judging"
+    },
+    "INT095": {
+      "control_sha256": "86600a21af6e5f9e5068995b61159f352fd9feaebf2b0c0696dea2fd227cab23",
+      "families": [
+        "summary_transport",
+        "summary_procedure"
+      ],
+      "requirement": "two sentences bike free dock, secure lock, fault reporting and weekly staff inspection"
+    },
+    "INT096": {
+      "control_sha256": "05cea970fc0e522877ace0ad2f81c20ec9b9c35fc4cb8ed49c2021338b5f8de1",
+      "families": [
+        "summary_procedure"
+      ],
+      "requirement": "two sentences accessible digital form labels, keyboard, error guidance, user testing"
+    },
+    "INT097": {
+      "control_sha256": "f58c0a448fe55d2c9d42c9a7c6499ec37fa084694ebca2627510cb552c23d716",
+      "families": [
+        "summary_ecology",
+        "summary_procedure"
+      ],
+      "requirement": "two sentences compost scraps, no plastics, Wednesdays"
+    },
+    "INT098": {
+      "control_sha256": "0adaab8917a99561407f9eb88ebfc19ddbc5b3f51e588aebd33407f04318822a",
+      "families": [
+        "summary_ecology"
+      ],
+      "requirement": "three sentences wetland restoration, seasonal monitoring and grazing tradeoff"
+    },
+    "INT099": {
+      "control_sha256": "664cc9397fcc967ed2d0b04b641f8f033d4364400dc46525ee72b52296b81e28",
+      "families": [
+        "summary_museum"
+      ],
+      "requirement": "three sentences fragile textiles, low light, humidity, four-week display and dark storage"
+    },
+    "INT100": {
+      "control_sha256": "f1ddfbfb66966dde37d1a57b44dff6faa584cbe585ef16a5821cc2b95c08c928",
+      "families": [
+        "summary_procedure"
+      ],
+      "requirement": "three sentences offline lessons, synchronization, 30-day warning, downloads on reconnection"
+    },
+    "INT101": {
+      "control_sha256": "c8c4bc8f528792946c2b8ef6b71264f4a51bb246e7d6c24254b66f2e85a13c9b",
+      "families": [
+        "summary_water",
+        "summary_procedure",
+        "causal_reasoning"
+      ],
+      "requirement": "three sentences pipe flow sensors, costs and false alarms, manual leak confirmation"
+    },
+    "INT102": {
+      "control_sha256": "78bb8734377f955b245d70b342e33d713de077ae64049b9cacfc3b44675c7d14",
+      "families": [
+        "translation_instruction"
+      ],
+      "requirement": "parcel collection from reception before 5pm today, English to Hindi"
+    },
+    "INT103": {
+      "control_sha256": "f7189a6e8da06ccbdd01e38b52ae4c0bbd89751d9fbd07fecd80c8a70534af05",
+      "families": [
+        "translation_instruction"
+      ],
+      "requirement": "return borrowed notebook on Monday, Telugu to English"
+    },
+    "INT104": {
+      "control_sha256": "a25eaea2a20650e4cb8736d88646528fcfca49c6e74780941c6df7cd97e1e56e",
+      "families": [
+        "translation_instruction"
+      ],
+      "requirement": "workshop visitors enter via side door, Tamil to Hindi"
+    },
+    "INT105": {
+      "control_sha256": "08e3c62b0aadc59c108698eaa0936ceee87cb82b6319222ce990438d8d277522",
+      "families": [
+        "translation_instruction"
+      ],
+      "requirement": "meet at bus stop at 6pm and message if late, Hindi to Tamil"
+    },
+    "INT106": {
+      "control_sha256": "1347e407c3858d464b9b4dc3cfd8bc274032b209833ecc55af99d33d482e583d",
+      "families": [
+        "translation_notice"
+      ],
+      "requirement": "media room tripod/microphone both returned by March 18, borrower liable for damage, English to Telugu"
+    },
+    "INT107": {
+      "control_sha256": "2bb502eecbd097620c1bb77f99581bc1ed62b3f21dd96faa15a99277434e6a1f",
+      "families": [
+        "translation_notice"
+      ],
+      "requirement": "change delivery address only before dispatch, include order number and check confirmation, Telugu to Hindi"
+    },
+    "INT108": {
+      "control_sha256": "c246a466da488a1a18bba0e2570a3d39418363cc3d7b8a0287ae899068412dfe",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "community hall application date, refundable ₹500 deposit if no damage, cancellation 48h before event, Tamil to English"
+    },
+    "INT109": {
+      "control_sha256": "7846c8614f791c7d4ed13ab77d65f4bdf0d9b00d0fd3401846b6e60fd2975f08",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "ticket valid only printed date, no flash photography, groups 10+ enter together, Hindi to Telugu"
+    },
+    "INT110": {
+      "control_sha256": "11bc9b723b76ae58247941f2feaf44c3bcf3964b2d19f0c14cd2fb4c2f8c4d2f",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "12-month manufacturing warranty, exclude drop/liquid, receipt and photo, inspection confirmation, English to Tamil"
+    },
+    "INT111": {
+      "control_sha256": "bc3462aa38e188a2c4056925c77d6625ed9a7bff541c1ab6d6cdad84d847d442",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "internship certificate after 120h attendance, supervisor approval and final report, Telugu to Tamil"
+    },
+    "INT112": {
+      "control_sha256": "b2a85077a802fcf0e86f121bacca222bf8d6427d7e7573f529f5eefc7c085238",
+      "families": [
+        "translation_notice"
+      ],
+      "requirement": "water outage Tuesday 9am–2pm, possible restart delay, report street/house after updated time, Tamil to Telugu"
+    },
+    "INT113": {
+      "control_sha256": "97487d4692b67a43370c42f2c12b07caae21eddbd1f4ea62eed906774d3b0831",
+      "families": [
+        "translation_notice",
+        "translation_eligibility"
+      ],
+      "requirement": "workshop fares/registration reimbursement original receipts, ₹1500 cap, food requires prior written permission, Hindi to English"
+    },
+    "INT114": {
+      "control_sha256": "602f13c546f13ac388fa5e6bc28e63731ff6706a0b856f8f189f5b7a576275d2",
+      "families": [
+        "daily_plan",
+        "integer_arithmetic"
+      ],
+      "requirement": "Wednesday plus 23 days, today day zero, seven-day cycle"
+    },
+    "INT115": {
+      "control_sha256": "e9c4abb8b6bbaa9856aec2526979fd46bf0e2a188878534326c82c886cd2fdb1",
+      "families": [
+        "eligibility",
+        "resource_allocation"
+      ],
+      "requirement": "choose one of 14/18/19L containers holding 15L with at least 4L free"
+    },
+    "INT116": {
+      "control_sha256": "f97a6d790e17531ec8acab5428ba5fe76f7be63c6a82c70c71978ed63f123293",
+      "families": [
+        "deduction"
+      ],
+      "requirement": "lamp on and off at same 14:30 cannot both be true"
+    },
+    "INT117": {
+      "control_sha256": "4f9bd29555b54c110019c273115730209828232dd5bdd0bfbba24779d043023a",
+      "families": [
+        "integer_arithmetic",
+        "resource_allocation"
+      ],
+      "requirement": "42 notebooks minus17 plus8; compare end stock with35 and shortage"
+    },
+    "INT118": {
+      "control_sha256": "e064881c2609b99835178fccbd072dfd4c47f87db1b2784df53753ea1636c66c",
+      "families": [
+        "intervals",
+        "daily_plan"
+      ],
+      "requirement": "half-open time intervals, positive overlap with 10–11 appointment"
+    },
+    "INT119": {
+      "control_sha256": "06c33ea7379297bdb243349097c8f90b82a6177bfafcc5c3d67529fd67bb06e9",
+      "families": [
+        "ordering",
+        "integer_arithmetic"
+      ],
+      "requirement": "rank wins/losses/draws by 3/0/1 scores, tie on wins"
+    },
+    "INT120": {
+      "control_sha256": "5d403c1168ff8083f290638ca32a8d36b7920b93719b45fc0d72456c1e940e41",
+      "families": [
+        "deduction",
+        "causal_reasoning"
+      ],
+      "requirement": "dry soil and yellow-leaf necessary conditions, observations rule out but do not prove cause"
+    },
+    "INT121": {
+      "control_sha256": "2dc68b5c3cb98debfc76a4ffd466f365f1c0d6a1a6cf8696e9306bbb307f81c7",
+      "families": [
+        "eligibility",
+        "resource_allocation"
+      ],
+      "requirement": "choose exactly two equipment items ≤6kg with illumination and charging, list weight-feasible pairs"
+    },
+    "INT122": {
+      "control_sha256": "f4f56a2927c6e53c66d86d5d05579a45f2e2bf956a16cf1d5acc111bca5b4793",
+      "families": [
+        "search",
+        "optimization",
+        "precedence"
+      ],
+      "requirement": "directed weighted routes S to T, 4-min intermediate penalty, compare every path"
+    },
+    "INT124": {
+      "control_sha256": "8d8e469f59b2a86b175224680fe7a1a1f7403ef6a9026e2ec25aaebca2b9ba6b",
+      "families": [
+        "eligibility",
+        "resource_allocation"
+      ],
+      "requirement": "three-station resource assignment check minima and total supplies, construct feasible allocation"
+    },
+    "INT125": {
+      "control_sha256": "e503109f636a6f749fbe2738b9fddb38e5ef6d1e1f23b5444c20fef11b5ab0c4",
+      "families": [
+        "divisibility",
+        "deduction"
+      ],
+      "requirement": "smallest positive counterexample divisible by 8 and12 but not48"
+    },
+    "INT126": {
+      "control_sha256": "9d914cf03fdb84bce871d00bab90a33ffdb3dbb60e3ebbb67696d9fa3be3e5ab",
+      "families": [
+        "integer_arithmetic",
+        "ratio"
+      ],
+      "requirement": "compute 7/12−1/8 in lowest terms"
+    },
+    "INT127": {
+      "control_sha256": "4047c33b48a706dfb05d94b0e6fdd1f4c398773f9588e9ea071609da93e89a2b",
+      "families": [
+        "unit_conversion"
+      ],
+      "requirement": "2.75L to mL using 1000 mL/L"
+    },
+    "INT128": {
+      "control_sha256": "65e57cdb3c6113bff54fcc5fbe4b3df4a0ebd0c9ea4c8f54e756668035b2ebec",
+      "families": [
+        "statistics"
+      ],
+      "requirement": "mean of 12,18,21,29,35"
+    },
+    "INT129": {
+      "control_sha256": "9495be5eb37093e134656b5721da4e6d6f06bf427c98c580ff94c20575c7b475",
+      "families": [
+        "geometry"
+      ],
+      "requirement": "square perimeter for side 13.5cm"
+    },
+    "INT130": {
+      "control_sha256": "6aba64378ea268a2aa96c47ad77391e99b6c54ef78cb4c59f9231c28bd1a5397",
+      "families": [
+        "integer_arithmetic"
+      ],
+      "requirement": "evaluate 2^6 divided by 2^2"
+    },
+    "INT131": {
+      "control_sha256": "77e495e0fcce979d76e4c1355b8135156a00f1f300168f687809f37e984a5174",
+      "families": [
+        "divisibility"
+      ],
+      "requirement": "least common multiple of 18 and24 minute bell periods"
+    },
+    "INT132": {
+      "control_sha256": "73ce90ccffdbec5e7c07a820d2087884536d504b2a3ef6082ad227745fb70744",
+      "families": [
+        "geometry"
+      ],
+      "requirement": "annulus area from outer radius7 inner radius3 exact pi"
+    },
+    "INT134": {
+      "control_sha256": "76249933378b88e130837239e5681aaedf379a5b87c1abebb1c4f81383d9e261",
+      "families": [
+        "ratio"
+      ],
+      "requirement": "joint filling time of 6h and4h pumps from empty without outflow"
+    },
+    "INT135": {
+      "control_sha256": "020f0379c1cc0e51f5d52939b2cade94545a2f0a2c23d59ccb29dd585edee2c4",
+      "families": [
+        "statistics"
+      ],
+      "requirement": "median after adding 17 to 3,8,10,12,25,30"
+    },
+    "INT136": {
+      "control_sha256": "b4340b1460220854ba8f9c3b6e35f5c48868fc06495b0057c5bace053c92ebbc",
+      "families": [
+        "probability",
+        "ratio"
+      ],
+      "requirement": "exactly two green in three draws without replacement from 5 green 7 yellow"
+    },
+    "INT137": {
+      "control_sha256": "ac0edf65fff1a26fa3241f7420b485846d13cda46db0f6756b83629eff8c1d71",
+      "families": [
+        "divisibility",
+        "integer_arithmetic"
+      ],
+      "requirement": "nonnegative remainder 7^202 mod13"
+    },
+    "INT139": {
+      "control_sha256": "da79faf311e2523c6dbb0522e8f9b9329ddc53fc14d29755f5f8341aa505f3b8",
+      "families": [
+        "geometry"
+      ],
+      "requirement": "exact triangle area with vertices (1,2),(5,3),(2,7)"
+    },
+    "INT141": {
+      "control_sha256": "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289",
+      "families": [
+        "string_operation",
+        "frequency"
+      ],
+      "requirement": "count ASCII vowels case-insensitively, exclude y"
+    },
+    "INT142": {
+      "control_sha256": "0d83adc5bff98e466e64e79f990192d3291ea465a32c8c264ef8679dfc82accd",
+      "families": [
+        "unit_conversion"
+      ],
+      "requirement": "Celsius→Fahrenheit finite result with 9*c/5+32"
+    },
+    "INT143": {
+      "control_sha256": "3bb751fa884adb95c07d8b6331f41976cf8d295bab12808cc8f24dfca4cd9cb2",
+      "families": [
+        "integer_arithmetic"
+      ],
+      "requirement": "sum decimal digits of absolute signed integer"
+    },
+    "INT144": {
+      "control_sha256": "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603",
+      "families": [
+        "string_operation"
+      ],
+      "requirement": "count whitespace-delimited nonempty words using Python split semantics"
+    },
+    "INT145": {
+      "control_sha256": "511b4aae68c19cea8e9bee4c8945a7ccc9d1e4a36001f0408a3abb00f871728a",
+      "families": [
+        "list_operation"
+      ],
+      "requirement": "sum main diagonal of square integer matrix including empty"
+    },
+    "INT146": {
+      "control_sha256": "812189dbdd485b85c2accb6d074210560b73cf488b667a0f2a31618f31442224",
+      "families": [
+        "list_operation"
+      ],
+      "requirement": "rotate list right k positions without mutation, empty and oversized k"
+    },
+    "INT147": {
+      "control_sha256": "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01",
+      "families": [
+        "string_operation",
+        "frequency"
+      ],
+      "requirement": "ordered consecutive character run tuples, case and spaces retained"
+    },
+    "INT148": {
+      "control_sha256": "5cf628e35c59896116a3927c9b4fceaafcb0b9c743d775ea6f48c09800663f52",
+      "families": [
+        "list_operation"
+      ],
+      "requirement": "transpose nonempty rectangular matrix without mutation"
+    },
+    "INT149": {
+      "control_sha256": "553663b5310b02a699d0e0f870af53f69eeff0e34e4a5b813bd187aa1a326e6a",
+      "families": [
+        "divisibility"
+      ],
+      "requirement": "nonnegative signed-integer GCD via Euclid including zero pair"
+    },
+    "INT150": {
+      "control_sha256": "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069",
+      "families": [
+        "string_operation",
+        "frequency",
+        "search"
+      ],
+      "requirement": "first globally unique character zero-based index or −1, O(n)"
+    },
+    "INT151": {
+      "control_sha256": "16853da27c820610d73bcd8c6ad7d6172304541a1d4208af96874319a6551a29",
+      "families": [
+        "search",
+        "optimization"
+      ],
+      "requirement": "BFS minimum edge count of directed unweighted graph, −1 if unreachable"
+    },
+    "INT152": {
+      "control_sha256": "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204",
+      "families": [
+        "integer_arithmetic",
+        "optimization"
+      ],
+      "requirement": "count ordered 1/2-step sequences summing to n, empty sequence at n=0, O(n) and O(1) storage"
+    },
+    "INT153": {
+      "control_sha256": "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7",
+      "families": [
+        "precedence",
+        "ordering"
+      ],
+      "requirement": "topological order of directed prerequisite graph, [] for cycle or zero vertices"
+    },
+    "INT154": {
+      "control_sha256": "214b1c1f9011b4b399aa936ee5ec404682582de0b1097fd796a339a062f1ef1c",
+      "families": [
+        "list_operation",
+        "optimization"
+      ],
+      "requirement": "maximum nonempty contiguous subarray sum, O(n), handles all negative"
+    },
+    "INT155": {
+      "control_sha256": "9e718f721b3ba56bae442234fe2308cd87e714d5a0b4bbb313eebfa1ecc4bfff",
+      "families": [
+        "string_operation",
+        "optimization"
+      ],
+      "requirement": "minimum unit-cost edit distance insert/delete/substitute via dynamic programming"
+    }
+  },
+  "dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406"
+}
