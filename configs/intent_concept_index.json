@@ -1,0 +1,1100 @@
+[
+  {
+    "intent_id": "INT006",
+    "summary": "birthday greeting",
+    "concepts": [
+      "personal_message"
+    ]
+  },
+  {
+    "intent_id": "INT007",
+    "summary": "productive morning habits",
+    "concepts": [
+      "personal_schedule"
+    ]
+  },
+  {
+    "intent_id": "INT008",
+    "summary": "inexpensive offline hobbies",
+    "concepts": [
+      "budget_activity"
+    ]
+  },
+  {
+    "intent_id": "INT009",
+    "summary": "assignment study plan",
+    "concepts": [
+      "personal_schedule",
+      "time_budget"
+    ]
+  },
+  {
+    "intent_id": "INT010",
+    "summary": "outing with food and transport budget",
+    "concepts": [
+      "budget_activity",
+      "resource_budget"
+    ]
+  },
+  {
+    "intent_id": "INT011",
+    "summary": "resolve teamwork disagreement",
+    "concepts": [
+      "conflict_resolution"
+    ]
+  },
+  {
+    "intent_id": "INT012",
+    "summary": "weekly classes work sleep study",
+    "concepts": [
+      "personal_schedule",
+      "time_budget"
+    ]
+  },
+  {
+    "intent_id": "INT013",
+    "summary": "volunteer cleanup plan and rain alternative",
+    "concepts": [
+      "event_plan",
+      "resource_budget",
+      "volunteer_roles"
+    ]
+  },
+  {
+    "intent_id": "INT014",
+    "summary": "organ pumping blood",
+    "concepts": [
+      "human_biology"
+    ]
+  },
+  {
+    "intent_id": "INT015",
+    "summary": "largest solar system planet",
+    "concepts": [
+      "astronomy"
+    ]
+  },
+  {
+    "intent_id": "INT016",
+    "summary": "sodium symbol",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "intent_id": "INT017",
+    "summary": "Western Ghats geography",
+    "concepts": [
+      "geography"
+    ]
+  },
+  {
+    "intent_id": "INT018",
+    "summary": "DNS domain resolution",
+    "concepts": [
+      "network_protocol"
+    ]
+  },
+  {
+    "intent_id": "INT019",
+    "summary": "protective ozone radiation absorption",
+    "concepts": [
+      "radiation"
+    ]
+  },
+  {
+    "intent_id": "INT020",
+    "summary": "oxygen in aerobic respiration",
+    "concepts": [
+      "cell_biology"
+    ]
+  },
+  {
+    "intent_id": "INT021",
+    "summary": "temporal and spatial memory locality",
+    "concepts": [
+      "computer_memory"
+    ]
+  },
+  {
+    "intent_id": "INT022",
+    "summary": "library education reading benefits",
+    "concepts": [
+      "library_service"
+    ]
+  },
+  {
+    "intent_id": "INT023",
+    "summary": "solar panel electricity benefits",
+    "concepts": [
+      "renewable_energy"
+    ]
+  },
+  {
+    "intent_id": "INT024",
+    "summary": "sleep recovery memory regularity",
+    "concepts": [
+      "sleep_health"
+    ]
+  },
+  {
+    "intent_id": "INT025",
+    "summary": "public transport benefits and limitations",
+    "concepts": [
+      "transport_service"
+    ]
+  },
+  {
+    "intent_id": "INT026",
+    "summary": "privacy and permissions",
+    "concepts": [
+      "digital_privacy"
+    ]
+  },
+  {
+    "intent_id": "INT027",
+    "summary": "electronic waste repair recycling",
+    "concepts": [
+      "repair_reuse"
+    ]
+  },
+  {
+    "intent_id": "INT028",
+    "summary": "crop rotation irrigation compost adoption",
+    "concepts": [
+      "compost",
+      "agriculture"
+    ]
+  },
+  {
+    "intent_id": "INT029",
+    "summary": "renewable variability storage transmission",
+    "concepts": [
+      "renewable_energy"
+    ]
+  },
+  {
+    "intent_id": "INT030",
+    "summary": "close window before leaving",
+    "concepts": [
+      "conditional_instruction"
+    ]
+  },
+  {
+    "intent_id": "INT031",
+    "summary": "younger brother reading books",
+    "concepts": [
+      "reading"
+    ]
+  },
+  {
+    "intent_id": "INT032",
+    "summary": "children playing under tree",
+    "concepts": [
+      "child_activity"
+    ]
+  },
+  {
+    "intent_id": "INT033",
+    "summary": "meeting postponed and registration",
+    "concepts": [
+      "event_notice"
+    ]
+  },
+  {
+    "intent_id": "INT034",
+    "summary": "library opening and return deadline",
+    "concepts": [
+      "library_service",
+      "return_deadline"
+    ]
+  },
+  {
+    "intent_id": "INT035",
+    "summary": "lost ID temporary pass",
+    "concepts": [
+      "identity_document"
+    ]
+  },
+  {
+    "intent_id": "INT036",
+    "summary": "preliminary research sample size",
+    "concepts": [
+      "research_uncertainty"
+    ]
+  },
+  {
+    "intent_id": "INT037",
+    "summary": "processing efficiency quality condition",
+    "concepts": [
+      "data_quality"
+    ]
+  },
+  {
+    "intent_id": "INT038",
+    "summary": "roses flowers water logical implication",
+    "concepts": [
+      "logical_implication"
+    ]
+  },
+  {
+    "intent_id": "INT039",
+    "summary": "height ordering",
+    "concepts": [
+      "ordering"
+    ]
+  },
+  {
+    "intent_id": "INT040",
+    "summary": "lab identity and permission eligibility",
+    "concepts": [
+      "eligibility",
+      "logical_implication"
+    ]
+  },
+  {
+    "intent_id": "INT041",
+    "summary": "task precedence and adjacency",
+    "concepts": [
+      "ordering",
+      "precedence"
+    ]
+  },
+  {
+    "intent_id": "INT042",
+    "summary": "machine cessation and causal inference",
+    "concepts": [
+      "necessary_condition",
+      "causal_inference"
+    ]
+  },
+  {
+    "intent_id": "INT043",
+    "summary": "scholarship eligibility conjunctive rules",
+    "concepts": [
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT044",
+    "summary": "seating order constraints",
+    "concepts": [
+      "ordering",
+      "adjacency"
+    ]
+  },
+  {
+    "intent_id": "INT045",
+    "summary": "prize box exclusive truth",
+    "concepts": [
+      "truth_constraints"
+    ]
+  },
+  {
+    "intent_id": "INT046",
+    "summary": "addition and subtraction",
+    "concepts": [
+      "arithmetic"
+    ]
+  },
+  {
+    "intent_id": "INT047",
+    "summary": "discount percent",
+    "concepts": [
+      "percentage"
+    ]
+  },
+  {
+    "intent_id": "INT048",
+    "summary": "red blue ratio count",
+    "concepts": [
+      "ratio"
+    ]
+  },
+  {
+    "intent_id": "INT049",
+    "summary": "linear equation",
+    "concepts": [
+      "linear_equation"
+    ]
+  },
+  {
+    "intent_id": "INT050",
+    "summary": "two dice sum probability",
+    "concepts": [
+      "discrete_probability"
+    ]
+  },
+  {
+    "intent_id": "INT051",
+    "summary": "right triangle hypotenuse",
+    "concepts": [
+      "geometry"
+    ]
+  },
+  {
+    "intent_id": "INT052",
+    "summary": "arithmetic progression sum",
+    "concepts": [
+      "sequence_sum"
+    ]
+  },
+  {
+    "intent_id": "INT053",
+    "summary": "simultaneous equations",
+    "concepts": [
+      "linear_equation"
+    ]
+  },
+  {
+    "intent_id": "INT054",
+    "summary": "conditional defect probability",
+    "concepts": [
+      "conditional_probability"
+    ]
+  },
+  {
+    "intent_id": "INT055",
+    "summary": "fenced rectangle optimization",
+    "concepts": [
+      "geometry",
+      "optimization"
+    ]
+  },
+  {
+    "intent_id": "INT056",
+    "summary": "parity predicate",
+    "concepts": [
+      "integer_divisibility"
+    ]
+  },
+  {
+    "intent_id": "INT057",
+    "summary": "reverse string",
+    "concepts": [
+      "sequence_reordering"
+    ]
+  },
+  {
+    "intent_id": "INT058",
+    "summary": "largest list entry",
+    "concepts": [
+      "maximum_selection"
+    ]
+  },
+  {
+    "intent_id": "INT059",
+    "summary": "sorted binary search",
+    "concepts": [
+      "search_algorithm"
+    ]
+  },
+  {
+    "intent_id": "INT060",
+    "summary": "primality predicate",
+    "concepts": [
+      "integer_divisibility"
+    ]
+  },
+  {
+    "intent_id": "INT061",
+    "summary": "character frequency dictionary",
+    "concepts": [
+      "character_count"
+    ]
+  },
+  {
+    "intent_id": "INT062",
+    "summary": "stable duplicate removal",
+    "concepts": [
+      "duplicate_handling"
+    ]
+  },
+  {
+    "intent_id": "INT063",
+    "summary": "bracket nesting stack",
+    "concepts": [
+      "stack_validation"
+    ]
+  },
+  {
+    "intent_id": "INT064",
+    "summary": "merge overlapping closed intervals",
+    "concepts": [
+      "interval_overlap"
+    ]
+  },
+  {
+    "intent_id": "INT065",
+    "summary": "longest distinct substring",
+    "concepts": [
+      "duplicate_handling",
+      "sliding_window"
+    ]
+  },
+  {
+    "intent_id": "INT066",
+    "summary": "borrowed calculator return message",
+    "concepts": [
+      "personal_message",
+      "return_deadline"
+    ]
+  },
+  {
+    "intent_id": "INT067",
+    "summary": "club self introduction",
+    "concepts": [
+      "personal_message"
+    ]
+  },
+  {
+    "intent_id": "INT068",
+    "summary": "desk organization using existing items",
+    "concepts": [
+      "budget_activity"
+    ]
+  },
+  {
+    "intent_id": "INT069",
+    "summary": "neighbor welcome note",
+    "concepts": [
+      "personal_message"
+    ]
+  },
+  {
+    "intent_id": "INT070",
+    "summary": "request presentation feedback without grades",
+    "concepts": [
+      "personal_message"
+    ]
+  },
+  {
+    "intent_id": "INT071",
+    "summary": "support disappointed friend",
+    "concepts": [
+      "emotional_support"
+    ]
+  },
+  {
+    "intent_id": "INT072",
+    "summary": "workshop packing checklist",
+    "concepts": [
+      "checklist"
+    ]
+  },
+  {
+    "intent_id": "INT073",
+    "summary": "timed inclusive reading club discussion",
+    "concepts": [
+      "event_plan",
+      "time_budget"
+    ]
+  },
+  {
+    "intent_id": "INT074",
+    "summary": "roommate cleaning rotation and swapping",
+    "concepts": [
+      "personal_schedule",
+      "conflict_resolution"
+    ]
+  },
+  {
+    "intent_id": "INT075",
+    "summary": "accessible exhibition organizer plan",
+    "concepts": [
+      "event_plan",
+      "accessibility"
+    ]
+  },
+  {
+    "intent_id": "INT076",
+    "summary": "competing room booking time allocation",
+    "concepts": [
+      "conflict_resolution",
+      "time_budget"
+    ]
+  },
+  {
+    "intent_id": "INT077",
+    "summary": "volunteer orientation and accessibility",
+    "concepts": [
+      "event_plan",
+      "volunteer_roles",
+      "accessibility"
+    ]
+  },
+  {
+    "intent_id": "INT078",
+    "summary": "sound requires a medium",
+    "concepts": [
+      "sound_physics"
+    ]
+  },
+  {
+    "intent_id": "INT079",
+    "summary": "freezing point of water",
+    "concepts": [
+      "phase_transition"
+    ]
+  },
+  {
+    "intent_id": "INT080",
+    "summary": "PDF file extension",
+    "concepts": [
+      "file_format"
+    ]
+  },
+  {
+    "intent_id": "INT081",
+    "summary": "plant root absorption",
+    "concepts": [
+      "plant_biology"
+    ]
+  },
+  {
+    "intent_id": "INT082",
+    "summary": "seasons and axial tilt",
+    "concepts": [
+      "astronomy"
+    ]
+  },
+  {
+    "intent_id": "INT083",
+    "summary": "evaporative cooling",
+    "concepts": [
+      "phase_transition"
+    ]
+  },
+  {
+    "intent_id": "INT084",
+    "summary": "battery voltage capacity in series",
+    "concepts": [
+      "electrical_circuits"
+    ]
+  },
+  {
+    "intent_id": "INT085",
+    "summary": "relational primary key",
+    "concepts": [
+      "database_keys"
+    ]
+  },
+  {
+    "intent_id": "INT086",
+    "summary": "TCP flow versus congestion control",
+    "concepts": [
+      "network_protocol"
+    ]
+  },
+  {
+    "intent_id": "INT087",
+    "summary": "mitosis versus meiosis",
+    "concepts": [
+      "cell_biology"
+    ]
+  },
+  {
+    "intent_id": "INT088",
+    "summary": "Doppler frequency shift",
+    "concepts": [
+      "sound_physics"
+    ]
+  },
+  {
+    "intent_id": "INT089",
+    "summary": "digital signature keys authenticity",
+    "concepts": [
+      "digital_security"
+    ]
+  },
+  {
+    "intent_id": "INT090",
+    "summary": "repair cafe participation",
+    "concepts": [
+      "repair_reuse"
+    ]
+  },
+  {
+    "intent_id": "INT091",
+    "summary": "multilingual museum audio guide",
+    "concepts": [
+      "museum_service",
+      "accessibility"
+    ]
+  },
+  {
+    "intent_id": "INT092",
+    "summary": "seed exchange packet limit",
+    "concepts": [
+      "agriculture"
+    ]
+  },
+  {
+    "intent_id": "INT093",
+    "summary": "water station filter maintenance",
+    "concepts": [
+      "water_service"
+    ]
+  },
+  {
+    "intent_id": "INT094",
+    "summary": "science fair approval and safety inspection",
+    "concepts": [
+      "event_plan",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT095",
+    "summary": "shared bicycle return lock maintenance",
+    "concepts": [
+      "transport_service"
+    ]
+  },
+  {
+    "intent_id": "INT096",
+    "summary": "accessible digital form changes and testing",
+    "concepts": [
+      "accessibility"
+    ]
+  },
+  {
+    "intent_id": "INT097",
+    "summary": "compost collection exclusions and schedule",
+    "concepts": [
+      "compost"
+    ]
+  },
+  {
+    "intent_id": "INT098",
+    "summary": "wetland restoration monitoring grazing",
+    "concepts": [
+      "environmental_restoration"
+    ]
+  },
+  {
+    "intent_id": "INT099",
+    "summary": "fragile textile exhibition conditions",
+    "concepts": [
+      "museum_service"
+    ]
+  },
+  {
+    "intent_id": "INT100",
+    "summary": "offline lessons synchronization and revision",
+    "concepts": [
+      "data_quality"
+    ]
+  },
+  {
+    "intent_id": "INT101",
+    "summary": "leak sensors manual confirmation",
+    "concepts": [
+      "water_service",
+      "causal_inference"
+    ]
+  },
+  {
+    "intent_id": "INT102",
+    "summary": "parcel collection today before deadline",
+    "concepts": [
+      "return_deadline",
+      "parcel_service"
+    ]
+  },
+  {
+    "intent_id": "INT103",
+    "summary": "notebook return Monday",
+    "concepts": [
+      "return_deadline"
+    ]
+  },
+  {
+    "intent_id": "INT104",
+    "summary": "workshop side entrance",
+    "concepts": [
+      "event_notice"
+    ]
+  },
+  {
+    "intent_id": "INT105",
+    "summary": "bus stop meeting and lateness message",
+    "concepts": [
+      "event_notice"
+    ]
+  },
+  {
+    "intent_id": "INT106",
+    "summary": "borrowed equipment deadline and liability",
+    "concepts": [
+      "return_deadline"
+    ]
+  },
+  {
+    "intent_id": "INT107",
+    "summary": "parcel address change before dispatch",
+    "concepts": [
+      "parcel_service",
+      "conditional_instruction"
+    ]
+  },
+  {
+    "intent_id": "INT108",
+    "summary": "hall reservation deposit cancellation",
+    "concepts": [
+      "event_notice",
+      "conditional_instruction"
+    ]
+  },
+  {
+    "intent_id": "INT109",
+    "summary": "ticket date flash restriction group entry",
+    "concepts": [
+      "event_notice",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT110",
+    "summary": "warranty eligibility and exclusions",
+    "concepts": [
+      "eligibility",
+      "conditional_instruction"
+    ]
+  },
+  {
+    "intent_id": "INT111",
+    "summary": "internship hours report certificate",
+    "concepts": [
+      "eligibility",
+      "conditional_instruction"
+    ]
+  },
+  {
+    "intent_id": "INT112",
+    "summary": "water maintenance outage notice",
+    "concepts": [
+      "water_service",
+      "event_notice"
+    ]
+  },
+  {
+    "intent_id": "INT113",
+    "summary": "workshop travel reimbursement rules",
+    "concepts": [
+      "resource_budget",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT114",
+    "summary": "weekday cycle offset",
+    "concepts": [
+      "modular_arithmetic"
+    ]
+  },
+  {
+    "intent_id": "INT115",
+    "summary": "container capacity and spare volume",
+    "concepts": [
+      "resource_budget",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT116",
+    "summary": "mutually exclusive lamp states",
+    "concepts": [
+      "truth_constraints"
+    ]
+  },
+  {
+    "intent_id": "INT117",
+    "summary": "stock threshold shortfall",
+    "concepts": [
+      "resource_budget",
+      "arithmetic"
+    ]
+  },
+  {
+    "intent_id": "INT118",
+    "summary": "half open meeting overlap",
+    "concepts": [
+      "interval_overlap"
+    ]
+  },
+  {
+    "intent_id": "INT119",
+    "summary": "league scoring tie breaker",
+    "concepts": [
+      "ordering",
+      "weighted_score"
+    ]
+  },
+  {
+    "intent_id": "INT120",
+    "summary": "necessary conditions and causal inference",
+    "concepts": [
+      "necessary_condition",
+      "causal_inference"
+    ]
+  },
+  {
+    "intent_id": "INT121",
+    "summary": "weight and capability selection",
+    "concepts": [
+      "resource_budget",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT122",
+    "summary": "minimum weighted path transfer penalty",
+    "concepts": [
+      "shortest_path",
+      "optimization"
+    ]
+  },
+  {
+    "intent_id": "INT123",
+    "summary": "inclusion exclusion survey union",
+    "concepts": [
+      "set_operations"
+    ]
+  },
+  {
+    "intent_id": "INT124",
+    "summary": "feasibility of resource allocation",
+    "concepts": [
+      "resource_budget",
+      "eligibility"
+    ]
+  },
+  {
+    "intent_id": "INT125",
+    "summary": "smallest divisibility counterexample",
+    "concepts": [
+      "integer_divisibility",
+      "logical_implication"
+    ]
+  },
+  {
+    "intent_id": "INT126",
+    "summary": "fraction subtraction",
+    "concepts": [
+      "arithmetic",
+      "fraction"
+    ]
+  },
+  {
+    "intent_id": "INT127",
+    "summary": "litre millilitre conversion",
+    "concepts": [
+      "unit_conversion"
+    ]
+  },
+  {
+    "intent_id": "INT128",
+    "summary": "arithmetic mean",
+    "concepts": [
+      "descriptive_statistics"
+    ]
+  },
+  {
+    "intent_id": "INT129",
+    "summary": "square perimeter",
+    "concepts": [
+      "geometry"
+    ]
+  },
+  {
+    "intent_id": "INT130",
+    "summary": "exponent quotient",
+    "concepts": [
+      "exponentiation"
+    ]
+  },
+  {
+    "intent_id": "INT131",
+    "summary": "next simultaneous ringing LCM",
+    "concepts": [
+      "integer_divisibility"
+    ]
+  },
+  {
+    "intent_id": "INT132",
+    "summary": "annulus area",
+    "concepts": [
+      "geometry"
+    ]
+  },
+  {
+    "intent_id": "INT133",
+    "summary": "arrangements with repeated letters",
+    "concepts": [
+      "combinatorics"
+    ]
+  },
+  {
+    "intent_id": "INT134",
+    "summary": "combined pump rates",
+    "concepts": [
+      "ratio",
+      "fraction"
+    ]
+  },
+  {
+    "intent_id": "INT135",
+    "summary": "median after insertion",
+    "concepts": [
+      "descriptive_statistics"
+    ]
+  },
+  {
+    "intent_id": "INT136",
+    "summary": "hypergeometric probability",
+    "concepts": [
+      "discrete_probability",
+      "combinatorics"
+    ]
+  },
+  {
+    "intent_id": "INT137",
+    "summary": "modular exponentiation",
+    "concepts": [
+      "modular_arithmetic",
+      "exponentiation"
+    ]
+  },
+  {
+    "intent_id": "INT138",
+    "summary": "expected die score",
+    "concepts": [
+      "discrete_probability",
+      "weighted_score"
+    ]
+  },
+  {
+    "intent_id": "INT139",
+    "summary": "coordinate triangle area",
+    "concepts": [
+      "geometry"
+    ]
+  },
+  {
+    "intent_id": "INT140",
+    "summary": "geometric progression sum",
+    "concepts": [
+      "sequence_sum"
+    ]
+  },
+  {
+    "intent_id": "INT141",
+    "summary": "ASCII vowel count",
+    "concepts": [
+      "character_count"
+    ]
+  },
+  {
+    "intent_id": "INT142",
+    "summary": "Celsius Fahrenheit conversion",
+    "concepts": [
+      "unit_conversion"
+    ]
+  },
+  {
+    "intent_id": "INT143",
+    "summary": "sum decimal digits",
+    "concepts": [
+      "arithmetic"
+    ]
+  },
+  {
+    "intent_id": "INT144",
+    "summary": "whitespace word count",
+    "concepts": [
+      "character_count"
+    ]
+  },
+  {
+    "intent_id": "INT145",
+    "summary": "matrix main diagonal sum",
+    "concepts": [
+      "matrix_operations"
+    ]
+  },
+  {
+    "intent_id": "INT146",
+    "summary": "cyclic right rotation",
+    "concepts": [
+      "sequence_reordering"
+    ]
+  },
+  {
+    "intent_id": "INT147",
+    "summary": "run length encoding",
+    "concepts": [
+      "character_count"
+    ]
+  },
+  {
+    "intent_id": "INT148",
+    "summary": "matrix transpose",
+    "concepts": [
+      "matrix_operations"
+    ]
+  },
+  {
+    "intent_id": "INT149",
+    "summary": "Euclidean GCD",
+    "concepts": [
+      "integer_divisibility"
+    ]
+  },
+  {
+    "intent_id": "INT150",
+    "summary": "first unique character index",
+    "concepts": [
+      "character_count",
+      "duplicate_handling"
+    ]
+  },
+  {
+    "intent_id": "INT151",
+    "summary": "unweighted BFS distance",
+    "concepts": [
+      "shortest_path"
+    ]
+  },
+  {
+    "intent_id": "INT152",
+    "summary": "ordered one two step count",
+    "concepts": [
+      "combinatorics",
+      "dynamic_programming"
+    ]
+  },
+  {
+    "intent_id": "INT153",
+    "summary": "topological order cycle detection",
+    "concepts": [
+      "precedence",
+      "ordering"
+    ]
+  },
+  {
+    "intent_id": "INT154",
+    "summary": "maximum contiguous slice sum",
+    "concepts": [
+      "maximum_selection",
+      "optimization"
+    ]
+  },
+  {
+    "intent_id": "INT155",
+    "summary": "edit distance dynamic programming",
+    "concepts": [
+      "dynamic_programming"
+    ]
+  }
+]

@@ -10,7 +10,8 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `2a0f655` (coding expansion,
+- Latest owner-confirmed GitHub checkpoint: `71713ba` (full consolidation,
+  797/797 Windows tests); `2a0f655` (coding expansion,
   770/770 Windows tests); `0b13d7d` (mathematics expansion,
   724/724 Windows tests); `00bfc42` (reasoning expansion,
   704/704 Windows tests); `dbcf1c2` (translation expansion,
@@ -82,8 +83,14 @@ Do not equate passing tests with completed research.
   prompt/translation-payload audits pass (zero findings across 640,800
   prompt pairs and 432 translation payload pairs); source records remain
   unchanged. Local regression suite: 797/797 (27 new consolidation cases). See [dataset consolidation](dataset_consolidation.md).
-  Owner installation and final linguistic/technical quality audit remain
-  pending; the dataset is not frozen.
+  Owner installation confirmed at 71713ba (797 tests and identical hash).
+  [Quality audit screening](dataset_quality_audit.md) now covers every row
+  structurally and all 150 English controls at intent level; 136 semantic
+  concept pairs flagged, 15 targeted pair notes, 17 unapplied field
+  proposals, and 205 historical V3 annotations verified. Local suite: 818
+  passing (21 new). Full linguistic
+  review, full V4 private reconciliation, real embedding audit and freeze
+  remain pending; no independent human verification.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -120,7 +127,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; deterministic consolidation implemented locally; owner installation, final quality audit and freeze pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; deterministic consolidation owner-confirmed; quality screening implemented; detailed review, correction adjudication and freeze pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -148,12 +155,11 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `2a0f655`. Next:
+The owner-confirmed baseline is `71713ba`. Next:
 
-1. Apply the consolidation patch, run
-   `python -m src.consolidate_dataset --check --audit`, full-matrix
-   validation and the complete regression suite. Commit only the
-   intended consolidation files after these checks pass.
+1. Apply quality audit patch and run `python -m src.audit_quality --check`,
+   then the full regression suite. Reconcile local private review
+   annotations using the documented optional command.
 2. Perform the final quality audit on the consolidated fingerprint:
    linguistic and technical review, semantic leakage checks, correction
    reconciliation, and independent review where available. Keep all

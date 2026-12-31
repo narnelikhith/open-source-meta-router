@@ -1,0 +1,122 @@
+[
+  {
+    "intents": [
+      "INT009",
+      "INT012"
+    ],
+    "assessment": "related_template",
+    "evidence": "Both ask for constrained student study schedules, but task 009 has assignment deadlines and daily two-hour budget; 012 has employment, sleep and weekly study constraints."
+  },
+  {
+    "intents": [
+      "INT013",
+      "INT075"
+    ],
+    "assessment": "related_template",
+    "evidence": "Both ask for two-hour event plans; cleanup has 12 volunteers, money, rain and safety; exhibition has visitor accessibility and organizer assignments."
+  },
+  {
+    "intents": [
+      "INT040",
+      "INT043"
+    ],
+    "assessment": "related_template",
+    "evidence": "Both evaluate conjunctive eligibility; lab has identity card and permission, scholarship has marks, attendance and deadline. Different constraints and outputs."
+  },
+  {
+    "intents": [
+      "INT041",
+      "INT044"
+    ],
+    "assessment": "related_template",
+    "evidence": "Both have ordering constraints, but task sequence is not the fixed-seat arrangement."
+  },
+  {
+    "intents": [
+      "INT041",
+      "INT153"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Precedence ordering in four fixed tasks versus general topological sorting with directed cycle detection; adjacent-task condition is absent in coding."
+  },
+  {
+    "intents": [
+      "INT046",
+      "INT117"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Arithmetic addition/subtraction appears in stock reasoning, which additionally compares a threshold and computes shortage."
+  },
+  {
+    "intents": [
+      "INT061",
+      "INT150"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "The first unique character reference uses frequency counting, a primitive from the character-frequency task, but output is an index or -1 and case/space constraints apply."
+  },
+  {
+    "intents": [
+      "INT062",
+      "INT065"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Both use duplicate constraints; stable list deduplication differs from longest contiguous distinct substring."
+  },
+  {
+    "intents": [
+      "INT064",
+      "INT118"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Both use interval overlap, but merge task uses closed integer intervals including shared endpoints; appointment task uses half-open intervals and positive-duration overlap."
+  },
+  {
+    "intents": [
+      "INT075",
+      "INT077"
+    ],
+    "assessment": "related_template",
+    "evidence": "Related event planning and accessibility, distinct exhibition logistics versus volunteer communication and problem reporting."
+  },
+  {
+    "intents": [
+      "INT121",
+      "INT124"
+    ],
+    "assessment": "related_template",
+    "evidence": "Both ask about resource feasibility; two distinct equipment items with capabilities versus separate station minima and two resource budgets."
+  },
+  {
+    "intents": [
+      "INT122",
+      "INT151"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Weighted routes with transfer penalties versus general unweighted directed BFS returning edge count. Same broad shortest-path family, different objective and algorithm."
+  },
+  {
+    "intents": [
+      "INT125",
+      "INT131"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Both rely on LCM, but one disproves an implication and the other asks for simultaneous bell timing."
+  },
+  {
+    "intents": [
+      "INT125",
+      "INT149"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Both use divisibility concepts, but counterexample via LCM versus Euclidean GCD implementation."
+  },
+  {
+    "intents": [
+      "INT152",
+      "INT155"
+    ],
+    "assessment": "related_algorithm",
+    "evidence": "Both dynamic programming; one counts ordered step sequences, the other minimizes edit cost."
+  }
+]
