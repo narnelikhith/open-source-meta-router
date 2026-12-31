@@ -185,13 +185,18 @@ or independent human review was performed. See
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The latest owner-confirmed GitHub baseline is `ab373b7`. Next:
+The owner pushed `8206d5a` after 873 passing Windows tests, a clean lexical
+audit and the 414-pair control screen. The follow-on
+[corrected embedding audit](embedding_revision_audit.md) verifies the
+parent report/cache and reuses 1,730 exact encoder inputs, with ten text
+inputs requiring fresh inference. The real parent cache was checked in
+development; corrected model inference remains pending on the owner machine.
 
-1. Verify the corrected candidate and priority-control review patch on Windows;
-   run the full regression suite and commit the correction artifacts only.
-2. Run a version-bound embedding screen for the corrected candidate, continue
-   variant-level review of prioritized pairs, and resolve open linguistic
-   and protocol limitations. Preserve the parent and all historical evidence.
+1. Apply and test the version-specific embedding driver, then execute its
+   check and offline run against the original cache and environment.
+2. Review the resulting comparison, continue variant-level review of
+   prioritized pairs, and resolve open linguistic and protocol limitations.
+   Preserve the parent and all historical evidence.
 3. Freeze only after the quality gate has been completed and documented.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
