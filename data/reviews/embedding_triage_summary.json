@@ -1,0 +1,275 @@
+{
+  "all_original_candidates_retained": true,
+  "configuration_sha256": "57652e4c834c825c0d79f6b515c5a8abba8f7501918ac8c0bfcb7c4f5c547d4c",
+  "confirmed_leakage_count": null,
+  "dataset_frozen": false,
+  "dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "independent_human_verification": false,
+  "instruction_diagnostics_recomputed": {
+    "different_target": {
+      "count": 8600,
+      "max": 0.992293776579498,
+      "median": 0.888445932230428,
+      "min": 0.7763551864420324,
+      "p05": 0.8257172677113082,
+      "p95": 0.9640395132769325
+    },
+    "same_target": {
+      "count": 2200,
+      "max": 1.0,
+      "median": 0.903204072553038,
+      "min": 0.8017330369809513,
+      "p05": 0.8421391125719789,
+      "p95": 1.0
+    }
+  },
+  "intent_pairs": 6408,
+  "limitations": [
+    "Matched views use the same embeddings, not independent evidence.",
+    "The original threshold is a diagnostic comparison only, not calibrated for matched medians.",
+    "The top 1% per view is a workload priority, not a statistical threshold or a prediction of leakage.",
+    "No candidate or remaining pair is cleared by low score or priority.",
+    "No inference performed; recomputation verifies supplied vectors, not their origin independently.",
+    "Common instructions may inflate scores; no new stripped-text embeddings are generated."
+  ],
+  "matched_above_original_threshold": {
+    "codemixed": 387,
+    "english": 51,
+    "matched_median": 318,
+    "native": 240,
+    "romanized": 2173
+  },
+  "matched_distributions": {
+    "codemixed": {
+      "count": 6408,
+      "max": 0.9728173100244047,
+      "median": 0.8409341099211589,
+      "min": 0.7437918209055583,
+      "p05": 0.793863412807142,
+      "p95": 0.8890917569613385
+    },
+    "english": {
+      "count": 6408,
+      "max": 0.9556273395934434,
+      "median": 0.7823454138289814,
+      "min": 0.6810614619123624,
+      "p05": 0.731599585645384,
+      "p95": 0.8446366628013535
+    },
+    "matched_median": {
+      "count": 6408,
+      "max": 0.9744734281954529,
+      "median": 0.8354767540375923,
+      "min": 0.7408010792887334,
+      "p05": 0.7907848202864881,
+      "p95": 0.881743837271061
+    },
+    "native": {
+      "count": 6408,
+      "max": 0.9749883902643596,
+      "median": 0.8144925585684004,
+      "min": 0.6619056235140799,
+      "p05": 0.7472612584482492,
+      "p95": 0.8706853996250171
+    },
+    "romanized": {
+      "count": 6408,
+      "max": 0.9801823898089771,
+      "median": 0.8682305198154535,
+      "min": 0.7738207503611183,
+      "p05": 0.8188121393900832,
+      "p95": 0.9218990920056667
+    }
+  },
+  "matrix_sha256": {
+    "full": "fd03aa4a4b0a3503ceb56672143afc7e00fbda21a91a0f6766ff3d743da1d42f",
+    "instruction": "77a7ef1a1ee0a7af52cf6a27073d1f3be9661ea22fed689b6d0a72772351a804",
+    "payload": "f63983104c58a92e2f5485a1ce886ddbc9abc383f38c775521e107c32a8f2334"
+  },
+  "model_revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "original_calibration": {
+    "balanced_accuracy": 0.695054945054945,
+    "fn": 17,
+    "fp": 8,
+    "recall": 0.5952380952380952,
+    "specificity": 0.7948717948717948,
+    "threshold": 0.8818871726864865,
+    "tn": 31,
+    "tp": 25
+  },
+  "original_candidates_recomputed": 3176,
+  "original_concept_union": 3201,
+  "original_max_witness_forms": {
+    "codemixed / codemixed": 108,
+    "codemixed / romanized": 23,
+    "native / native": 8,
+    "native / romanized": 2,
+    "romanized / romanized": 3035
+  },
+  "original_same_task_count": 814,
+  "original_threshold_diagnostic_only": 0.8818871726864865,
+  "payload_calibration": {
+    "balanced_accuracy": 1.0,
+    "fn": 0,
+    "fp": 0,
+    "recall": 1.0,
+    "specificity": 1.0,
+    "threshold": 0.8702223348067853,
+    "tn": 12,
+    "tp": 7
+  },
+  "priority_counts": {
+    "P1": 189,
+    "P2": 225,
+    "P3": 2787,
+    "P4": 3207
+  },
+  "source_report_sha256": "7451c5affdb0b53df096751a414b677cb3e77dc757268c714ca3064252618e78",
+  "threshold_roundoff_boundary_pairs": {
+    "full": 0,
+    "payload": 0
+  },
+  "top_english_pairs": [
+    {
+      "cosine": 0.9556273395934434,
+      "intents": [
+        "INT056",
+        "INT060"
+      ]
+    },
+    {
+      "cosine": 0.9168093171373496,
+      "intents": [
+        "INT141",
+        "INT144"
+      ]
+    },
+    {
+      "cosine": 0.9160775807234878,
+      "intents": [
+        "INT065",
+        "INT150"
+      ]
+    },
+    {
+      "cosine": 0.9158931507385987,
+      "intents": [
+        "INT144",
+        "INT147"
+      ]
+    },
+    {
+      "cosine": 0.9153138032947344,
+      "intents": [
+        "INT057",
+        "INT065"
+      ]
+    },
+    {
+      "cosine": 0.9112781433749348,
+      "intents": [
+        "INT065",
+        "INT144"
+      ]
+    },
+    {
+      "cosine": 0.9105501512028387,
+      "intents": [
+        "INT057",
+        "INT061"
+      ]
+    },
+    {
+      "cosine": 0.9082106258493128,
+      "intents": [
+        "INT147",
+        "INT150"
+      ]
+    },
+    {
+      "cosine": 0.904122007219983,
+      "intents": [
+        "INT061",
+        "INT147"
+      ]
+    },
+    {
+      "cosine": 0.9025864810896532,
+      "intents": [
+        "INT057",
+        "INT147"
+      ]
+    },
+    {
+      "cosine": 0.902389484351916,
+      "intents": [
+        "INT141",
+        "INT150"
+      ]
+    },
+    {
+      "cosine": 0.8998722818434797,
+      "intents": [
+        "INT064",
+        "INT151"
+      ]
+    },
+    {
+      "cosine": 0.8996065920772796,
+      "intents": [
+        "INT146",
+        "INT148"
+      ]
+    },
+    {
+      "cosine": 0.8973607705709866,
+      "intents": [
+        "INT062",
+        "INT147"
+      ]
+    },
+    {
+      "cosine": 0.8958156072947999,
+      "intents": [
+        "INT065",
+        "INT154"
+      ]
+    },
+    {
+      "cosine": 0.895525994956035,
+      "intents": [
+        "INT144",
+        "INT152"
+      ]
+    },
+    {
+      "cosine": 0.8954299650308675,
+      "intents": [
+        "INT061",
+        "INT150"
+      ]
+    },
+    {
+      "cosine": 0.895147830622207,
+      "intents": [
+        "INT146",
+        "INT153"
+      ]
+    },
+    {
+      "cosine": 0.8948046342181486,
+      "intents": [
+        "INT143",
+        "INT145"
+      ]
+    },
+    {
+      "cosine": 0.8936906789371909,
+      "intents": [
+        "INT060",
+        "INT062"
+      ]
+    }
+  ],
+  "top_rank_count_per_view": 65
+}

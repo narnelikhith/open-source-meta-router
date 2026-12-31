@@ -1,0 +1,1101 @@
+{
+  "dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "source_report_sha256": "7451c5affdb0b53df096751a414b677cb3e77dc757268c714ca3064252618e78",
+  "review_type": "ai_assisted",
+  "independent_human_verification": false,
+  "scope": "Targeted control and payload screen only; no variant-level clearance, split change or final leakage determination.",
+  "review_count": 60,
+  "reviews": [
+    {
+      "intents": [
+        "INT007",
+        "INT008"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8824631863091477,
+      "max_full_cosine": 0.9275111625944582,
+      "control_sha256": [
+        "585b199c26bda559e9974b0171346cf32766930135a557fb70f3fc0917c1cdf7",
+        "3dcdfebb607d213876b21cdcc0b7cdc24e5fbd3e3c9ee55c346b9bb9cc98ae28"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT007 requires three productive morning habits; INT008 requires three cheap indoor hobbies without a phone. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT007",
+        "INT068"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8886365262108532,
+      "max_full_cosine": 0.9125020202463541,
+      "control_sha256": [
+        "585b199c26bda559e9974b0171346cf32766930135a557fb70f3fc0917c1cdf7",
+        "cc694ca2cfa1521244a08fd12af66e4cda0cb706bfc6592eb4faf71afc4ffba6"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT007 requires three productive morning habits; INT068 requires four ways to organize a small desk using existing household items. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT044",
+        "INT045"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8859608273311971,
+      "max_full_cosine": 0.9398928184977307,
+      "control_sha256": [
+        "2d4109f9168b8d4a8ccc17301b070fa22b323a09b75d107fe9997f2a0f473736",
+        "a80c1fb2dfe71fd1516b356310582ff5b0acb0d28c7afeb99d2061f6265b4cea"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT044 requires unique five-person seat order under positional constraints; INT045 requires prize location satisfying exactly one true statement. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT049",
+        "INT053"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8935542177205543,
+      "max_full_cosine": 0.9576476493006478,
+      "control_sha256": [
+        "df380d6495e21b2a8dcb7f5356436215a163700898efb29f2cb997f4e87dc030",
+        "4c2e5aaaaefc2e36e8c275bfc51794130d7e0104c63d1a947513b9fad3aa3830"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT049 requires one linear equation in x; INT053 requires x+y from two simultaneous equations. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT051",
+        "INT129"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8876148510189689,
+      "max_full_cosine": 0.9380638882654554,
+      "control_sha256": [
+        "a3a6f75e600885987a81116a6ead618bb823262bfd2ccf85f3472eb21c86ef96",
+        "9495be5eb37093e134656b5721da4e6d6f06bf427c98c580ff94c20575c7b475"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT051 requires hypotenuse for perpendicular sides 9 and 12 cm; INT129 requires perimeter of square with 13.5 cm sides. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT060"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold",
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.9556273395934434,
+      "max_full_cosine": 0.9844638471321294,
+      "control_sha256": [
+        "6774753f6e462fdb889130cbb47d96702d7520ba71b9daae447ae5912ef4b797",
+        "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT056 requires boolean integer parity; INT060 requires boolean primality with integers below 2 excluded. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8852598082178397,
+      "max_full_cosine": 0.9494918011206791,
+      "control_sha256": [
+        "6774753f6e462fdb889130cbb47d96702d7520ba71b9daae447ae5912ef4b797",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT056 requires boolean integer parity; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT061"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9105501512028387,
+      "max_full_cosine": 0.9656669470357311,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT061 requires dictionary of global character frequencies including spaces and case. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT062"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8871914979962041,
+      "max_full_cosine": 0.9552488495950098,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT062 requires stable removal of duplicate list values. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT063"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8845753276082279,
+      "max_full_cosine": 0.9560720477093901,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT063 requires boolean validity of bracket nesting. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT065"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9153138032947344,
+      "max_full_cosine": 0.9602114714598596,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT065 requires length of longest contiguous unique-character substring using a sliding window. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT141"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8899686624885864,
+      "max_full_cosine": 0.9524642309418538,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT141 requires count ASCII vowels ignoring case. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT142"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8821459184633382,
+      "max_full_cosine": 0.9460555967857166,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "0d83adc5bff98e466e64e79f990192d3291ea465a32c8c264ef8679dfc82accd"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT142 requires unrounded Celsius-to-Fahrenheit conversion. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT143"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8867219500469091,
+      "max_full_cosine": 0.9582895523996439,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "3bb751fa884adb95c07d8b6331f41976cf8d295bab12808cc8f24dfca4cd9cb2"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT143 requires sum decimal digits of absolute integer value. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9025864810896532,
+      "max_full_cosine": 0.9558541016849893,
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT057 requires string reversal; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT151"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8838803546753058,
+      "max_full_cosine": 0.9507680675337453,
+      "control_sha256": [
+        "8c6f8317b29205e3dba96430c844c20cc517c8bdbcdc391c84ded480efb29e9b",
+        "16853da27c820610d73bcd8c6ad7d6172304541a1d4208af96874319a6551a29"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT059 requires index of target in a sorted distinct integer list using binary search; INT151 requires minimum directed unweighted graph distance using BFS. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT062"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8936906789371909,
+      "max_full_cosine": 0.9611107098176992,
+      "control_sha256": [
+        "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea",
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT060 requires boolean primality with integers below 2 excluded; INT062 requires stable removal of duplicate list values. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT143"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8865431406574681,
+      "max_full_cosine": 0.9590909729239785,
+      "control_sha256": [
+        "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea",
+        "3bb751fa884adb95c07d8b6331f41976cf8d295bab12808cc8f24dfca4cd9cb2"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT060 requires boolean primality with integers below 2 excluded; INT143 requires sum decimal digits of absolute integer value. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT065"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8908354959487206,
+      "max_full_cosine": 0.963027331932584,
+      "control_sha256": [
+        "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT061 requires dictionary of global character frequencies including spaces and case; INT065 requires length of longest contiguous unique-character substring using a sliding window. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT141"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8842267585234249,
+      "max_full_cosine": 0.9588850846812439,
+      "control_sha256": [
+        "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+        "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT061 requires dictionary of global character frequencies including spaces and case; INT141 requires count ASCII vowels ignoring case. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.904122007219983,
+      "max_full_cosine": 0.9658082720419687,
+      "control_sha256": [
+        "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT061 requires dictionary of global character frequencies including spaces and case; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT150"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8954299650308675,
+      "max_full_cosine": 0.9592158061728998,
+      "control_sha256": [
+        "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT061 requires dictionary of global character frequencies including spaces and case; INT150 requires index of first globally unique character or -1. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8973607705709866,
+      "max_full_cosine": 0.9499471811213109,
+      "control_sha256": [
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT062 requires stable removal of duplicate list values; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT148"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8856857570849949,
+      "max_full_cosine": 0.9460789159792146,
+      "control_sha256": [
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+        "5cf628e35c59896116a3927c9b4fceaafcb0b9c743d775ea6f48c09800663f52"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT062 requires stable removal of duplicate list values; INT148 requires transpose rectangular matrix without mutation. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8908917585727492,
+      "max_full_cosine": 0.9525621712645496,
+      "control_sha256": [
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT062 requires stable removal of duplicate list values; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT153"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8865730378976149,
+      "max_full_cosine": 0.9444667417745649,
+      "control_sha256": [
+        "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+        "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT062 requires stable removal of duplicate list values; INT153 requires any valid topological vertex ordering or empty for cycle. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT065"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8879902182040352,
+      "max_full_cosine": 0.9567606660316949,
+      "control_sha256": [
+        "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7",
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT063 requires boolean validity of bracket nesting; INT065 requires length of longest contiguous unique-character substring using a sliding window. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT144"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.890944132669475,
+      "max_full_cosine": 0.9506795479397874,
+      "control_sha256": [
+        "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7",
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT063 requires boolean validity of bracket nesting; INT144 requires count nonempty whitespace-separated words. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8932903999453021,
+      "max_full_cosine": 0.9622253663865907,
+      "control_sha256": [
+        "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT063 requires boolean validity of bracket nesting; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.890476957130094,
+      "max_full_cosine": 0.9478475258881233,
+      "control_sha256": [
+        "f4350a3a89e0d95fa99ca26e694f487e5177abd3f100ef83c6dff93729253616",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT064 requires merge overlapping or endpoint-sharing closed intervals; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT151"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8998722818434797,
+      "max_full_cosine": 0.949012790395835,
+      "control_sha256": [
+        "f4350a3a89e0d95fa99ca26e694f487e5177abd3f100ef83c6dff93729253616",
+        "16853da27c820610d73bcd8c6ad7d6172304541a1d4208af96874319a6551a29"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT064 requires merge overlapping or endpoint-sharing closed intervals; INT151 requires minimum directed unweighted graph distance using BFS. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8883016146904634,
+      "max_full_cosine": 0.9536629526834816,
+      "control_sha256": [
+        "f4350a3a89e0d95fa99ca26e694f487e5177abd3f100ef83c6dff93729253616",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT064 requires merge overlapping or endpoint-sharing closed intervals; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT144"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9112781433749348,
+      "max_full_cosine": 0.9542845358621139,
+      "control_sha256": [
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT065 requires length of longest contiguous unique-character substring using a sliding window; INT144 requires count nonempty whitespace-separated words. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT150"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9160775807234878,
+      "max_full_cosine": 0.968779867748574,
+      "control_sha256": [
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT065 requires length of longest contiguous unique-character substring using a sliding window; INT150 requires index of first globally unique character or -1. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT154"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8958156072947999,
+      "max_full_cosine": 0.9602724041276307,
+      "control_sha256": [
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+        "214b1c1f9011b4b399aa936ee5ec404682582de0b1097fd796a339a062f1ef1c"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT065 requires length of longest contiguous unique-character substring using a sliding window; INT154 requires maximum sum of nonempty contiguous integer slice. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT082",
+        "INT083"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8834653532306483,
+      "max_full_cosine": 0.9338443351237942,
+      "control_sha256": [
+        "9b8f58a2c844d3104433d5f3f398a2a2f14fcf6acdd6d1e24d56385be7674e42",
+        "02382b9b5cdac6da10ba934522c95a18467b8ae0fc7bfc8fc73d0c032db48ff9"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT082 requires seasons caused by axial tilt and sunlight angle; INT083 requires evaporative cooling explained by particle energy. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT091"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.8140924191776667,
+      "max_full_cosine": 0.977636180419391,
+      "control_sha256": [
+        "d0927135006fead65c3f169b32a642ef33be8e18c186cc4dec0dfc8950ae7597",
+        "24d12b9641842b5738bc08498855b42d6b7a169a62cb204ed61e1148f1c0f08c"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT090 requires repair cafe advice and requirement to bring a broken item; INT091 requires museum audio guide purpose, languages and playback speed. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT093"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.7851353988711055,
+      "max_full_cosine": 0.9712739827715194,
+      "control_sha256": [
+        "24d12b9641842b5738bc08498855b42d6b7a169a62cb204ed61e1148f1c0f08c",
+        "e92785c2e11aa36cca0e41e453e2e52e0cb8395ce07dc422767c36a8e12a7dbe"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT091 requires museum audio guide purpose, languages and playback speed; INT093 requires drinking-water refill stations and monthly filter checks. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT095"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.8341696742829243,
+      "max_full_cosine": 0.9713887155938383,
+      "control_sha256": [
+        "eb5300512aeb4310aea2653512920cf51eea32c4c2037ed46c7c4f8355ee1f29",
+        "86600a21af6e5f9e5068995b61159f352fd9feaebf2b0c0696dea2fd227cab23"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT094 requires science fair registration, mandatory safety inspection and judging; INT095 requires bicycle docking, secure lock, fault reporting and weekly inspection. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT095",
+        "INT096"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.8309436043254725,
+      "max_full_cosine": 0.9700083934445529,
+      "control_sha256": [
+        "86600a21af6e5f9e5068995b61159f352fd9feaebf2b0c0696dea2fd227cab23",
+        "05cea970fc0e522877ace0ad2f81c20ec9b9c35fc4cb8ed49c2021338b5f8de1"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT095 requires bicycle docking, secure lock, fault reporting and weekly inspection; INT096 requires accessible digital form labels, keyboard navigation, error messages and user testing. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT099",
+        "INT100"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.803445442062365,
+      "max_full_cosine": 0.9703590638671645,
+      "control_sha256": [
+        "664cc9397fcc967ed2d0b04b641f8f033d4364400dc46525ee72b52296b81e28",
+        "f1ddfbfb66966dde37d1a57b44dff6faa584cbe585ef16a5821cc2b95c08c928"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT099 requires fragile textile display with low light, humidity control and four-week limit; INT100 requires offline lesson downloads, synchronization and 30-day outdated-content warning. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT100",
+        "INT101"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.8013530385780473,
+      "max_full_cosine": 0.9706023603570152,
+      "control_sha256": [
+        "f1ddfbfb66966dde37d1a57b44dff6faa584cbe585ef16a5821cc2b95c08c928",
+        "c8c4bc8f528792946c2b8ef6b71264f4a51bb246e7d6c24254b66f2e85a13c9b"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT100 requires offline lesson downloads, synchronization and 30-day outdated-content warning; INT101 requires pipe sensor leak alerts, costs, false alarms and manual verification. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT128",
+        "INT135"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8870077482575,
+      "max_full_cosine": 0.8922169087665031,
+      "control_sha256": [
+        "65e57cdb3c6113bff54fcc5fbe4b3df4a0ebd0c9ea4c8f54e756668035b2ebec",
+        "020f0379c1cc0e51f5d52939b2cade94545a2f0a2c23d59ccb29dd585edee2c4"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT128 requires arithmetic mean of five observations; INT135 requires median after adding 17 to six observations. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT129",
+        "INT132"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8901588248971167,
+      "max_full_cosine": 0.9226259965144906,
+      "control_sha256": [
+        "9495be5eb37093e134656b5721da4e6d6f06bf427c98c580ff94c20575c7b475",
+        "73ce90ccffdbec5e7c07a820d2087884536d504b2a3ef6082ad227745fb70744"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT129 requires perimeter of square with 13.5 cm sides; INT132 requires exact annulus area from radii 7 and 3. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT132",
+        "INT139"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8883506051918267,
+      "max_full_cosine": 0.9175533836162187,
+      "control_sha256": [
+        "73ce90ccffdbec5e7c07a820d2087884536d504b2a3ef6082ad227745fb70744",
+        "da79faf311e2523c6dbb0522e8f9b9329ddc53fc14d29755f5f8341aa505f3b8"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT132 requires exact annulus area from radii 7 and 3; INT139 requires exact coordinate triangle area. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT144"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9168093171373496,
+      "max_full_cosine": 0.967461222751935,
+      "control_sha256": [
+        "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289",
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT141 requires count ASCII vowels ignoring case; INT144 requires count nonempty whitespace-separated words. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT150"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold",
+        "top_eight_full_max"
+      ],
+      "english_cosine": 0.902389484351916,
+      "max_full_cosine": 0.9720718571962044,
+      "control_sha256": [
+        "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289",
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT141 requires count ASCII vowels ignoring case; INT150 requires index of first globally unique character or -1. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT145"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8948046342181486,
+      "max_full_cosine": 0.9684626666703301,
+      "control_sha256": [
+        "3bb751fa884adb95c07d8b6331f41976cf8d295bab12808cc8f24dfca4cd9cb2",
+        "511b4aae68c19cea8e9bee4c8945a7ccc9d1e4a36001f0408a3abb00f871728a"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT143 requires sum decimal digits of absolute integer value; INT145 requires sum main diagonal of a square matrix. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT147"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9158931507385987,
+      "max_full_cosine": 0.9566363156239844,
+      "control_sha256": [
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT144 requires count nonempty whitespace-separated words; INT147 requires ordered consecutive character run tuples. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.895525994956035,
+      "max_full_cosine": 0.9553108161894727,
+      "control_sha256": [
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT144 requires count nonempty whitespace-separated words; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT148"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8996065920772796,
+      "max_full_cosine": 0.9534454932393115,
+      "control_sha256": [
+        "812189dbdd485b85c2accb6d074210560b73cf488b667a0f2a31618f31442224",
+        "5cf628e35c59896116a3927c9b4fceaafcb0b9c743d775ea6f48c09800663f52"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT146 requires cyclic right rotation of list preserving input; INT148 requires transpose rectangular matrix without mutation. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8858895576769987,
+      "max_full_cosine": 0.9538838741128938,
+      "control_sha256": [
+        "812189dbdd485b85c2accb6d074210560b73cf488b667a0f2a31618f31442224",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT146 requires cyclic right rotation of list preserving input; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT153"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.895147830622207,
+      "max_full_cosine": 0.9627738787904501,
+      "control_sha256": [
+        "812189dbdd485b85c2accb6d074210560b73cf488b667a0f2a31618f31442224",
+        "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT146 requires cyclic right rotation of list preserving input; INT153 requires any valid topological vertex ordering or empty for cycle. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT150"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.9082106258493128,
+      "max_full_cosine": 0.9694726032138278,
+      "control_sha256": [
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01",
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT147 requires ordered consecutive character run tuples; INT150 requires index of first globally unique character or -1. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT155"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8902717581483248,
+      "max_full_cosine": 0.9640761674151279,
+      "control_sha256": [
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01",
+        "9e718f721b3ba56bae442234fe2308cd87e714d5a0b4bbb313eebfa1ecc4bfff"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT147 requires ordered consecutive character run tuples; INT155 requires minimum unit-cost insertion/deletion/substitution edit distance. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT152"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8924936301758848,
+      "max_full_cosine": 0.9605779685150349,
+      "control_sha256": [
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT150 requires index of first globally unique character or -1; INT152 requires count ordered sequences of 1/2-step moves. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT153"
+      ],
+      "scope": "english_control_comparison",
+      "selection": [
+        "english_above_threshold"
+      ],
+      "english_cosine": 0.8898902724031413,
+      "max_full_cosine": 0.9596512318721172,
+      "control_sha256": [
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069",
+        "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "INT150 requires index of first globally unique character or -1; INT153 requires any valid topological vertex ordering or empty for cycle. These require different outputs or source-specific information; related task templates do not establish equivalence."
+    },
+    {
+      "intents": [
+        "INT102",
+        "INT105"
+      ],
+      "scope": "translation_payload_comparison",
+      "selection": [
+        "payload_above_threshold"
+      ],
+      "cosine": 0.8828094797262167,
+      "witness_ids": [
+        "INT102.reference",
+        "INT105.reference"
+      ],
+      "witness_texts": [
+        "कृपया आज शाम 5 बजे से पहले स्वागत कक्ष से अपना पार्सल ले लीजिए।",
+        "மாலை 6 மணிக்குப் பேருந்து நிறுத்தத்தில் சந்திப்போம்; உனக்குத் தாமதமானால் எனக்குச் செய்தி அனுப்பு."
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "Hindi parcel collection at reception before 5 pm versus Tamil meeting at bus stop at 6 pm and messaging if late."
+    },
+    {
+      "intents": [
+        "INT030",
+        "INT102"
+      ],
+      "scope": "translation_payload_comparison",
+      "selection": [
+        "payload_above_threshold"
+      ],
+      "cosine": 0.8806795400038224,
+      "witness_ids": [
+        "INT030.reference",
+        "INT102.reference"
+      ],
+      "witness_texts": [
+        "कृपया कमरे से बाहर जाने से पहले खिड़की बंद कर दीजिए।",
+        "कृपया आज शाम 5 बजे से पहले स्वागत कक्ष से अपना पार्सल ले लीजिए।"
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "Hindi window closure before leaving a room versus parcel collection at reception before 5 pm."
+    },
+    {
+      "intents": [
+        "INT035",
+        "INT107"
+      ],
+      "scope": "translation_payload_comparison",
+      "selection": [
+        "payload_above_threshold"
+      ],
+      "cosine": 0.8784869293769925,
+      "witness_ids": [
+        "INT035.reference",
+        "INT107.source_text"
+      ],
+      "witness_texts": [
+        "మీ గుర్తింపు కార్డు పోయినట్లయితే, ఆ విషయాన్ని కార్యాలయంలో తెలియజేయండి. కొత్త గుర్తింపు కార్డు అందే వరకు మీరు తాత్కాలిక ప్రవేశ పత్రాన్ని ఉపయోగించాలి.",
+        "పార్సిల్ పంపే ముందు మాత్రమే డెలివరీ చిరునామాను మార్చవచ్చు. కొత్త చిరునామాను ఆర్డర్ సంఖ్యతో పాటు పంపండి. మార్పు నమోదైనట్లు నిర్ధారణ సందేశం అందిందో లేదో చూసుకోండి."
+      ],
+      "assessment": "distinct_requirements_in_reviewed_view",
+      "reason": "Telugu lost ID reporting and temporary pass until replacement versus address change before dispatch, order number and confirmation."
+    }
+  ]
+}

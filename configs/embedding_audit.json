@@ -1,0 +1,831 @@
+{
+  "source_commit_owner_confirmed": "1f1dc23",
+  "dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "concept_report_sha256": "ad357bcec6fa2178b1efb410d228189c347cef4d5f1f08af7fa5488bea3a5d3c",
+  "model_id": "intfloat/multilingual-e5-small",
+  "model_revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "weights_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+  "model_files": [
+    "config.json",
+    "model.safetensors",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "sentencepiece.bpe.model"
+  ],
+  "dimension": 384,
+  "max_length": 512,
+  "prefix": "query: ",
+  "pooling": "attention_mask_mean_l2",
+  "device": "cpu",
+  "batch_size": 16,
+  "threads": 4,
+  "priority_margin": 0.03,
+  "calibration": {
+    "label_type": "AI-assisted provisional semantic anchors; not independent human verification",
+    "full": [
+      {
+        "ids": [
+          "INT006_en_english",
+          "INT006_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend"
+      },
+      {
+        "ids": [
+          "INT006_en_english",
+          "INT006_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend"
+      },
+      {
+        "ids": [
+          "INT006_en_english",
+          "INT006_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend"
+      },
+      {
+        "ids": [
+          "INT006_hi_native",
+          "INT006_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT006_ta_native",
+          "INT006_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT006_te_native",
+          "INT006_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "short cheerful birthday greeting for a close friend; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT014_en_english",
+          "INT014_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body"
+      },
+      {
+        "ids": [
+          "INT014_en_english",
+          "INT014_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body"
+      },
+      {
+        "ids": [
+          "INT014_en_english",
+          "INT014_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body"
+      },
+      {
+        "ids": [
+          "INT014_hi_native",
+          "INT014_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT014_ta_native",
+          "INT014_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT014_te_native",
+          "INT014_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "organ that pumps blood through the body; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT022_en_english",
+          "INT022_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces"
+      },
+      {
+        "ids": [
+          "INT022_en_english",
+          "INT022_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces"
+      },
+      {
+        "ids": [
+          "INT022_en_english",
+          "INT022_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces"
+      },
+      {
+        "ids": [
+          "INT022_hi_native",
+          "INT022_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT022_ta_native",
+          "INT022_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT022_te_native",
+          "INT022_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "one-sentence summary of free library resources and reading spaces; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT038_en_english",
+          "INT038_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation"
+      },
+      {
+        "ids": [
+          "INT038_en_english",
+          "INT038_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation"
+      },
+      {
+        "ids": [
+          "INT038_en_english",
+          "INT038_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation"
+      },
+      {
+        "ids": [
+          "INT038_hi_native",
+          "INT038_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT038_ta_native",
+          "INT038_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT038_te_native",
+          "INT038_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "rose/water syllogism and explanation; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT049_en_english",
+          "INT049_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x"
+      },
+      {
+        "ids": [
+          "INT049_en_english",
+          "INT049_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x"
+      },
+      {
+        "ids": [
+          "INT049_en_english",
+          "INT049_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x"
+      },
+      {
+        "ids": [
+          "INT049_hi_native",
+          "INT049_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT049_ta_native",
+          "INT049_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT049_te_native",
+          "INT049_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same equation and requested x; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT057_en_english",
+          "INT057_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print"
+      },
+      {
+        "ids": [
+          "INT057_en_english",
+          "INT057_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print"
+      },
+      {
+        "ids": [
+          "INT057_en_english",
+          "INT057_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print"
+      },
+      {
+        "ids": [
+          "INT057_hi_native",
+          "INT057_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT057_ta_native",
+          "INT057_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT057_te_native",
+          "INT057_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "reverse a string in Python, return not print; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT030_en_english",
+          "INT030_hi_native"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target"
+      },
+      {
+        "ids": [
+          "INT030_en_english",
+          "INT030_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target"
+      },
+      {
+        "ids": [
+          "INT030_en_english",
+          "INT030_te_codemixed"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target"
+      },
+      {
+        "ids": [
+          "INT030_hi_native",
+          "INT030_hi_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT030_ta_native",
+          "INT030_ta_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT030_te_native",
+          "INT030_te_romanized"
+        ],
+        "label": "positive",
+        "rationale": "same source passage and Hindi target; native and romanized siblings"
+      },
+      {
+        "ids": [
+          "INT006_en_english",
+          "INT014_en_english"
+        ],
+        "label": "negative",
+        "rationale": "birthday greeting versus body organ"
+      },
+      {
+        "ids": [
+          "INT006_hi_codemixed",
+          "INT014_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "birthday greeting versus body organ"
+      },
+      {
+        "ids": [
+          "INT006_te_native",
+          "INT014_te_native"
+        ],
+        "label": "negative",
+        "rationale": "birthday greeting versus body organ"
+      },
+      {
+        "ids": [
+          "INT014_en_english",
+          "INT016_en_english"
+        ],
+        "label": "negative",
+        "rationale": "body organ versus sodium symbol"
+      },
+      {
+        "ids": [
+          "INT014_hi_codemixed",
+          "INT016_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "body organ versus sodium symbol"
+      },
+      {
+        "ids": [
+          "INT014_te_native",
+          "INT016_te_native"
+        ],
+        "label": "negative",
+        "rationale": "body organ versus sodium symbol"
+      },
+      {
+        "ids": [
+          "INT018_en_english",
+          "INT021_en_english"
+        ],
+        "label": "negative",
+        "rationale": "DNS purpose versus CPU memory locality"
+      },
+      {
+        "ids": [
+          "INT018_hi_codemixed",
+          "INT021_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "DNS purpose versus CPU memory locality"
+      },
+      {
+        "ids": [
+          "INT018_te_native",
+          "INT021_te_native"
+        ],
+        "label": "negative",
+        "rationale": "DNS purpose versus CPU memory locality"
+      },
+      {
+        "ids": [
+          "INT022_en_english",
+          "INT024_en_english"
+        ],
+        "label": "negative",
+        "rationale": "library benefits versus sleep benefits"
+      },
+      {
+        "ids": [
+          "INT022_hi_codemixed",
+          "INT024_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "library benefits versus sleep benefits"
+      },
+      {
+        "ids": [
+          "INT022_te_native",
+          "INT024_te_native"
+        ],
+        "label": "negative",
+        "rationale": "library benefits versus sleep benefits"
+      },
+      {
+        "ids": [
+          "INT023_en_english",
+          "INT029_en_english"
+        ],
+        "label": "negative",
+        "rationale": "related solar theme but household summary versus technical benefits/challenges"
+      },
+      {
+        "ids": [
+          "INT023_hi_codemixed",
+          "INT029_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "related solar theme but household summary versus technical benefits/challenges"
+      },
+      {
+        "ids": [
+          "INT023_te_native",
+          "INT029_te_native"
+        ],
+        "label": "negative",
+        "rationale": "related solar theme but household summary versus technical benefits/challenges"
+      },
+      {
+        "ids": [
+          "INT038_en_english",
+          "INT042_en_english"
+        ],
+        "label": "negative",
+        "rationale": "syllogism about flowers versus invalid converse about machine"
+      },
+      {
+        "ids": [
+          "INT038_hi_codemixed",
+          "INT042_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "syllogism about flowers versus invalid converse about machine"
+      },
+      {
+        "ids": [
+          "INT038_te_native",
+          "INT042_te_native"
+        ],
+        "label": "negative",
+        "rationale": "syllogism about flowers versus invalid converse about machine"
+      },
+      {
+        "ids": [
+          "INT039_en_english",
+          "INT044_en_english"
+        ],
+        "label": "negative",
+        "rationale": "ordering by height versus constrained seating"
+      },
+      {
+        "ids": [
+          "INT039_hi_codemixed",
+          "INT044_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "ordering by height versus constrained seating"
+      },
+      {
+        "ids": [
+          "INT039_te_native",
+          "INT044_te_native"
+        ],
+        "label": "negative",
+        "rationale": "ordering by height versus constrained seating"
+      },
+      {
+        "ids": [
+          "INT049_en_english",
+          "INT053_en_english"
+        ],
+        "label": "negative",
+        "rationale": "one-variable equation versus simultaneous equations"
+      },
+      {
+        "ids": [
+          "INT049_hi_codemixed",
+          "INT053_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "one-variable equation versus simultaneous equations"
+      },
+      {
+        "ids": [
+          "INT049_te_native",
+          "INT053_te_native"
+        ],
+        "label": "negative",
+        "rationale": "one-variable equation versus simultaneous equations"
+      },
+      {
+        "ids": [
+          "INT052_en_english",
+          "INT140_en_english"
+        ],
+        "label": "negative",
+        "rationale": "arithmetic versus geometric progression"
+      },
+      {
+        "ids": [
+          "INT052_hi_codemixed",
+          "INT140_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "arithmetic versus geometric progression"
+      },
+      {
+        "ids": [
+          "INT052_te_native",
+          "INT140_te_native"
+        ],
+        "label": "negative",
+        "rationale": "arithmetic versus geometric progression"
+      },
+      {
+        "ids": [
+          "INT057_en_english",
+          "INT061_en_english"
+        ],
+        "label": "negative",
+        "rationale": "reverse string versus character frequencies"
+      },
+      {
+        "ids": [
+          "INT057_hi_codemixed",
+          "INT061_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "reverse string versus character frequencies"
+      },
+      {
+        "ids": [
+          "INT057_te_native",
+          "INT061_te_native"
+        ],
+        "label": "negative",
+        "rationale": "reverse string versus character frequencies"
+      },
+      {
+        "ids": [
+          "INT058_en_english",
+          "INT059_en_english"
+        ],
+        "label": "negative",
+        "rationale": "maximum versus binary-search index"
+      },
+      {
+        "ids": [
+          "INT058_hi_codemixed",
+          "INT059_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "maximum versus binary-search index"
+      },
+      {
+        "ids": [
+          "INT058_te_native",
+          "INT059_te_native"
+        ],
+        "label": "negative",
+        "rationale": "maximum versus binary-search index"
+      },
+      {
+        "ids": [
+          "INT030_en_english",
+          "INT031_en_english"
+        ],
+        "label": "negative",
+        "rationale": "closing window in Hindi versus brother reads books in Telugu"
+      },
+      {
+        "ids": [
+          "INT030_hi_codemixed",
+          "INT031_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "closing window in Hindi versus brother reads books in Telugu"
+      },
+      {
+        "ids": [
+          "INT030_te_native",
+          "INT031_te_native"
+        ],
+        "label": "negative",
+        "rationale": "closing window in Hindi versus brother reads books in Telugu"
+      },
+      {
+        "ids": [
+          "INT030_en_english",
+          "INT104_en_english"
+        ],
+        "label": "negative",
+        "rationale": "same Hindi target but closing window versus workshop entrance"
+      },
+      {
+        "ids": [
+          "INT030_hi_codemixed",
+          "INT104_ta_romanized"
+        ],
+        "label": "negative",
+        "rationale": "same Hindi target but closing window versus workshop entrance"
+      },
+      {
+        "ids": [
+          "INT030_te_native",
+          "INT104_te_native"
+        ],
+        "label": "negative",
+        "rationale": "same Hindi target but closing window versus workshop entrance"
+      }
+    ],
+    "payload": [
+      {
+        "ids": [
+          "INT030.source_text",
+          "INT030.reference"
+        ],
+        "label": "positive",
+        "rationale": "close window before leaving room"
+      },
+      {
+        "ids": [
+          "INT031.source_text",
+          "INT031.reference"
+        ],
+        "label": "positive",
+        "rationale": "younger brother reads books in evening"
+      },
+      {
+        "ids": [
+          "INT032.source_text",
+          "INT032.reference"
+        ],
+        "label": "positive",
+        "rationale": "children play beneath large tree"
+      },
+      {
+        "ids": [
+          "INT034.source_text",
+          "INT034.reference"
+        ],
+        "label": "positive",
+        "rationale": "weekday library hours and two-week returns"
+      },
+      {
+        "ids": [
+          "INT105.source_text",
+          "INT105.reference"
+        ],
+        "label": "positive",
+        "rationale": "meet at bus stop at 6, message if late"
+      },
+      {
+        "ids": [
+          "INT106.source_text",
+          "INT106.reference"
+        ],
+        "label": "positive",
+        "rationale": "loan equipment return by 18 March and damage liability"
+      },
+      {
+        "ids": [
+          "INT104.source_text",
+          "INT104.reference"
+        ],
+        "label": "positive",
+        "rationale": "workshop visitors enter side door"
+      },
+      {
+        "ids": [
+          "INT030.source_text",
+          "INT031.source_text"
+        ],
+        "label": "negative",
+        "rationale": "window closure versus reading"
+      },
+      {
+        "ids": [
+          "INT030.reference",
+          "INT031.source_text"
+        ],
+        "label": "negative",
+        "rationale": "window closure versus reading"
+      },
+      {
+        "ids": [
+          "INT032.source_text",
+          "INT034.source_text"
+        ],
+        "label": "negative",
+        "rationale": "children playing versus library hours"
+      },
+      {
+        "ids": [
+          "INT032.reference",
+          "INT034.source_text"
+        ],
+        "label": "negative",
+        "rationale": "children playing versus library hours"
+      },
+      {
+        "ids": [
+          "INT104.source_text",
+          "INT105.source_text"
+        ],
+        "label": "negative",
+        "rationale": "workshop entrance versus bus stop meeting"
+      },
+      {
+        "ids": [
+          "INT104.reference",
+          "INT105.source_text"
+        ],
+        "label": "negative",
+        "rationale": "workshop entrance versus bus stop meeting"
+      },
+      {
+        "ids": [
+          "INT031.source_text",
+          "INT106.source_text"
+        ],
+        "label": "negative",
+        "rationale": "reading versus equipment loan"
+      },
+      {
+        "ids": [
+          "INT031.reference",
+          "INT106.source_text"
+        ],
+        "label": "negative",
+        "rationale": "reading versus equipment loan"
+      },
+      {
+        "ids": [
+          "INT034.source_text",
+          "INT106.source_text"
+        ],
+        "label": "negative",
+        "rationale": "both loan/return themes but distinct items, dates, and obligations"
+      },
+      {
+        "ids": [
+          "INT034.reference",
+          "INT106.source_text"
+        ],
+        "label": "negative",
+        "rationale": "both loan/return themes but distinct items, dates, and obligations"
+      },
+      {
+        "ids": [
+          "INT030.source_text",
+          "INT104.source_text"
+        ],
+        "label": "negative",
+        "rationale": "room window closure versus workshop side entrance"
+      },
+      {
+        "ids": [
+          "INT030.reference",
+          "INT104.source_text"
+        ],
+        "label": "negative",
+        "rationale": "room window closure versus workshop side entrance"
+      }
+    ]
+  }
+}

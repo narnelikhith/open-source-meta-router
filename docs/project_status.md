@@ -10,7 +10,7 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `71713ba` (full consolidation,
+- Latest owner-confirmed GitHub checkpoint: `1f1dc23` (quality audit, 818/818 Windows tests); `71713ba` (full consolidation,
   797/797 Windows tests); `2a0f655` (coding expansion,
   770/770 Windows tests); `0b13d7d` (mathematics expansion,
   724/724 Windows tests); `00bfc42` (reasoning expansion,
@@ -88,9 +88,17 @@ Do not equate passing tests with completed research.
   structurally and all 150 English controls at intent level; 136 semantic
   concept pairs flagged, 15 targeted pair notes, 17 unapplied field
   proposals, and 205 historical V3 annotations verified. Local suite: 818
-  passing (21 new). Full linguistic
-  review, full V4 private reconciliation, real embedding audit and freeze
-  remain pending; no independent human verification.
+  passing (21 new). The owner also ran private V3/V4 reconciliation:
+  805 effective annotations, 540 unique unchanged historical AI-assisted
+  acceptance candidates, 42 contested/incomplete prompts, no current
+  snapshot accepted labels. These are not current approvals.
+  [Embedding audit](embedding_audit.md) adds a pinned CPU E5 encoder,
+  separate payload views, development anchors, caching and synthetic
+  regression tests. The owner subsequently supplied a real Windows run
+  report and its vector caches; the measured post-processing evidence
+  is recorded in the follow-on triage report below.
+  Final linguistic review, adjudication and freeze remain pending;
+  no independent human verification.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -153,17 +161,25 @@ code. The original review's full-text translation script diagnostic found
 structured instruction field; verify on the frozen data, then implement a
 runtime instruction-aware solution.
 
+## Embedding screening follow-on
+
+The owner supplied a real pinned-model report and three embedding caches.
+Post-processing verified 3,176 embedding candidates and a 3,201-pair union
+with concept candidates; 414 pairs have the first two review priorities.
+Sixty targeted AI-assisted control/payload comparisons are recorded.
+All final leakage decisions and dataset quality gates remain open. See
+[semantic leakage triage](embedding_triage.md).
+
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `71713ba`. Next:
+The latest owner-confirmed GitHub baseline is `1f1dc23`. Next:
 
-1. Apply quality audit patch and run `python -m src.audit_quality --check`,
-   then the full regression suite. Reconcile local private review
-   annotations using the documented optional command.
-2. Perform the final quality audit on the consolidated fingerprint:
-   linguistic and technical review, semantic leakage checks, correction
-   reconciliation, and independent review where available. Keep all
-   historical evidence versioned and disclose review limitations.
+1. Verify the embedding audit and triage patches on Windows against the
+   existing actual cache; run the full test suite and commit the audit
+   infrastructure and public summaries only.
+2. Continue variant-level review of prioritized pairs and existing correction
+   proposals; reconcile version-bound evidence, preserve the parent candidate,
+   and re-audit any revised candidate.
 3. Freeze only after the quality gate has been completed and documented.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
