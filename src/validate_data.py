@@ -177,6 +177,24 @@ def count_script(text, lang):
     return sum(lo <= ord(c) <= hi and c.isalpha() for c in text)
 
 
+# Function identifiers are code, not language-switching in instructional prose.
+# Ignore only the standalone ASCII signature line in our schema-2 coding
+# format, and only when the supplied reference defines that exact signature.
+CODING_SIGNATURE_RE = re.compile(
+    r"[A-Za-z_][A-Za-z_0-9]*\([A-Za-z_][A-Za-z_0-9]*"
+    r"(?:, [A-Za-z_][A-Za-z_0-9]*)*\)"
+)
+
+
+def coding_prose(r, text):
+    if r.schema_version == 2 and r.task == "coding" and r.reference:
+        lines = text.splitlines()
+        if (len(lines) >= 3 and CODING_SIGNATURE_RE.fullmatch(lines[1])
+                and f"def {lines[1]}:" in r.reference.splitlines()):
+            return "\n".join(lines[:1] + lines[2:])
+    return text
+
+
 def script_errors(r):
     errs = []
     text = r.instruction if r.schema_version == 2 and r.task == "translate" and r.instruction is not None else r.text
@@ -187,7 +205,7 @@ def script_errors(r):
             errs.append(f"native text has no {r.language} script characters")
         if any(count_script(text, lang) > 0 for lang in SCRIPT_RANGES if lang != r.language):
             errs.append("native text contains letters from another supported Indic script")
-        latin_words = re.findall(r"[A-Za-z]{3,}", text)
+        latin_words = re.findall(r"[A-Za-z]{3,}", coding_prose(r, text))
         if len(latin_words) > 3:
             errs.append("native text contains many Latin words")
     elif r.form in ("romanized", "codemixed", "english"):

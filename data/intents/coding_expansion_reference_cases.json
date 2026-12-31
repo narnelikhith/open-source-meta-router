@@ -1,0 +1,1318 @@
+{
+  "INT141": {
+    "signature": "count_vowels(s)",
+    "comparison": "exact",
+    "time_complexity": "O(L)",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "Hello World"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "AEIOUaeiouyY"
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          "rhythm"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "İıéáü"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "aéA y O"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "😀\n e\tU"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "aaaAA"
+        ],
+        "expected": 5
+      }
+    ]
+  },
+  "INT142": {
+    "signature": "celsius_to_fahrenheit(c)",
+    "comparison": "float",
+    "time_complexity": "O(1)",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 32
+      },
+      {
+        "args": [
+          -40
+        ],
+        "expected": -40
+      },
+      {
+        "args": [
+          100
+        ],
+        "expected": 212
+      },
+      {
+        "args": [
+          36.6
+        ],
+        "expected": 97.88
+      },
+      {
+        "args": [
+          -273.15
+        ],
+        "expected": -459.67
+      },
+      {
+        "args": [
+          0.125
+        ],
+        "expected": 32.225
+      },
+      {
+        "args": [
+          1.234567
+        ],
+        "expected": 34.2222206
+      },
+      {
+        "args": [
+          -0.5
+        ],
+        "expected": 31.1
+      }
+    ]
+  },
+  "INT143": {
+    "signature": "sum_digits(n)",
+    "comparison": "exact",
+    "time_complexity": "O(d)",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          12345
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          -98765
+        ],
+        "expected": 35
+      },
+      {
+        "args": [
+          10020
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          -1000
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          999999999999999999
+        ],
+        "expected": 162
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          -9
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  "INT144": {
+    "signature": "word_count(s)",
+    "comparison": "exact",
+    "time_complexity": "O(L)",
+    "additional_space_including_output": "O(L)",
+    "tests": [
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "   \t\n\r"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "  hello   world\t!\n"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "alpha beta gamma"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "a​b"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "a\u001cb"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "తెలుగు தமிழ் हिंदी"
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  "INT145": {
+    "signature": "diagonal_sum(matrix)",
+    "comparison": "exact",
+    "time_complexity": "O(n)",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              7
+            ]
+          ]
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          [
+            [
+              -7
+            ]
+          ]
+        ],
+        "expected": -7
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              -5,
+              6
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              4
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  "INT146": {
+    "signature": "rotate_right(nums, k)",
+    "comparison": "exact",
+    "time_complexity": "O(n)",
+    "additional_space_including_output": "O(n)",
+    "tests": [
+      {
+        "args": [
+          [],
+          0
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [],
+          100
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          10
+        ],
+        "expected": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            "a"
+          ],
+          999999
+        ],
+        "expected": [
+          "a"
+        ]
+      },
+      {
+        "args": [
+          [
+            null,
+            [
+              1
+            ],
+            null
+          ],
+          1
+        ],
+        "expected": [
+          null,
+          null,
+          [
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "INT147": {
+    "signature": "encode_runs(s)",
+    "comparison": "tuples",
+    "time_complexity": "O(L)",
+    "additional_space_including_output": "O(r)",
+    "tests": [
+      {
+        "args": [
+          ""
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": [
+          [
+            "a",
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          "aaabbcaa"
+        ],
+        "expected": [
+          [
+            "a",
+            3
+          ],
+          [
+            "b",
+            2
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "a",
+            2
+          ]
+        ]
+      },
+      {
+        "args": [
+          "AAa  A"
+        ],
+        "expected": [
+          [
+            "A",
+            2
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            " ",
+            2
+          ],
+          [
+            "A",
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          "🙂🙂x"
+        ],
+        "expected": [
+          [
+            "🙂",
+            2
+          ],
+          [
+            "x",
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          "\t\t\n"
+        ],
+        "expected": [
+          [
+            "\t",
+            2
+          ],
+          [
+            "\n",
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          "abc"
+        ],
+        "expected": [
+          [
+            "a",
+            1
+          ],
+          [
+            "b",
+            1
+          ],
+          [
+            "c",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "INT148": {
+    "signature": "transpose(matrix)",
+    "comparison": "exact",
+    "time_complexity": "O(R*C)",
+    "additional_space_including_output": "O(R*C)",
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              3,
+              -4
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            -1,
+            3
+          ],
+          [
+            0,
+            -4
+          ]
+        ]
+      }
+    ]
+  },
+  "INT149": {
+    "signature": "gcd(a, b)",
+    "comparison": "exact",
+    "time_complexity": "O(log(min(|a|,|b|))) for nonzero inputs",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          0,
+          -12
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          -12,
+          0
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          54,
+          24
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          -54,
+          24
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          -54,
+          -24
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          17,
+          19
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          10,
+          10
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          1234567890,
+          9876543210
+        ],
+        "expected": 90
+      }
+    ]
+  },
+  "INT150": {
+    "signature": "first_unique_index(s)",
+    "comparison": "exact",
+    "time_complexity": "O(L) expected",
+    "additional_space_including_output": "O(u)",
+    "tests": [
+      {
+        "args": [
+          ""
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          "z"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "leetcode"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "loveleetcode"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "aabb"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          "a A a"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "  a"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "aa bb"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "éé🙂"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "AaA"
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  "INT151": {
+    "signature": "shortest_distance(graph, start, goal)",
+    "comparison": "exact",
+    "time_complexity": "O(V+E) expected",
+    "additional_space_including_output": "O(V)",
+    "tests": [
+      {
+        "args": [
+          {
+            "A": []
+          },
+          "A",
+          "A"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "B"
+            ],
+            "B": []
+          },
+          "A",
+          "B"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "B"
+            ],
+            "B": []
+          },
+          "B",
+          "A"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          {
+            "A": [],
+            "B": []
+          },
+          "A",
+          "B"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "B",
+              "C"
+            ],
+            "B": [
+              "D"
+            ],
+            "C": [
+              "D"
+            ],
+            "D": []
+          },
+          "A",
+          "D"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "B",
+              "D"
+            ],
+            "B": [
+              "C"
+            ],
+            "C": [
+              "D"
+            ],
+            "D": []
+          },
+          "A",
+          "D"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "A",
+              "B"
+            ],
+            "B": [
+              "A",
+              "C"
+            ],
+            "C": []
+          },
+          "A",
+          "C"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          {
+            "A": [
+              "B"
+            ],
+            "B": [
+              "A"
+            ],
+            "C": []
+          },
+          "A",
+          "C"
+        ],
+        "expected": -1
+      }
+    ]
+  },
+  "INT152": {
+    "signature": "count_ways(n)",
+    "comparison": "exact",
+    "time_complexity": "O(n) arithmetic operations",
+    "additional_space_including_output": "O(1) stored integers",
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 89
+      },
+      {
+        "args": [
+          50
+        ],
+        "expected": 20365011074
+      },
+      {
+        "args": [
+          100
+        ],
+        "expected": 573147844013817084101
+      }
+    ]
+  },
+  "INT153": {
+    "signature": "topo_order(n, edges)",
+    "comparison": "topological",
+    "time_complexity": "O(n+E)",
+    "additional_space_including_output": "O(n+E)",
+    "tests": [
+      {
+        "args": [
+          0,
+          []
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          3,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          4,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          5,
+          [
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          1,
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  "INT154": {
+    "signature": "max_subarray_sum(nums)",
+    "comparison": "exact",
+    "time_complexity": "O(n)",
+    "additional_space_including_output": "O(1)",
+    "tests": [
+      {
+        "args": [
+          [
+            -8,
+            -3,
+            -5
+          ]
+        ],
+        "expected": -3
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2
+          ]
+        ],
+        "expected": -2
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            1,
+            -2,
+            3,
+            5,
+            -1
+          ]
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          [
+            -2,
+            1,
+            -3,
+            4,
+            -1,
+            2,
+            1,
+            -5,
+            4
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            5,
+            -100,
+            6
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            100000000000000000000,
+            -1,
+            100000000000000000000
+          ]
+        ],
+        "expected": 199999999999999999999
+      }
+    ]
+  },
+  "INT155": {
+    "signature": "edit_distance(a, b)",
+    "comparison": "exact",
+    "time_complexity": "O((m+1)*(n+1))",
+    "additional_space_including_output": "O(min(m,n)+1)",
+    "tests": [
+      {
+        "args": [
+          "",
+          ""
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "",
+          "abc"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "abc",
+          ""
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "kitten",
+          "sitting"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "flaw",
+          "lawn"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "A",
+          "a"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "ab",
+          "ba"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "a b",
+          "ab"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "🙂",
+          ""
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "abc",
+          "abc"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "a",
+          "abcd"
+        ],
+        "expected": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,857 @@
+[
+  {
+    "intent_id": "INT141",
+    "task": "coding",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ncount_vowels(s)\nGiven a string, count every occurrence of the ASCII vowels a, e, i, o, u, ignoring case. Count repeated vowels, exclude y, and return 0 for an empty string.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ncount_vowels(s)\nఇచ్చిన స్ట్రింగ్‌లో ASCII అచ్చులు a, e, i, o, u ఎన్నిసార్లు వచ్చాయో లెక్కించండి. పెద్ద, చిన్న అక్షరాల భేదం చూడవద్దు; పునరావృతాలను కూడా లెక్కించండి, y ను లెక్కించవద్దు. ఖాళీ స్ట్రింగ్‌కు 0 ఇవ్వండి.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ncount_vowels(s)\nIchchina string lo ASCII achchulu a, e, i, o, u ennisaarlu vachchaayo lekkinchandi. Pedda, chinna aksharaala bhedam choodavaddu; punaraavrutthaalanu koodaa lekkinchandi, y nu lekkinchavaddu. Khaalee string ku 0 ivvandi.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ncount_vowels(s)\nIchchina string lo ASCII vowels a, e, i, o, u occurrences anni count cheyandi, case ignore cheyandi. Repeated vowels ni koodaa count cheyandi, y ni exclude cheyandi. Empty string ki 0 return cheyandi.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ncount_vowels(s)\nகொடுக்கப்பட்ட சரத்தில் ASCII உயிரெழுத்துகளான a, e, i, o, u எத்தனை முறை வருகின்றன என்று எண்ணுங்கள். பெரிய, சிறிய எழுத்து வேறுபாட்டைக் கணக்கில் கொள்ள வேண்டாம்; மீண்டும் வரும் எழுத்துகளையும் எண்ணுங்கள், y ஐ விலக்குங்கள். வெற்றுச் சரத்திற்கு 0 கொடுங்கள்.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ncount_vowels(s)\nKodukkappatta saraththil ASCII uyirezhuththugalaana a, e, i, o, u eththanai murai varugindrana endru ennungal. Periya, siriya ezhuththu verupaattai kanakkil kolla vendaam; meendum varum ezhuththugalaiyum ennungal, y ai vilakkungal. Vetru saraththirku 0 kodungal.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ncount_vowels(s)\nKodutha string la ASCII vowels a, e, i, o, u oda ella occurrences aiyum count pannunga, case ignore pannunga. Repeated vowels aiyum count pannunga, y ai exclude pannunga. Empty string ku 0 return pannunga.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ncount_vowels(s)\nदी गई स्ट्रिंग में ASCII स्वर a, e, i, o, u की हर उपस्थिति गिनिए। बड़े और छोटे अक्षरों में भेद न करें; बार-बार आए स्वरों को भी गिनें, y को न गिनें। खाली स्ट्रिंग के लिए 0 लौटाइए।",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ncount_vowels(s)\nDi gayi string mein ASCII swar a, e, i, o, u ki har upasthiti giniye. Bade aur chhote aksharon mein bhed na karein; baar-baar aaye swaron ko bhi ginein, y ko na ginein. Khaali string ke liye 0 lautaaiye.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ncount_vowels(s)\nDi gayi string mein ASCII vowels a, e, i, o, u ki saari occurrences count kijiye. Case ignore karein, repeats bhi count karein, y exclude karein. Empty string ke liye 0 return kijiye.",
+        "reference": "def count_vowels(s):\n    return sum(ch in \"aeiouAEIOU\" for ch in s)\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT142",
+    "task": "coding",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ncelsius_to_fahrenheit(c)\nConvert a finite real Celsius value to Fahrenheit using 9*c/5+32. Assume an integer or floating-point input for which this calculation stays within the finite floating-point range; do not round the result.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ncelsius_to_fahrenheit(c)\nపరిమిత వాస్తవ సెల్సియస్ విలువను 9*c/5+32 సూత్రంతో ఫారన్‌హీట్‌లోకి మార్చండి. ఇచ్చిన పూర్ణాంకం లేదా దశాంశ సంఖ్యకు ఈ గణన పరిమిత ఫ్లోటింగ్ పాయింట్ పరిధిలో ఉంటుందని భావించండి. ఫలితాన్ని రౌండ్ చేయవద్దు.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ncelsius_to_fahrenheit(c)\nParimitha vaasthava Celsius viluvanu 9*c/5+32 soothramtho Fahrenheit loki maarchandi. Ichchina poornaankam ledaa dasaamsa sankhyaku ee ganana parimitha floating point paridhilo untundani bhaavinchandi. Phalithaanni round cheyavaddu.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ni 9*c/5+32 formula tho Fahrenheit loki convert cheyandi. Input integer ledaa float ani, calculation finite floating-point range lone untundani assume cheyandi. Result ni round cheyakandi.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ncelsius_to_fahrenheit(c)\nவரையறுக்கப்பட்ட மெய்யெண் செல்சியஸ் மதிப்பை 9*c/5+32 என்ற சூத்திரத்தால் ஃபாரன்ஹீட்டாக மாற்றுங்கள். கொடுக்கப்படும் முழு எண் அல்லது மிதக்கும் புள்ளி எண்ணுக்கு இந்தக் கணக்கீடு வரையறுக்கப்பட்ட மிதக்கும் புள்ளி வரம்புக்குள் இருக்கும் எனக் கொள்ளுங்கள். விடையைத் தசம இடங்களுக்கு ஏற்ப தோராயமாக்க வேண்டாம்.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ncelsius_to_fahrenheit(c)\nVaraiyarukkappatta meyyen Celsius madhippai 9*c/5+32 endra sooththiraththaal Fahrenheit aaga maatrungal. Kodukkappadum muzhu en alladhu midhakkum pulli ennukku indha kanakkeedu varaiyarukkappatta midhakkum pulli varambukkul irukkum ena kollungal. Vidaiyai thasama idangalukku erpa thoraayamaakka vendaam.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ai 9*c/5+32 formula moolama Fahrenheit aa convert pannunga. Input integer alladhu float, calculation finite floating-point range kulla irukkum nu assume pannunga. Result ai round panna vendaam.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ncelsius_to_fahrenheit(c)\nसीमित वास्तविक सेल्सियस मान को 9*c/5+32 सूत्र से फ़ारेनहाइट में बदलें। इनपुट ऐसा पूर्णांक या फ़्लोटिंग पॉइंट संख्या मानें जिसके लिए गणना सीमित फ़्लोटिंग पॉइंट परास में रहे। परिणाम पर कोई अतिरिक्त पूर्णांकन न करें।",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ncelsius_to_fahrenheit(c)\nSeemit vaastavik Celsius maan ko 9*c/5+32 sootra se Fahrenheit mein badlein. Input aisa poornank ya floating point sankhya maanein jiske liye ganana seemit floating point paraas mein rahe. Parinaam ko round na karein.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ncelsius_to_fahrenheit(c)\nFinite real Celsius value ko 9*c/5+32 formula se Fahrenheit mein convert kijiye. Integer ya float input maaniye jiske liye calculation finite floating-point range mein rahe. Result round mat kijiye.",
+        "reference": "def celsius_to_fahrenheit(c):\n    return 9 * c / 5 + 32\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT143",
+    "task": "coding",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nsum_digits(n)\nAccept a signed integer and return the sum of the decimal digits of its absolute value. The input 0 must return 0.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nsum_digits(n)\nధన, ఋణ లేదా సున్నా పూర్ణాంకాన్ని తీసుకొని దాని నిరపేక్ష విలువలోని దశాంశ అంకెల మొత్తాన్ని ఇవ్వండి. ఇన్పుట్ 0 అయితే 0 ఇవ్వండి.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nsum_digits(n)\nDhana, runa ledaa sunnaa poornaankaanni theesukoni daani nirapeksha viluvaloni dasaamsa ankela moththaanni ivvandi. Input 0 ayithe 0 ivvandi.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nsum_digits(n)\nSigned integer ni teesukoni daani absolute value lo decimal digits sum ni return cheyandi. Input 0 ayithe 0 return cheyandi.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nsum_digits(n)\nகுறியுடன் கூடிய முழு எண்ணைப் பெற்று அதன் தனிமதிப்பின் தசம இலக்கங்களின் கூட்டுத்தொகையைக் கொடுங்கள். உள்ளீடு 0 எனில் 0 கொடுங்கள்.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nsum_digits(n)\nKuriyudan koodiya muzhu ennai petru adhan thanimadhippin thasama ilakkangalin koottuthogaiyai kodungal. Ulleedu 0 enil 0 kodungal.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nsum_digits(n)\nSigned integer oda absolute value la irukkura decimal digits oda sum ai return pannunga. Input 0 naa 0 return pannunga.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nsum_digits(n)\nचिह्न सहित पूर्णांक लेकर उसके निरपेक्ष मान के दशमलव अंकों का योग लौटाइए। इनपुट 0 हो तो 0 लौटाइए।",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nsum_digits(n)\nChihn sahit poornank lekar uske nirapeksh maan ke dashmalav ankon ka yog lautaaiye. Input 0 ho to 0 lautaaiye.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nsum_digits(n)\nSigned integer lekar uski absolute value ke decimal digits ka sum return kijiye. Input 0 par 0 return kijiye.",
+        "reference": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n:\n        n, digit = divmod(n, 10)\n        total += digit\n    return total\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT144",
+    "task": "coding",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nword_count(s)\nCount the nonempty words separated by whitespace in a string, using Python's default str.split() whitespace semantics (including tabs, newlines and Unicode whitespace). Return 0 for an empty or whitespace-only string.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nword_count(s)\nస్ట్రింగ్‌లో పైథాన్ str.split() యొక్క అప్రమేయ ఖాళీ అక్షరాల నియమాల ప్రకారం విడిపోయిన ఖాళీ కాని పదాలను లెక్కించండి. ట్యాబ్‌లు, కొత్త పంక్తులు, యూనికోడ్ ఖాళీ అక్షరాలు కూడా ఇందులో ఉంటాయి. ఖాళీ స్ట్రింగ్‌కు లేదా కేవలం ఖాళీ అక్షరాలు ఉన్న స్ట్రింగ్‌కు 0 ఇవ్వండి.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nword_count(s)\nString lo Python str.split() yokka aprameya khaalee aksharaala niyamaala prakaaram vidipoyina khaalee kaani padaalanu lekkinchandi. Tablu, kottha pankthulu, Unicode khaalee aksharaalu koodaa indulo untaayi. Khaalee string ku ledaa kevalam khaalee aksharaalu unna string ku 0 ivvandi.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nword_count(s)\nString lo Python default str.split() whitespace rules prakaaram separate ayina nonempty words ni count cheyandi. Tabs, newlines, Unicode whitespace koodaa include cheyandi. Empty ledaa whitespace-only string ki 0 return cheyandi.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nword_count(s)\nஒரு சரத்தில் பைத்தானின் இயல்புநிலை str.split() வெற்றிட விதிகளின்படி பிரிக்கப்படும் வெற்றல்லாத சொற்களை எண்ணுங்கள். தத்தல், புதிய வரி, யூனிகோட் வெற்றிடங்கள் ஆகியவையும் இதில் அடங்கும். வெற்றுச் சரத்திற்கும் வெற்றிடங்கள் மட்டுமே கொண்ட சரத்திற்கும் 0 கொடுங்கள்.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nword_count(s)\nOru saraththil Python in iyalbunilai str.split() vettrida vidhigalinpadi pirikkappadum vetrallaadha sorgalai ennungal. Tab, pudhiya vari, Unicode vettridangal aagiyavaiyum idhil adangum. Vetru saraththirkkum vettridangal mattume konda saraththirkkum 0 kodungal.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nword_count(s)\nString la Python default str.split() whitespace rules padi pirikkappadum nonempty words ai count pannunga. Tabs, newlines, Unicode whitespace um idhula adangum. Empty alladhu whitespace-only string ku 0 return pannunga.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nword_count(s)\nस्ट्रिंग में पायथन के डिफ़ॉल्ट str.split() रिक्ति नियमों से अलग हुए गैर-खाली शब्द गिनिए। टैब, नई पंक्तियाँ और यूनिकोड रिक्तियाँ भी शामिल हैं। खाली या केवल रिक्तियों वाली स्ट्रिंग के लिए 0 लौटाइए।",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nword_count(s)\nString mein Python ke default str.split() rikti niyamon se alag hue gair-khaali shabd giniye. Tab, nayi panktiyaan aur Unicode riktiyaan bhi shaamil hain. Khaali ya keval riktiyon wali string ke liye 0 lautaaiye.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nword_count(s)\nString mein Python default str.split() whitespace rules se separated nonempty words count kijiye. Tabs, newlines aur Unicode whitespace bhi include hain. Empty ya whitespace-only string ke liye 0 return kijiye.",
+        "reference": "def word_count(s):\n    return len(s.split())\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT145",
+    "task": "coding",
+    "difficulty": "easy",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ndiagonal_sum(matrix)\nGiven a square matrix represented as a list of lists of integers, sum only its main diagonal from upper left to lower right. The empty 0x0 matrix [] returns 0.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ndiagonal_sum(matrix)\nపూర్ణాంకాల జాబితాల జాబితాగా ఇచ్చిన చతురస్ర మాత్రికలో ఎడమ ఎగువ మూల నుంచి కుడి దిగువ మూల వరకు ఉన్న ప్రధాన కర్ణంలోని విలువలను మాత్రమే కూడండి. ఖాళీ 0x0 మాత్రిక [] కు 0 ఇవ్వండి.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ndiagonal_sum(matrix)\nPoornaankaala jaabithaala jaabithaagaa ichchina chathurasra maathrikalo edama eguva moola nunchi kudi diguva moola varaku unna pradhaana karnamloni viluvalanu maathrame koodandi. Khaalee 0x0 maathrika [] ku 0 ivvandi.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ndiagonal_sum(matrix)\nIntegers list of lists gaa ichchina square matrix lo top-left nunchi bottom-right varaku main diagonal elements maathrame sum cheyandi. Empty 0x0 matrix [] ki 0 return cheyandi.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ndiagonal_sum(matrix)\nமுழு எண்களின் பட்டியல்களைக் கொண்ட பட்டியலாகத் தரப்படும் சதுர அணியில் மேல் இடமிருந்து கீழ் வலம் வரையிலான முதன்மை மூலைவிட்ட உறுப்புகளை மட்டும் கூட்டுங்கள். வெற்று 0x0 அணி [] க்கு 0 கொடுங்கள்.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ndiagonal_sum(matrix)\nMuzhu engalin pattiyalgalaik konda pattiyalaaga tharappadum sadhura aniyil mel idamirundhu keezh valam varaiyilaana mudhanmai moolaivitta uruppugalai mattum koottungal. Vetru 0x0 ani [] kku 0 kodungal.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ndiagonal_sum(matrix)\nInteger list of lists aa tharra square matrix la top-left irundhu bottom-right varaikkum main diagonal elements mattum sum pannunga. Empty 0x0 matrix [] ku 0 return pannunga.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ndiagonal_sum(matrix)\nपूर्णांकों की सूचियों की सूची के रूप में दिए गए वर्ग आव्यूह में ऊपर बाएँ से नीचे दाएँ तक के मुख्य विकर्ण के अवयवों का ही योग निकालिए। खाली 0x0 आव्यूह [] के लिए 0 लौटाइए।",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ndiagonal_sum(matrix)\nPoornankon ki soochiyon ki soochi ke roop mein diye gaye varg aavyooh mein oopar baayen se neeche daayen tak ke mukhya vikarn ke avayavon ka hi yog nikaaliye. Khaali 0x0 aavyooh [] ke liye 0 lautaaiye.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ndiagonal_sum(matrix)\nIntegers ki list of lists ke roop mein di gayi square matrix mein top-left se bottom-right tak main diagonal elements ka hi sum return kijiye. Empty 0x0 matrix [] ke liye 0 return kijiye.",
+        "reference": "def diagonal_sum(matrix):\n    return sum(row[i] for i, row in enumerate(matrix))\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT146",
+    "task": "coding",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nrotate_right(nums, k)\nGiven a list and a nonnegative integer k, return a new list rotated cyclically k positions to the right, wrapping the end to the beginning. Do not modify the original list. Handle k greater than the length, k=0, and empty lists.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nrotate_right(nums, k)\nజాబితాను, ఋణేతర పూర్ణాంకం k ను తీసుకొని చివరి అంశాలు మొదటికి వచ్చేలా కుడివైపు k స్థానాలు చక్రీయంగా తిప్పిన కొత్త జాబితాను ఇవ్వండి. అసలు జాబితాను మార్చవద్దు. k జాబితా పొడవు కంటే ఎక్కువగా ఉన్నా, k=0 అయినా, జాబితా ఖాళీగా ఉన్నా పని చేయాలి.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nrotate_right(nums, k)\nJaabithaanu, runethara poornaankam k nu theesukoni chivari amsaalu modatiki vachchelaa kudivaipu k sthaanaalu chakreeyangaa thippina kottha jaabithaanu ivvandi. Asalu jaabithaanu maarchavaddu. k jaabithaa podavu kante ekkuvagaa unnaa, k=0 ayinaa, jaabithaa khaaleegaa unnaa pani cheyaali.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nrotate_right(nums, k)\nList mariyu nonnegative integer k ichchinappudu end elements start ki wrap ayye vidhamgaa right ki k positions cyclic rotation chesina new list ni return cheyandi. Original list ni mutate cheyakandi. k length kante ekkuva unnaa, k=0 ayinaa, empty list ayinaa handle cheyandi.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nrotate_right(nums, k)\nஒரு பட்டியலும் எதிர்மறையல்லாத முழு எண் k உம் தரப்பட்டால், இறுதி உறுப்புகள் தொடக்கத்திற்கு வரும்படி வலப்புறம் k இடங்கள் சுழற்சி முறையில் மாற்றிய புதிய பட்டியலைக் கொடுங்கள். மூலப் பட்டியலை மாற்ற வேண்டாம். k பட்டியலின் நீளத்தைவிட அதிகமாக இருந்தாலும், k=0 என்றாலும், பட்டியல் வெற்றாக இருந்தாலும் செயல்பட வேண்டும்.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nrotate_right(nums, k)\nOru pattiyalum edhirmaraiyallaadha muzhu en k um tharappattaal, irudhi uruppugal thodakkaththirku varumbadi valappuram k idangal suzharchi muraiyil maatriya pudhiya pattiyalai kodungal. Moola pattiyalai maatra vendaam. k pattiyalin neelaththaivida adhigamaaga irundhaalum, k=0 endraalum, pattiyal vetraaga irundhaalum seyalpada vendum.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nrotate_right(nums, k)\nList um nonnegative integer k um kuduthaa end elements beginning ku wrap aagura maadhiri right la k positions cyclic rotation panna new list ai return pannunga. Original list ai mutate panna vendaam. k length vida perusa irundhaalum, k=0 naalum, empty list naalum handle pannunga.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nrotate_right(nums, k)\nएक सूची और ऋणेतर पूर्णांक k दिया जाए तो अंतिम अवयवों को शुरुआत में लाते हुए दाईं ओर k स्थान चक्रीय रूप से घुमाई गई नई सूची लौटाइए। मूल सूची न बदलें। k लंबाई से बड़ा हो, k=0 हो या सूची खाली हो, सभी को संभालें।",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nrotate_right(nums, k)\nEk soochi aur rin-etar poornank k diya jaaye to antim avayavon ko shuruaat mein laate hue daayin or k sthaan chakreeya roop se ghumaayi gayi nayi soochi lautaaiye. Mool soochi na badlein. k lambai se bada ho, k=0 ho ya soochi khaali ho, sabhi ko sambhaalein.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nrotate_right(nums, k)\nList aur nonnegative integer k diya ho to end elements ko start par wrap karte hue right mein k positions cyclically rotate ki gayi new list return kijiye. Original list mutate mat karein. k length se bada ho, k=0 ho ya list empty ho, handle kijiye.",
+        "reference": "def rotate_right(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    if k == 0:\n        return nums[:]\n    return nums[-k:] + nums[:-k]\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT147",
+    "task": "coding",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nencode_runs(s)\nEncode consecutive runs in a string as a list of (character, count) tuples in their original order. Preserve spaces and distinguish uppercase and lowercase. Return [] for the empty string.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nencode_runs(s)\nస్ట్రింగ్‌లో వరుసగా వచ్చే ఒకే అక్షరాల సమూహాలను వాటి అసలు క్రమంలో (అక్షరం, సంఖ్య) టపుల్స్ జాబితాగా మార్చండి. ఖాళీ స్థలాలను వదలవద్దు; పెద్ద, చిన్న అక్షరాలను వేర్వేరుగా పరిగణించండి. ఖాళీ స్ట్రింగ్‌కు [] ఇవ్వండి.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nencode_runs(s)\nString lo varusagaa vachche oke aksharaala samoohalanu vaati asalu kramamlo (aksharam, sankhya) tuples jaabithaagaa maarchandi. Khaalee sthalaalanu vadalavaddu; pedda, chinna aksharaalanu ververugaa pariganinchandi. Khaalee string ku [] ivvandi.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nencode_runs(s)\nString lo consecutive same character runs ni original order lo (character, count) tuples list gaa encode cheyandi. Spaces ni preserve cheyandi, uppercase lowercase ni separate gaa count cheyandi. Empty string ki [] return cheyandi.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nencode_runs(s)\nசரத்தில் அடுத்தடுத்து வரும் ஒரே எழுத்துகளின் தொடர்களை அவற்றின் அசல் வரிசையில் (எழுத்து, எண்ணிக்கை) டூப்பிள்களின் பட்டியலாக மாற்றுங்கள். இடைவெளிகளைப் பாதுகாத்து, பெரிய மற்றும் சிறிய எழுத்துகளை வேறுபடுத்துங்கள். வெற்றுச் சரத்திற்கு [] கொடுங்கள்.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nencode_runs(s)\nSaraththil aduththaduththu varum ore ezhuththugalin thodargalai avatrin asal varisaiyil (ezhuththu, ennikkai) tuplegalin pattiyalaaga maatrungal. Idaiveligalai paadhugaaththu, periya matrum siriya ezhuththugalai verupaduththungal. Vetru saraththirku [] kodungal.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nencode_runs(s)\nString la consecutive same character runs ai original order la (character, count) tuples list aa encode pannunga. Spaces ai preserve pannunga, uppercase lowercase ai distinct aa paarunga. Empty string ku [] return pannunga.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nencode_runs(s)\nस्ट्रिंग में लगातार आए एक जैसे अक्षरों के समूहों को उनके मूल क्रम में (अक्षर, संख्या) टपलों की सूची में बदलें। रिक्त स्थान बनाए रखें और बड़े तथा छोटे अक्षरों में भेद करें। खाली स्ट्रिंग के लिए [] लौटाइए।",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nencode_runs(s)\nString mein lagaataar aaye ek jaise aksharon ke samoohon ko unke mool kram mein (akshar, sankhya) tuples ki soochi mein badlein. Rikt sthaan banaaye rakhein aur bade tatha chhote aksharon mein bhed karein. Khaali string ke liye [] lautaaiye.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nencode_runs(s)\nString ke consecutive same character runs ko original order mein (character, count) tuples ki list mein encode kijiye. Spaces preserve karein aur uppercase lowercase distinguish karein. Empty string ke liye [] return kijiye.",
+        "reference": "def encode_runs(s):\n    runs = []\n    for ch in s:\n        if runs and runs[-1][0] == ch:\n            last, count = runs[-1]\n            runs[-1] = (last, count + 1)\n        else:\n            runs.append((ch, 1))\n    return runs\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT148",
+    "task": "coding",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ntranspose(matrix)\nThe input is a nonempty rectangular list of lists of integers, with equal row lengths and at least 1 column. Return its transpose as a new list of lists by exchanging rows and columns; do not mutate the input.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ntranspose(matrix)\nఇన్పుట్ సమాన పొడవుల అడ్డు వరుసలు, కనీసం 1 నిలువు వరుస ఉన్న ఖాళీ కాని దీర్ఘచతురస్రాకార పూర్ణాంకాల జాబితాల జాబితా. అడ్డు వరుసలను నిలువు వరుసలుగా మార్చి కొత్త జాబితాల జాబితాగా విపర్యయ మాత్రికను ఇవ్వండి; ఇన్పుట్‌ను మార్చవద్దు.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ntranspose(matrix)\nInput samaana podavula addu varusalu, kaneesam 1 niluvu varusa unna khaalee kaani deerghachathurasraakaara poornaankaala jaabithaala jaabithaa. Addu varusalanu niluvu varusalugaa maarchi kottha jaabithaala jaabithaagaa viparyaya maathrikanu ivvandi; input nu maarchavaddu.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ntranspose(matrix)\nInput equal row lengths mariyu at least 1 column unna nonempty rectangular integer list of lists. Rows and columns interchange chesi transpose ni new list of lists gaa return cheyandi; input ni mutate cheyakandi.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ntranspose(matrix)\nஉள்ளீடு சம நீளமுள்ள வரிசைகளும் குறைந்தது 1 நிரலும் கொண்ட வெற்றல்லாத செவ்வக முழு எண் பட்டியல்களின் பட்டியல். வரிசைகளையும் நிரல்களையும் இடமாற்றி புதிய பட்டியல்களின் பட்டியலாக இடமாற்று அணியைக் கொடுங்கள்; உள்ளீட்டை மாற்ற வேண்டாம்.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ntranspose(matrix)\nUlleedu sama neelamulla varisaigalum kuraindhadhu 1 niralum konda vetrallaadha sevvaga muzhu en pattiyalgalin pattiyal. Varisaigalaiyum niralgalaiyum idamaatri pudhiya pattiyalgalin pattiyalaaga idamaatru aniyai kodungal; ulleettai maatra vendaam.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ntranspose(matrix)\nInput equal row lengths um at least 1 column um ulla nonempty rectangular integer list of lists. Rows columns ai interchange panni transpose ai new list of lists aa return pannunga; input ai mutate panna vendaam.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ntranspose(matrix)\nइनपुट बराबर लंबाई वाली पंक्तियों और कम से कम 1 स्तंभ वाली गैर-खाली आयताकार पूर्णांक सूचियों की सूची है। पंक्तियों और स्तंभों की अदला-बदली करके परिवर्तित आव्यूह नई सूचियों की सूची के रूप में लौटाइए; इनपुट न बदलें।",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ntranspose(matrix)\nInput baraabar lambai wali panktiyon aur kam se kam 1 stambh wali gair-khaali aayataakaar poornank soochiyon ki soochi hai. Panktiyon aur stambhon ki adla-badli karke parivartit aavyooh nayi soochiyon ki soochi ke roop mein lautaaiye; input na badlein.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ntranspose(matrix)\nInput equal row lengths aur at least 1 column wali nonempty rectangular integer list of lists hai. Rows aur columns interchange karke transpose new list of lists ke roop mein return kijiye; input mutate mat karein.",
+        "reference": "def transpose(matrix):\n    return [list(column) for column in zip(*matrix)]\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT149",
+    "task": "coding",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ngcd(a, b)\nFor two signed integers compute their nonnegative greatest common divisor using Euclid's algorithm. Define gcd(0, 0) to be 0.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ngcd(a, b)\nసున్నాతో సహా ధన లేదా ఋణ విలువలు తీసుకోగల రెండు పూర్ణాంకాలకు యూక్లిడ్ అల్గోరిథమ్ ద్వారా ఋణేతర గరిష్ఠ సామాన్య భాజకాన్ని కనుగొనండి. gcd(0, 0) విలువ 0 గా నిర్వచించండి.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ngcd(a, b)\nSunnaatho sahaa dhana ledaa runa viluvalu theesukogala rendu poornaankaalaku Euclid algorithm dwaaraa runethara garishtha saamaanya bhaajakaanni kanugonandi. gcd(0, 0) viluva 0 gaa nirvachinchandi.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ngcd(a, b)\nRendu signed integers ki Euclid's algorithm use chesi nonnegative greatest common divisor ni compute cheyandi. gcd(0, 0) value 0 gaa define cheyandi.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ngcd(a, b)\nகுறியுடன் கூடிய இரண்டு முழு எண்களுக்கு யூக்ளிட் படிமுறையைப் பயன்படுத்தி எதிர்மறையல்லாத மீப்பெரு பொது வகுத்தியைக் காணுங்கள். gcd(0, 0) இன் மதிப்பு 0 என வரையறுக்கவும்.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ngcd(a, b)\nKuriyudan koodiya irandu muzhu engalukku Euclid padimuraiyai payanpaduththi edhirmaraiyallaadha meipperu podhu vaguththiyai kaanungal. gcd(0, 0) in madhippu 0 ena varaiyarukkavum.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ngcd(a, b)\nRendu signed integers ku Euclid's algorithm use panni nonnegative greatest common divisor ai calculate pannunga. gcd(0, 0) value 0 nu define pannunga.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ngcd(a, b)\nदो चिह्न सहित पूर्णांकों का ऋणेतर महत्तम समापवर्तक यूक्लिड की कलनविधि से निकालिए। gcd(0, 0) का मान 0 निर्धारित करें।",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ngcd(a, b)\nDo chihn sahit poornankon ka rin-etar mahattam samaapavartak Euclid ki kalanvidhi se nikaaliye. gcd(0, 0) ka maan 0 nirdhaarit karein.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ngcd(a, b)\nDo signed integers ka nonnegative greatest common divisor Euclid's algorithm se calculate kijiye. gcd(0, 0) ki value 0 define kijiye.",
+        "reference": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT150",
+    "task": "coding",
+    "difficulty": "medium",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nfirst_unique_index(s)\nReturn the 0-based index of the first character occurring exactly once in a string, or -1 if there is no such character. Count spaces and distinguish case. Require O(n) time for string length n.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nfirst_unique_index(s)\nస్ట్రింగ్‌లో సరిగ్గా ఒక్కసారి మాత్రమే కనిపించే అక్షరాల్లో మొదటిదాని 0-ఆధారిత సూచికను ఇవ్వండి; అలాంటి అక్షరం లేకపోతే -1 ఇవ్వండి. ఖాళీ స్థలాలను కూడా లెక్కించండి, పెద్ద చిన్న అక్షరాలను వేరు చేయండి. స్ట్రింగ్ పొడవు n అయితే O(n) కాల సంక్లిష్టత అవసరం.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nfirst_unique_index(s)\nString lo sariggaa okkasaari maathrame kanipinche aksharaallo modatidaani 0-aadhaaritha soochikanu ivvandi; alaanti aksharam lekapothe -1 ivvandi. Khaalee sthalaalanu koodaa lekkinchandi, pedda chinna aksharaalanu veru cheyandi. String podavu n ayithe O(n) kaala sanklishtatha avasaram.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nfirst_unique_index(s)\nString lo exactly once occur ayye first character 0-based index ni return cheyandi; alanti character lekapothe -1 return cheyandi. Spaces ni count cheyandi, case-sensitive gaa undaali. String length n ki O(n) time require cheyandi.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nfirst_unique_index(s)\nசரத்தில் சரியாக ஒருமுறை மட்டும் வரும் எழுத்துகளில் முதலாவதன் 0-அடிப்படைச் சுட்டியைக் கொடுங்கள்; அத்தகைய எழுத்து இல்லாவிட்டால் -1 கொடுங்கள். இடைவெளிகளையும் எண்ணி பெரிய சிறிய எழுத்துகளை வேறுபடுத்துங்கள். சரத்தின் நீளம் n எனில் O(n) நேரச் சிக்கல்தன்மை வேண்டும்.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nfirst_unique_index(s)\nSaraththil sariyaaga orumurai mattum varum ezhuththugalil mudhalaavadhan 0-adippadai suttiyai kodungal; aththagaiya ezhuththu illaavittaal -1 kodungal. Idaiveligalaiyum enni periya siriya ezhuththugalai verupaduththungal. Saraththin neelam n enil O(n) nera sikkalthanmai vendum.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nfirst_unique_index(s)\nString la exactly once occur aagura first character oda 0-based index ai return pannunga; appadi oru character illa naa -1 return pannunga. Spaces ai count pannunga, case-sensitive aa irukkanum. String length n ku O(n) time venum.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nfirst_unique_index(s)\nस्ट्रिंग में ठीक एक बार आने वाले अक्षरों में पहले अक्षर का 0-आधारित सूचकांक लौटाइए; ऐसा अक्षर न हो तो -1 लौटाइए। रिक्त स्थान भी गिनें और बड़े छोटे अक्षरों में भेद करें। स्ट्रिंग की लंबाई n के लिए O(n) समय आवश्यक है।",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nfirst_unique_index(s)\nString mein theek ek baar aane wale aksharon mein pehle akshar ka 0-aadhaarit soochkaank lautaaiye; aisa akshar na ho to -1 lautaaiye. Rikt sthaan bhi ginein aur bade chhote aksharon mein bhed karein. String ki lambai n ke liye O(n) samay aavashyak hai.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nfirst_unique_index(s)\nString mein exactly once occur hone wale pehle character ka 0-based index return kijiye; aisa character na ho to -1 return kijiye. Spaces count karein, case-sensitive rakhein. String length n ke liye O(n) time required hai.",
+        "reference": "def first_unique_index(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    for i, ch in enumerate(s):\n        if counts[ch] == 1:\n            return i\n    return -1\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT151",
+    "task": "coding",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nshortest_distance(graph, start, goal)\nThe graph is a dictionary mapping every vertex to a list of its outgoing neighbors; all edges are directed and unweighted. Both specified endpoints are vertices in the dictionary. Use breadth-first search (BFS) to return the minimum edge count from the start to the goal, -1 if unreachable, or 0 if the endpoints are equal.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nshortest_distance(graph, start, goal)\nగ్రాఫ్ అనేది ప్రతి శీర్షాన్ని దాని నుంచి బయలుదేరే అంచుల గమ్య శీర్షాల జాబితాతో జతచేసే నిఘంటువు; అన్ని అంచులు దిశాత్మకమైనవి, బరువులు లేనివి. ఇచ్చిన ప్రారంభ, గమ్య శీర్షాలు రెండూ నిఘంటువులో ఉన్నాయి. వెడల్పు-ముందు శోధన (BFS) ద్వారా ప్రారంభం నుంచి గమ్యం వరకు కనీస అంచుల సంఖ్యను ఇవ్వండి. చేరలేకపోతే -1, రెండూ ఒకటే అయితే 0 ఇవ్వండి.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nshortest_distance(graph, start, goal)\nGraph anedi prathi seershaanni daani nunchi bayaludere anchula gamya seershaala jaabithaatho jathachese nighantuvu; anni anchulu disaathmakamainavi, baruvulu lenivi. Ichchina praarambha, gamya seershaalu rendoo nighantuvulo unnaayi. Vedalpu-mundu sodhana (BFS) dwaaraa praarambham nunchi gamyam varaku kaneesa anchula sankhyanu ivvandi. Cheralekapothe -1, rendoo okate ayithe 0 ivvandi.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nshortest_distance(graph, start, goal)\nGraph anedi prathi vertex ni daani outgoing neighbors list ki map chese adjacency dictionary; edges anni directed, unweighted. Start and goal rendu dictionary vertices ee. Breadth-first search (BFS) use chesi start nunchi goal varaku minimum edge count return cheyandi. Unreachable ayithe -1, endpoints same ayithe 0 return cheyandi.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nshortest_distance(graph, start, goal)\nவரைபடம் ஒவ்வொரு முனையையும் அதிலிருந்து செல்லும் அண்டை முனைகளின் பட்டியலுடன் இணைக்கும் அகராதி; எல்லா விளிம்புகளும் திசையுடையவை, எடையற்றவை. தரப்பட்ட தொடக்க, இலக்கு முனைகள் இரண்டும் அகராதியில் உள்ளன. அகலவாரித் தேடல் (BFS) மூலம் தொடக்கத்திலிருந்து இலக்கு வரையிலான குறைந்தபட்ச விளிம்பு எண்ணிக்கையைக் கொடுங்கள். அடைய முடியாவிட்டால் -1, இரண்டும் ஒரே முனையாக இருந்தால் 0 கொடுங்கள்.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nshortest_distance(graph, start, goal)\nVaraipadam ovvoru munaiyaiyum adhilirundhu sellum andai munaigalin pattiyaludan inaikkum agaraadhi; ellaa vilimbugalum dhisaiyudaiyavai, edaiyatravai. Tharappatta thodakka, ilakku munaigal irandum agaraadhiyil ullana. Agalavaari thedal (BFS) moolam thodakkaththilirundhu ilakku varaiyilaana kuraindhapatcha vilimbu ennikkaiyai kodungal. Adaiya mudiyaavittaal -1, irandum ore munaiyaaga irundhaal 0 kodungal.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nshortest_distance(graph, start, goal)\nGraph oru adjacency dictionary; ovvoru vertex aiyum adhan outgoing neighbors list ku map pannudhu; edges ellam directed, unweighted. Start um goal um dictionary la vertices aa irukku. Breadth-first search (BFS) use panni start la irundhu goal varaikkum minimum edge count return pannunga. Unreachable naa -1, endpoints same naa 0 return pannunga.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nshortest_distance(graph, start, goal)\nग्राफ़ एक शब्दकोश है जो हर शीर्ष को उससे बाहर जाने वाले पड़ोसी शीर्षों की सूची से जोड़ता है; सभी धारें दिशित और भाररहित हैं। दिए गए प्रारंभ और लक्ष्य दोनों शब्दकोश के शीर्ष हैं। चौड़ाई-प्रथम खोज (BFS) से प्रारंभ से लक्ष्य तक धारों की न्यूनतम संख्या लौटाइए। पहुँच न हो तो -1 और दोनों समान हों तो 0 लौटाइए।",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nshortest_distance(graph, start, goal)\nGraph ek shabdkosh hai jo har sheersh ko usse baahar jaane wale padosi sheershon ki soochi se jodta hai; sabhi dhaarein disheet aur bhaarrahit hain. Diye gaye praarambh aur lakshya donon shabdkosh ke sheersh hain. Chaudaai-pratham khoj (BFS) se praarambh se lakshya tak dhaaron ki nyoonatam sankhya lautaaiye. Pahunch na ho to -1 aur donon samaan hon to 0 lautaaiye.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nshortest_distance(graph, start, goal)\nGraph ek adjacency dictionary hai jo har vertex ko outgoing neighbors ki list se map karta hai; saare edges directed aur unweighted hain. Start aur goal donon dictionary ke vertices hain. Breadth-first search (BFS) use karke start se goal tak minimum edge count return kijiye. Unreachable ho to -1, endpoints same hon to 0 return kijiye.",
+        "reference": "def shortest_distance(graph, start, goal):\n    from collections import deque\n\n    queue = deque([(start, 0)])\n    seen = {start}\n    while queue:\n        vertex, distance = queue.popleft()\n        if vertex == goal:\n            return distance\n        for neighbor in graph[vertex]:\n            if neighbor not in seen:\n                seen.add(neighbor)\n                queue.append((neighbor, distance + 1))\n    return -1\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT152",
+    "task": "coding",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ncount_ways(n)\nFor a nonnegative integer n, count all ordered sequences of moves of size 1 or 2 that sum to n. Different orders count separately. For n=0 return 1 (the empty sequence). Use O(n) time and O(1) auxiliary storage, counting arithmetic operations and stored integers.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ncount_ways(n)\nఋణేతర పూర్ణాంకం n కోసం 1 లేదా 2 మెట్ల కదలికల మొత్తం n అయ్యే అన్ని క్రమాలను లెక్కించండి. భిన్నమైన క్రమాలను విడిగా లెక్కించండి. n=0 అయితే 1 (ఖాళీ క్రమం) ఇవ్వండి. అంకగణిత చర్యలు, నిల్వ చేసే పూర్ణాంకాల సంఖ్యను బట్టి O(n) సమయం, O(1) అదనపు నిల్వ ఉపయోగించండి.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ncount_ways(n)\nRunethara poornaankam n kosam 1 ledaa 2 metla kadalikala moththam n ayye anni kramaalanu lekkinchandi. Bhinnamaina kramaalanu vidigaa lekkinchandi. n=0 ayithe 1 (khaalee kramam) ivvandi. Ankaganitha charyalu, nilva chese poornaankaala sankhyanu batti O(n) samayam, O(1) adanapu nilva upayoginchandi.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ncount_ways(n)\nNonnegative integer n kosam 1 ledaa 2 steps moves sum n ayye ordered sequences anni count cheyandi. Different orders ni separate gaa count cheyandi. n=0 ayithe 1 (empty sequence) return cheyandi. Arithmetic operations mariyu stored integers count prakaaram O(n) time, O(1) auxiliary storage use cheyandi.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ncount_ways(n)\nஎதிர்மறையல்லாத முழு எண் n க்கு 1 அல்லது 2 படிகள் கொண்ட நகர்வுகளின் கூட்டுத்தொகை n ஆகும் அனைத்து வரிசைகளையும் எண்ணுங்கள். வெவ்வேறு வரிசைகளைத் தனித்தனியாக எண்ணுங்கள். n=0 எனில் 1 (வெற்று வரிசை) கொடுங்கள். கணிதச் செயல்களின் எண்ணிக்கை, சேமிக்கும் முழு எண்களின் எண்ணிக்கை அடிப்படையில் O(n) நேரம், O(1) துணைச் சேமிப்பு பயன்படுத்துங்கள்.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ncount_ways(n)\nEdhirmaraiyallaadha muzhu en n kku 1 alladhu 2 padigal konda nagarvugalin koottuthogai n aagum anaiththu varisaigalaiyum ennungal. Vevveru varisaigalai thaniththaniyaaga ennungal. n=0 enil 1 (vetru varisai) kodungal. Kanidha seyalgalin ennikkai, semikkum muzhu engalin ennikkai adippadaiyil O(n) neram, O(1) thunai semippu payanpaduththungal.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ncount_ways(n)\nNonnegative integer n ku 1 alladhu 2 steps moves oda sum n aagura ordered sequences ellathaiyum count pannunga. Different orders ai separate aa count pannunga. n=0 naa 1 (empty sequence) return pannunga. Arithmetic operations um stored integers count um base panni O(n) time, O(1) auxiliary storage use pannunga.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ncount_ways(n)\nऋणेतर पूर्णांक n के लिए 1 या 2 सीढ़ियों की चालों के उन सभी क्रमों को गिनिए जिनका योग n है। अलग-अलग क्रम अलग गिने जाएँ। n=0 पर 1 (खाली क्रम) लौटाइए। अंकगणितीय संक्रियाओं और संग्रहीत पूर्णांकों की संख्या के आधार पर O(n) समय और O(1) सहायक भंडारण इस्तेमाल करें।",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ncount_ways(n)\nRin-etar poornank n ke liye 1 ya 2 seedhiyon ki chaalon ke un sabhi kramon ko giniye jinka yog n hai. Alag-alag kram alag gine jaayen. n=0 par 1 (khaali kram) lautaaiye. Ankganiteeya sankriyaon aur sangrahit poornankon ki sankhya ke aadhaar par O(n) samay aur O(1) sahaayak bhandaaran istemaal karein.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ncount_ways(n)\nNonnegative integer n ke liye 1 ya 2 steps ki moves ki ordered sequences count kijiye jinka sum n ho. Different orders alag count karein. n=0 par 1 (empty sequence) return karein. Arithmetic operations aur stored integers ki count ke hisaab se O(n) time aur O(1) auxiliary storage use karein.",
+        "reference": "def count_ways(n):\n    previous, current = 1, 1\n    for _ in range(n):\n        previous, current = current, previous + current\n    return previous\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT153",
+    "task": "coding",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\ntopo_order(n, edges)\nThere are n vertices numbered 0 through n-1, where n is nonnegative. The input contains unique directed edge pairs from prerequisite to dependent, with valid endpoints. Return any list containing each vertex exactly once in which every prerequisite precedes its dependent. Return [] if there is a directed cycle, and also for n=0. Multiple valid orders are allowed.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\ntopo_order(n, edges)\nఋణేతర n కు 0 నుంచి n-1 వరకు సంఖ్యలు గల n శీర్షాలు ఉన్నాయి. ఇన్పుట్‌లో ముందుగా పూర్తికావలసిన శీర్షం నుంచి దానిపై ఆధారపడే శీర్షానికి దిశాత్మక అంచుల జతలు ఉంటాయి; అవి పునరావృతం కావు, చివరి శీర్షాలన్నీ చెల్లుబాటు అవుతాయి. ప్రతి శీర్షం ఒక్కసారి ఉండేలా, ప్రతి ముందస్తు శీర్షం దానిపై ఆధారపడే శీర్షం కంటే ముందు వచ్చే ఏ జాబితానైనా ఇవ్వండి. దిశాత్మక చక్రం ఉంటే లేదా n=0 అయితే [] ఇవ్వండి. ఒకటి కంటే ఎక్కువ సరైన క్రమాలు అనుమతించబడతాయి.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\ntopo_order(n, edges)\nRunethara n ku 0 nunchi n-1 varaku sankhyalu gala n seershaalu unnaayi. Input lo mundugaa poorthikaavalasina seersham nunchi daanipai aadhaarapade seershaaniki disaathmaka anchula jathalu untaayi; avi punaraavrutham kaavu, chivari seershaalannee chellubaathu avuthaayi. Prathi seersham okkasaari undelaa, prathi mundasthu seersham daanipai aadhaarapade seersham kante mundu vachche ye jaabithaanainaa ivvandi. Disaathmaka chakram unte ledaa n=0 ayithe [] ivvandi. Okati kante ekkuva saraina kramaalu anumathinchabadataayi.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\ntopo_order(n, edges)\nNonnegative n ki 0 nunchi n-1 varaku numbered n vertices unnaayi. Input lo prerequisite nunchi dependent ki unique directed edge pairs untaayi, endpoints anni valid. Prathi vertex exactly once undi, prathi prerequisite tana dependent kante mundu vachche any valid order list ni return cheyandi. Directed cycle unte ledaa n=0 ayithe [] return cheyandi. Multiple valid orders allowed.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\ntopo_order(n, edges)\nஎதிர்மறையல்லாத n க்கு 0 முதல் n-1 வரை எண்ணிடப்பட்ட n முனைகள் உள்ளன. உள்ளீட்டில் முன்தேவை முனையிலிருந்து அதைச் சார்ந்த முனைக்குச் செல்லும் திசையுடைய விளிம்பு இணைகள் உள்ளன; அவை மீண்டும் வராது, எல்லா முனைகளும் செல்லத்தக்கவை. ஒவ்வொரு முனையும் சரியாக ஒருமுறை இடம்பெற்று, ஒவ்வொரு முன்தேவையும் அதைச் சார்ந்த முனைக்கு முன்னால் வரும் எந்தப் பட்டியலையும் கொடுங்கள். திசைச் சுழற்சி இருந்தால் அல்லது n=0 எனில் [] கொடுங்கள். ஒன்றுக்கு மேற்பட்ட செல்லத்தக்க வரிசைகள் அனுமதிக்கப்படும்.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\ntopo_order(n, edges)\nEdhirmaraiyallaadha n kku 0 mudhal n-1 varai ennidappatta n munaigal ullana. Ulleettil mundhevai munaiyilirundhu adhai saarndha munaikku sellum dhisaiyudaiya vilimbu inaigal ullana; avai meendum varaadhu, ellaa munaigalum sellaththakkavai. Ovvoru munaiyum sariyaaga orumurai idampetru, ovvoru mundhevaiyum adhai saarndha munaikku munnaal varum endha pattiyalaiyum kodungal. Dhisai suzharchi irundhaal alladhu n=0 enil [] kodungal. Ondrukku merpatta sellaththakka varisaigal anumadhikkappadum.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\ntopo_order(n, edges)\nNonnegative n ku 0 la irundhu n-1 varaikkum numbered n vertices irukku. Input la prerequisite lendhu dependent ku unique directed edge pairs irukku, endpoints ellam valid. Ovvoru vertex um exactly once irundhu, ovvoru prerequisite um adhan dependent ku munnaadi varra any valid order list ai return pannunga. Directed cycle irundhaa alladhu n=0 naa [] return pannunga. Multiple valid orders allowed.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\ntopo_order(n, edges)\nऋणेतर n के लिए 0 से n-1 तक क्रमांकित n शीर्ष हैं। इनपुट में पूर्वापेक्षा से आश्रित शीर्ष की ओर अलग-अलग दिशित धार युग्म हैं; सभी छोर वैध हैं। ऐसी कोई भी सूची लौटाइए जिसमें हर शीर्ष ठीक एक बार आए और हर पूर्वापेक्षा उसके आश्रित शीर्ष से पहले आए। दिशित चक्र हो या n=0 हो तो [] लौटाइए। एक से अधिक वैध क्रम स्वीकार्य हैं।",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\ntopo_order(n, edges)\nRin-etar n ke liye 0 se n-1 tak kramaankit n sheersh hain. Input mein poorvaapeksha se aashrit sheersh ki or alag-alag disheet dhaar yugm hain; sabhi chhor vaidh hain. Aisi koi bhi soochi lautaaiye jismein har sheersh theek ek baar aaye aur har poorvaapeksha uske aashrit sheersh se pehle aaye. Disheet chakra ho ya n=0 ho to [] lautaaiye. Ek se adhik vaidh kram sweekaarya hain.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\ntopo_order(n, edges)\nNonnegative n ke liye 0 se n-1 tak numbered n vertices hain. Input mein prerequisite se dependent ki taraf unique directed edge pairs hain; endpoints valid hain. Koi bhi valid order list return kijiye jismein har vertex exactly once aaye aur har prerequisite apne dependent se pehle aaye. Directed cycle ho ya n=0 ho to [] return karein. Multiple valid orders allowed hain.",
+        "reference": "def topo_order(n, edges):\n    from collections import deque\n\n    successors = [[] for _ in range(n)]\n    indegree = [0] * n\n    for source, target in edges:\n        successors[source].append(target)\n        indegree[target] += 1\n    queue = deque(i for i, degree in enumerate(indegree) if degree == 0)\n    order = []\n    while queue:\n        vertex = queue.popleft()\n        order.append(vertex)\n        for neighbor in successors[vertex]:\n            indegree[neighbor] -= 1\n            if indegree[neighbor] == 0:\n                queue.append(neighbor)\n    return order if len(order) == n else []\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT154",
+    "task": "coding",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nmax_subarray_sum(nums)\nGiven a nonempty list of signed integers, return the largest sum of a nonempty contiguous slice. Do not allow an empty slice even if all values are negative. Use O(n) time for list length n.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nmax_subarray_sum(nums)\nధన, ఋణ లేదా సున్నా విలువలు గల ఖాళీ కాని పూర్ణాంకాల జాబితాలో వరుసగా ఉన్న ఖాళీ కాని భాగాల మొత్తాల్లో గరిష్ఠ మొత్తాన్ని ఇవ్వండి. అన్ని విలువలు ఋణాత్మకంగా ఉన్నా ఖాళీ భాగాన్ని అనుమతించవద్దు. జాబితా పొడవు n కు O(n) సమయం ఉపయోగించండి.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nmax_subarray_sum(nums)\nDhana, runa ledaa sunnaa viluvalu gala khaalee kaani poornaankaala jaabithaalo varusagaa unna khaalee kaani bhaagaala moththaallo garishtha moththaanni ivvandi. Anni viluvalu runaathmakangaa unnaa khaalee bhaagaanni anumathinchavaddu. Jaabithaa podavu n ku O(n) samayam upayoginchandi.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nmax_subarray_sum(nums)\nNonempty signed integer list lo nonempty contiguous slice sums lo maximum sum ni return cheyandi. Values anni negative ayinaa empty slice allow cheyakandi. List length n ki O(n) time use cheyandi.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nmax_subarray_sum(nums)\nவெற்றல்லாத, குறியுடன் கூடிய முழு எண்களின் பட்டியலில் தொடர்ச்சியான வெற்றல்லாத பகுதிகளின் கூட்டுத்தொகைகளில் மிகப்பெரியதைக் கொடுங்கள். எல்லா மதிப்புகளும் எதிர்மறையாக இருந்தாலும் வெற்றுப் பகுதியை அனுமதிக்க வேண்டாம். பட்டியலின் நீளம் n க்கு O(n) நேரம் பயன்படுத்துங்கள்.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nmax_subarray_sum(nums)\nVetrallaadha, kuriyudan koodiya muzhu engalin pattiyalil thodarchiyaana vetrallaadha pagudhigalin koottuthogaigalil migapperiyadhai kodungal. Ellaa madhippugalum edhirmaraiyaaga irundhaalum vetru pagudhiyai anumadhikka vendaam. Pattiyalin neelam n kku O(n) neram payanpaduththungal.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nmax_subarray_sum(nums)\nNonempty signed integer list la nonempty contiguous slices oda sums la maximum sum ai return pannunga. Ella values um negative aa irundhaalum empty slice allow panna vendaam. List length n ku O(n) time use pannunga.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nmax_subarray_sum(nums)\nचिह्न सहित पूर्णांकों की गैर-खाली सूची के किसी गैर-खाली संलग्न खंड का अधिकतम योग लौटाइए। सभी मान ऋणात्मक हों तब भी खाली खंड की अनुमति न दें। सूची की लंबाई n के लिए O(n) समय इस्तेमाल करें।",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nmax_subarray_sum(nums)\nChihn sahit poornankon ki gair-khaali soochi ke kisi gair-khaali sanlagn khand ka adhiktam yog lautaaiye. Sabhi maan rinaatmak hon tab bhi khaali khand ki anumati na dein. Soochi ki lambai n ke liye O(n) samay istemaal karein.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nmax_subarray_sum(nums)\nNonempty signed integer list ke kisi nonempty contiguous slice ka maximum sum return kijiye. Saari values negative hon tab bhi empty slice allow mat karein. List length n ke liye O(n) time use karein.",
+        "reference": "def max_subarray_sum(nums):\n    best = ending = nums[0]\n    for i in range(1, len(nums)):\n        ending = max(nums[i], ending + nums[i])\n        best = max(best, ending)\n    return best\n",
+        "reference_type": "short_answer"
+      }
+    }
+  },
+  {
+    "intent_id": "INT155",
+    "task": "coding",
+    "difficulty": "hard",
+    "variants": {
+      "en_english": {
+        "text": "Write a Python 3 function following this specification. Return the result instead of printing it.\nedit_distance(a, b)\nGiven two case-sensitive strings, return the minimum number of single-character insertions, deletions and substitutions needed to change the first string into the second, each operation costing 1. Use dynamic programming and handle either string being empty.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "te_native": {
+        "text": "కింది నిర్దేశాల ప్రకారం పైథాన్ 3 ఫంక్షన్ రాయండి. ఫలితాన్ని ముద్రించకుండా తిరిగి ఇవ్వండి.\nedit_distance(a, b)\nపెద్ద, చిన్న అక్షరాల భేదం గల రెండు స్ట్రింగ్‌లు ఇచ్చినప్పుడు మొదటి స్ట్రింగ్‌ను రెండవదిగా మార్చడానికి అవసరమైన ఒక్కో అక్షరం చొప్పున చేర్పులు, తొలగింపులు, ప్రత్యామ్నాయాల కనీస సంఖ్యను ఇవ్వండి; ప్రతి చర్య ఖర్చు 1. డైనమిక్ ప్రోగ్రామింగ్ ఉపయోగించండి. ఏ స్ట్రింగ్ అయినా ఖాళీగా ఉంటే కూడా పని చేయాలి.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "te_romanized": {
+        "text": "Kindi nirdesaala prakaaram Python 3 function raayandi. Phalithaanni mudrinchakundaa thirigi ivvandi.\nedit_distance(a, b)\nPedda, chinna aksharaala bhedam gala rendu stringlu ichchinappudu modati string nu rendavadigaa maarchadaaniki avasaramaina okko aksharam choppuna cherpulu, tholagimpulu, prathyaamnaayaala kaneesa sankhyanu ivvandi; prathi charya kharchu 1. Dynamic programming upayoginchandi. Ye string ayinaa khaaleegaa unte koodaa pani cheyaali.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "te_codemixed": {
+        "text": "Kindi specification prakaaram Python 3 function raayandi. Result ni print cheyakundaa return cheyandi.\nedit_distance(a, b)\nRendu case-sensitive strings ichchinappudu first string ni second gaa maarchadaaniki single-character insertions, deletions, substitutions minimum count return cheyandi; prathi operation cost 1. Dynamic programming use cheyandi. Ye string empty ayinaa handle cheyandi.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_native": {
+        "text": "கீழுள்ள விவரக்குறிப்பின்படி பைத்தான் 3 செயல்பாட்டை எழுதுங்கள். முடிவை அச்சிடாமல் திருப்பிக் கொடுங்கள்.\nedit_distance(a, b)\nபெரிய, சிறிய எழுத்து வேறுபாடுடைய இரண்டு சரங்கள் தரப்பட்டால் முதல் சரத்தை இரண்டாவதாக மாற்றத் தேவைப்படும் ஒற்றை எழுத்துச் சேர்ப்புகள், நீக்கங்கள், மாற்றீடுகளின் குறைந்தபட்ச எண்ணிக்கையைக் கொடுங்கள்; ஒவ்வொரு செயலின் செலவு 1. இயக்கநிலை நிரலாக்கத்தைப் பயன்படுத்துங்கள். எந்தச் சரம் வெற்றாக இருந்தாலும் செயல்பட வேண்டும்.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_romanized": {
+        "text": "Keezhulla vivarakkurippinpadi Python 3 seyalpaattai ezhudhungal. Mudivai achchidaamal thiruppi kodungal.\nedit_distance(a, b)\nPeriya, siriya ezhuththu verupaadudaiya irandu sarangal tharappattaal mudhal saraththai irandaavadhaaga maatra thevaippadum otrai ezhuththu serppugal, neekkangal, maatreedugalin kuraindhapatcha ennikkaiyai kodungal; ovvoru seyalin selavu 1. Iyakkanilai niralaakkaththai payanpaduththungal. Endha saram vetraaga irundhaalum seyalpada vendum.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "ta_codemixed": {
+        "text": "Keezha irukkura specification padi Python 3 function ezhudhunga. Result ai print pannaama return pannunga.\nedit_distance(a, b)\nRendu case-sensitive strings kuduthaa first string ai second string aa maatra thevaiyaana single-character insertions, deletions, substitutions oda minimum count ai return pannunga; ovvoru operation cost 1. Dynamic programming use pannunga. Endha string empty aa irundhaalum handle pannunga.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_native": {
+        "text": "नीचे दिए गए विनिर्देश के अनुसार पाइथन 3 फलन लिखिए। परिणाम छापने के बजाय वापस कीजिए।\nedit_distance(a, b)\nबड़े छोटे अक्षरों में भेद वाली दो स्ट्रिंग दी जाएँ तो पहली को दूसरी में बदलने के लिए आवश्यक एकल अक्षर जोड़ने, हटाने और बदलने की संक्रियाओं की न्यूनतम संख्या लौटाइए; हर संक्रिया की लागत 1 है। गतिशील प्रोग्रामन का उपयोग करें। कोई भी स्ट्रिंग खाली होने पर भी काम करे।",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_romanized": {
+        "text": "Neeche diye gaye vinirdesh ke anusaar Python 3 function likhiye. Parinaam chhaapne ke bajaay vaapas kijiye.\nedit_distance(a, b)\nBade chhote aksharon mein bhed wali do string di jaayen to pehli ko doosri mein badalne ke liye aavashyak ekal akshar jodne, hataane aur badalne ki sankriyaon ki nyoonatam sankhya lautaaiye; har sankriya ki laagat 1 hai. Gatisheel programming ka upyog karein. Koi bhi string khaali hone par bhi kaam kare.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      },
+      "hi_codemixed": {
+        "text": "Neeche di gayi specification ke according Python 3 function likhiye. Result print karne ke bajaay return kijiye.\nedit_distance(a, b)\nDo case-sensitive strings di jaayen to first string ko second mein badalne ke liye single-character insertions, deletions aur substitutions ki minimum count return kijiye; har operation ki cost 1 hai. Dynamic programming use karein. Koi bhi string empty ho to bhi handle karein.",
+        "reference": "def edit_distance(a, b):\n    if len(a) < len(b):\n        a, b = b, a\n    previous = list(range(len(b) + 1))\n    for i, left in enumerate(a, 1):\n        current = [i]\n        for j, right in enumerate(b, 1):\n            current.append(min(previous[j] + 1,\n                               current[j - 1] + 1,\n                               previous[j - 1] + (left != right)))\n        previous = current\n    return previous[-1]\n",
+        "reference_type": "short_answer"
+      }
+    }
+  }
+]

@@ -1,6 +1,6 @@
 # Project status and next actions
 
-**As of 30 December 2026 (IST).** This ledger supplements
+**As of 31 December 2026 (IST).** This ledger supplements
 [project_roadmap.md](project_roadmap.md). Update it after each checkpoint,
 including the exact latest commit hash and supporting terminal results.
 Do not equate passing tests with completed research.
@@ -10,7 +10,8 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `00bfc42` (reasoning expansion,
+- Latest owner-confirmed GitHub checkpoint: `0b13d7d` (mathematics expansion,
+  724/724 Windows tests); `00bfc42` (reasoning expansion,
   704/704 Windows tests); `dbcf1c2` (translation expansion,
   687/687 Windows tests); `82e7630` (summarization expansion,
   677/677 Windows tests); `5400c19` (factual expansion,
@@ -53,22 +54,26 @@ Do not equate passing tests with completed research.
   passed on Windows. A targeted AI-assisted recheck of both edits is
   documented in [V5 review](dataset_review_v5.md). Historical V4 coverage
   is fingerprint-bound and is not V5 annotation coverage.
-- The full allocation and 90 intent briefs are prepared. The five
-  chat/factual/summarization/translation/reasoning batches add 60 intents
-  and 600 prompts; mathematics adds 15 intents and 150 prompts.
-  Across V5 and six expansion batches, 1,350/1,500 prompts (90% of the
-  size target) now exist. 15 coding intents (150 prompts) remain.
+- The full allocation and 90 expansion intent briefs have been authored:
+  five chat/factual/summarization/translation/reasoning batches of 120 each,
+  a mathematics batch of 150 and a coding batch of 150. Across V5 and the
+  seven expansion batches, 1,500/1,500 prompts (150 intent groups) now
+  exist, including 150 English controls. This is 100% of the size target,
+  not a final frozen or independently verified benchmark.
   See [chat expansion](chat_expansion.md), [factual expansion](factual_expansion.md),
   [summarization expansion](summarization_expansion.md),
   [translation expansion](translation_expansion.md),
-  [reasoning expansion](reasoning_expansion.md), and
-  [mathematics expansion](mathematics_expansion.md). Translation includes
-  all twelve directed pairs and an instruction-independent payload audit.
-  Reasoning adds twelve executable reference solution checks. Mathematics
-  adds 15 exact reference computations, signed numeric payload and unit/
-  constraint checks. Combined validation covers 1,350 records and the
-  lexical audit records zero findings across 510,200 cross-split pairs.
-  Mathematics installation and independent linguistic review remain pending.
+  [reasoning expansion](reasoning_expansion.md),
+  [mathematics expansion](mathematics_expansion.md), and
+  [coding expansion](coding_expansion.md). All 15 new coding reference
+  functions have executable fixed and differential cases, input/return
+  checks and algorithmic growth probes. A narrow native-script signature
+  exception preserves the exact Python function signatures without exempting
+  the instructional prose. The complete combined candidate validates with
+  the 840/180/480 train/validation/test allocation; the lexical audit
+  records zero findings across 640,800 cross-split pairs.
+  Coding installation, final consolidation and independent linguistic review
+  remain pending.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -105,7 +110,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 750 new chat/factual/summarization/translation/reasoning/math prompts authored; 150 coding prompts pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; consolidation, quality review and freeze pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -133,18 +138,16 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `00bfc42`. Next:
+The owner-confirmed baseline is `0b13d7d`. Next:
 
-1. Install, validate and commit the mathematics expansion batch. The full
-   allocation/briefs and chat, factual, summarization, translation and
-   reasoning batches are already committed. V5 remains immutable.
-2. Author the remaining 15 coding intent groups (INT141–INT155), with
-   executable reference tests, edge cases, precise constraints, English
-   controls and nine Indic variants per intent. Preserve the committed
-   allocation and inspect duplicate topics.
-3. Validate the 1,500-prompt candidate and assess linguistic and technical
-   quality. Collect independent review where possible and state any
-   limitation. Keep historical review evidence versioned.
+1. Install, validate and commit the coding expansion batch. V5 and all
+   previously committed expansion data remain immutable.
+2. Consolidate the complete 1,500-prompt candidate using the full allocation
+   and all eight components; verify byte-for-byte reconstruction and
+   build a full provenance manifest and dataset documentation.
+3. Assess linguistic and technical quality; review and freeze the candidate
+   before model sweeps. Collect independent review where possible and state
+   any limitation. Keep historical review evidence versioned.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
    and cost approval; then full sweep and sample verification. Routine
