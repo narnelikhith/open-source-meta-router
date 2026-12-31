@@ -1,0 +1,89 @@
+{
+  "inventory_version": 1,
+  "owner_confirmed_source_commit": "2a0f655",
+  "allocation_json_sha256": "91d605382aabb7b079b3da39b64b54b700849ae38a6b7e2e2925c86bf695a5d6",
+  "config_json_sha256": "0c78a36f52acc885a25f9bce786df715599ae55368f9fe8167f0513aac9ff318",
+  "expected_dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "components": [
+    {
+      "dataset": "data/prompts/multilingual_expanded_v5_candidate.jsonl",
+      "sha256": "ea9a8160c3948656a25c3ae2bb42359faadf4fbb2af183ab02ba04fe4a89737e",
+      "intent_source": "data/intents/all_intents_v5_candidate.json",
+      "intent_source_json_sha256": "350c2af92bd6a285bab18f597054c4c76be17f3d9c532cfe5c67ed3daf3cabae",
+      "manifest_json_sha256": "9158d98867645b9b356732e9729145956ac8ab898d4c60a5cbfd02151f1a98a3",
+      "first_intent": "INT006",
+      "last_intent": "INT065",
+      "prompt_count": 600
+    },
+    {
+      "dataset": "data/prompts/chat_expansion_candidate.jsonl",
+      "sha256": "f6cc623dac747d3f1ad00e185d69902c71a37a2a22590c5cb1fa6754d2234b0f",
+      "intent_source": "data/intents/expansion_chat.json",
+      "intent_source_json_sha256": "c07da0f900b386f0f2ae25e36d56efca828f7baf02c4f3d00c51767b4a59b9d9",
+      "manifest_json_sha256": "16c96c53adbf5f5d83a330a524b981c35482343c9552169d449ed0c44d7367ad",
+      "first_intent": "INT066",
+      "last_intent": "INT077",
+      "prompt_count": 120
+    },
+    {
+      "dataset": "data/prompts/factual_expansion_candidate.jsonl",
+      "sha256": "a1bded815f6aff46d98d383503de927732b0e184ae34e3fbdf73c89314b0d23c",
+      "intent_source": "data/intents/expansion_factual.json",
+      "intent_source_json_sha256": "3fe26183bec132d910e7a8027034e5faf9b85d6aeb1bdaf78519bfc5bc2bee3c",
+      "manifest_json_sha256": "43b8abbc213e79f549bac200bf3e1d627413848e54ba54ef565b28a58c107a9b",
+      "first_intent": "INT078",
+      "last_intent": "INT089",
+      "prompt_count": 120
+    },
+    {
+      "dataset": "data/prompts/summarization_expansion_candidate.jsonl",
+      "sha256": "e7f9584c1e9ec1af4e6ea369e3adc9a6655f2448a9db72c9d05951d3aa81e73a",
+      "intent_source": "data/intents/expansion_summarization.json",
+      "intent_source_json_sha256": "6d3ef2aba2d5f616eabe30449c3b5fad62ce736e29f218d7416f02437abcaeb6",
+      "manifest_json_sha256": "c38e153d7810a823406f4c0bf5417ec556bbc854c62deda6ee4798013f645cc4",
+      "first_intent": "INT090",
+      "last_intent": "INT101",
+      "prompt_count": 120
+    },
+    {
+      "dataset": "data/prompts/translation_expansion_candidate.jsonl",
+      "sha256": "56e20be0af591ffa7aa3bc8ce275e4fe352a7052956186b2ddfafd4ccf153013",
+      "intent_source": "data/intents/expansion_translation.json",
+      "intent_source_json_sha256": "c5d51ec535000151de15da0b63ff975f5b41167d7255daa12894e3c17ea6085f",
+      "manifest_json_sha256": "bcfb78b9b844a86c3233f95154a978d9bfc47c9ff5e43bc2ead1a1bb10f8d36c",
+      "first_intent": "INT102",
+      "last_intent": "INT113",
+      "prompt_count": 120
+    },
+    {
+      "dataset": "data/prompts/reasoning_expansion_candidate.jsonl",
+      "sha256": "fdd4767f8c941ec7641d755fcfa064d900c170ce141ba798e917106dfcec89ab",
+      "intent_source": "data/intents/expansion_reasoning.json",
+      "intent_source_json_sha256": "800b234ca05fbee2b72298add063a7b5bfebcfc240766da30b117ad7c614884d",
+      "manifest_json_sha256": "2209426b17393b3a34ac726f25446aa6044c70b33da0cb0fe6855b8d4b028aca",
+      "first_intent": "INT114",
+      "last_intent": "INT125",
+      "prompt_count": 120
+    },
+    {
+      "dataset": "data/prompts/mathematics_expansion_candidate.jsonl",
+      "sha256": "46ff5f6c1fe9fe25560e9f809257b9cb6a985f2e216002fb505d16313e888e9b",
+      "intent_source": "data/intents/expansion_mathematics.json",
+      "intent_source_json_sha256": "b0f8e1aa40c48ffa437ff2144e4e7ce4b5e5717da42471c6abb02b7fe8ccf667",
+      "manifest_json_sha256": "0d7816c0669df6dcd896c3e8035d74852260a8fcbfa4c4ab551c21a50876c9b6",
+      "first_intent": "INT126",
+      "last_intent": "INT140",
+      "prompt_count": 150
+    },
+    {
+      "dataset": "data/prompts/coding_expansion_candidate.jsonl",
+      "sha256": "71f558231d0c17a7fb59c9a330fba25eb986195e569ddad5a806cfefc6bb6c38",
+      "intent_source": "data/intents/expansion_coding.json",
+      "intent_source_json_sha256": "f78c297718de53a8bc576314b34756a38d0e220353de88d4c09b52f2b5fb3d54",
+      "manifest_json_sha256": "c049bc1064716619f7430eaaa4f6299797156df866fc313e2f6b4e6444e53624",
+      "first_intent": "INT141",
+      "last_intent": "INT155",
+      "prompt_count": 150
+    }
+  ]
+}

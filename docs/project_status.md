@@ -10,7 +10,8 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `0b13d7d` (mathematics expansion,
+- Latest owner-confirmed GitHub checkpoint: `2a0f655` (coding expansion,
+  770/770 Windows tests); `0b13d7d` (mathematics expansion,
   724/724 Windows tests); `00bfc42` (reasoning expansion,
   704/704 Windows tests); `dbcf1c2` (translation expansion,
   687/687 Windows tests); `82e7630` (summarization expansion,
@@ -72,8 +73,17 @@ Do not equate passing tests with completed research.
   the instructional prose. The complete combined candidate validates with
   the 840/180/480 train/validation/test allocation; the lexical audit
   records zero findings across 640,800 cross-split pairs.
-  Coding installation, final consolidation and independent linguistic review
-  remain pending.
+  Coding is now owner-confirmed on GitHub. The full consolidation
+  patch introduces a single deterministic candidate
+  `data/prompts/multilingual_full_candidate.jsonl` with SHA-256
+  `6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406`.
+  It verifies all eight component hashes and byte-identical reconstruction
+  from the approved intent sources. Full-matrix validation and lexical
+  prompt/translation-payload audits pass (zero findings across 640,800
+  prompt pairs and 432 translation payload pairs); source records remain
+  unchanged. Local regression suite: 797/797 (27 new consolidation cases). See [dataset consolidation](dataset_consolidation.md).
+  Owner installation and final linguistic/technical quality audit remain
+  pending; the dataset is not frozen.
 - Evidence: [V2 checkpoint](ds06_correction_checkpoint.md),
   [V3 checkpoint](ds06_linguistic_review_checkpoint.md),
   V3 and V4 correction logs/audits/manifests, user terminal results.
@@ -110,7 +120,7 @@ pending = not established. This is not an overall completion percentage.
 |---|---|---|
 | Repo, schema, expansion, validator, lexical audit | Verified (existing scope) | Core infrastructure and V3 user tests |
 | Dataset V5 correction artifact | Verified structurally; candidate linguistic | Two additional text edits, 661 owner Windows tests, two deferred reference proposals |
-| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; consolidation, quality review and freeze pending |
+| Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; deterministic consolidation implemented locally; owner installation, final quality audit and freeze pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
 | BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
@@ -138,16 +148,17 @@ runtime instruction-aware solution.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
-The owner-confirmed baseline is `0b13d7d`. Next:
+The owner-confirmed baseline is `2a0f655`. Next:
 
-1. Install, validate and commit the coding expansion batch. V5 and all
-   previously committed expansion data remain immutable.
-2. Consolidate the complete 1,500-prompt candidate using the full allocation
-   and all eight components; verify byte-for-byte reconstruction and
-   build a full provenance manifest and dataset documentation.
-3. Assess linguistic and technical quality; review and freeze the candidate
-   before model sweeps. Collect independent review where possible and state
-   any limitation. Keep historical review evidence versioned.
+1. Apply the consolidation patch, run
+   `python -m src.consolidate_dataset --check --audit`, full-matrix
+   validation and the complete regression suite. Commit only the
+   intended consolidation files after these checks pass.
+2. Perform the final quality audit on the consolidated fingerprint:
+   linguistic and technical review, semantic leakage checks, correction
+   reconciliation, and independent review where available. Keep all
+   historical evidence versioned and disclose review limitations.
+3. Freeze only after the quality gate has been completed and documented.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
    and cost approval; then full sweep and sample verification. Routine
