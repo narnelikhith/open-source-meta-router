@@ -138,7 +138,7 @@ pending = not established. This is not an overall completion percentage.
 | Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; deterministic consolidation owner-confirmed; quality screening implemented; detailed review, correction adjudication and freeze pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
-| BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot, unknown price, full roster/sweep needed |
+| BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot; Gnani Evon connectivity owner-confirmed and adapter implemented, controlled adapter smoke pending; unknown prices and full roster/sweep needed |
 | ML01 rule-based routing | Existing preliminary | `src/router_proto.py`; no demonstrated full-scale gain |
 | ML01/ML02 held-out learned router | Offline prototype | TF-IDF/Ridge, cost/latency and quality-tolerance, script/fixed/oracle comparison, bootstrap; separately tested on simulated outcomes, not confirmed on user's GitHub or real logs |
 | ML03 budget-aware routing | Pending | Cloud quotas and matched budget experiments |
@@ -182,6 +182,15 @@ control screen retains all parent P1/P2 evidence, with 176 related-family
 pairs and 13 pairs touching revised contexts. No variant-level clearance
 or independent human review was performed. See
 [correction reconciliation](dataset_corrections.md).
+
+## Additional Indic provider
+
+The owner confirmed direct Gnani Evon v3.5 API calls. A separate
+[Gnani adapter and bounded pilot](gnani_integration.md) add explicit
+authentication, reasoning configuration, token and latency logging,
+credit opt-in and request limits without changing the default roster.
+Actual pilot execution, pricing and comparative quality remain pending.
+This does not replace the corrected candidate semantic screening.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 

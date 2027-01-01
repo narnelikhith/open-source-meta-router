@@ -1,0 +1,21 @@
+# Explicit opt-in: use --allow-gnani and --limit 10 (or smaller).
+experiment:
+  name: gnani_pilot
+  dataset: data/prompts/pilot.jsonl
+  repeats: 1
+defaults:
+  temperature: 0.0
+  max_output_tokens: 256
+  timeout_seconds: 60
+  max_retries: 0
+models:
+  - name: evon_v35_no_thinking
+    provider: gnani
+    model_id: evon-v3.5
+    enabled: true
+    execution: cloud
+    base_url: https://api.vachana.ai/v1
+    api_key_env: GNANI_API_KEY
+    billing_mode: credits
+    reasoning_effort: none
+    max_requests: 10

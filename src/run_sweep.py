@@ -20,7 +20,12 @@ from google.genai import types
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# Preserve an explicitly supplied Gnani session key over any local .env entry.
+_gnani_session_key = os.environ.get("GNANI_API_KEY")
 load_dotenv(ROOT / ".env", override=True)
+if _gnani_session_key is not None:
+    os.environ["GNANI_API_KEY"] = _gnani_session_key
+del _gnani_session_key
 
 CONFIG = ROOT / "configs" / "models.yaml"
 OUTPUT_DIR = ROOT / "data" / "outputs"
@@ -107,10 +112,12 @@ def validate_dataset(path):
     result = subprocess.run(
         [
             sys.executable,
-            str(ROOT / "src" / "validate_data.py"),
-            str(path),
+            "-m",
+            "src.validate_data",
+            str(Path(path).resolve()),
             "--full-matrix"
         ],
+        cwd=ROOT,
         capture_output=True,
         text=True,
         encoding="utf-8",
@@ -139,13 +146,17 @@ def settings_hash(settings):
 
 
 def build_hash(model, defaults, prompt):
-    return settings_hash({
+    settings = {
         "runner_version": RUNNER_VERSION,
         "model": model,
         "defaults": defaults,
         "text": prompt["text"],
         "gemini_pause_seconds": GEMINI_PAUSE_SECONDS
-    })
+    }
+    # Do not invalidate historical run hashes for other providers.
+    if model.get("provider") == "gnani":
+        settings["gnani_adapter_version"] = 1
+    return settings_hash(settings)
 
 
 def normalize_finish_reason(reason):
@@ -292,6 +303,77 @@ def run_lmstudio(model, defaults, prompt):
     }
 
 
+GNANI_URL = "https://api.vachana.ai/v1/chat/completions"
+GNANI_EFFORTS = {"none", "minimal", "low", "medium", "high"}
+
+
+def validate_gnani(model, defaults):
+    # Fixed official destination: a misconfigured URL must never receive a key.
+    if model.get("base_url") != "https://api.vachana.ai/v1":
+        raise ValueError("Gnani requires its official HTTPS API base URL")
+    if model.get("api_key_env") != "GNANI_API_KEY":
+        raise ValueError("Gnani requires GNANI_API_KEY")
+    if model.get("model_id") != "evon-v3.5":
+        raise ValueError("Unsupported Gnani model ID")
+    if model.get("execution") != "cloud" or model.get("billing_mode") != "credits":
+        raise ValueError("Gnani requires cloud execution and credits billing")
+    if model.get("reasoning_effort") not in GNANI_EFFORTS:
+        raise ValueError("Set an explicit supported Gnani reasoning effort")
+    cap = model.get("max_requests")
+    if type(cap) is not int or cap < 1:
+        raise ValueError("Gnani requires a positive integer request cap")
+    # A retry can consume additional credits even if the first response timed out.
+    if defaults["max_retries"] != 0:
+        raise ValueError("Gnani pilot requires max_retries: 0")
+    key = os.getenv("GNANI_API_KEY")
+    if not key or not key.strip() or any(ch.isspace() for ch in key):
+        raise ValueError("Gnani API key missing or malformed")
+    if key.lower() in {"your_new_key_here", "your-actual-key", "paste_your_actual_key_here"}:
+        raise ValueError("Gnani API key is a placeholder")
+
+
+def run_gnani(model, defaults, prompt):
+    validate_gnani(model, defaults)
+    response = httpx.post(
+        GNANI_URL,
+        headers={"X-API-Key-ID": os.environ["GNANI_API_KEY"]},
+        json={
+            "model": model["model_id"],
+            "messages": [{"role": "user", "content": prompt}],
+            "temperature": defaults["temperature"],
+            "max_tokens": defaults["max_output_tokens"],
+            "reasoning_effort": model["reasoning_effort"],
+            "stream": False,
+        },
+        timeout=defaults["timeout_seconds"],
+        follow_redirects=False,
+    )
+    response.raise_for_status()
+    data = response.json()
+    choice = data["choices"][0]
+    usage = data.get("usage") or {}
+    content = choice["message"].get("content")
+    version = data.get("model")
+    if (content is not None and not isinstance(content, str)) or (
+        version is not None and not isinstance(version, str)
+    ):
+        raise ValueError("Invalid Gnani response fields")
+    # Provider completion_tokens already include thinking. Do not add it twice.
+    for field in ("prompt_tokens", "completion_tokens"):
+        value = usage.get(field)
+        if value is not None and (type(value) is not int or value < 0):
+            raise ValueError("Invalid Gnani usage")
+    return {
+        "raw_output": content,
+        "input_tokens": usage.get("prompt_tokens"),
+        "output_tokens": usage.get("completion_tokens"),
+        "model_version": version,
+        "finish_reason": normalize_finish_reason(choice.get("finish_reason")),
+        # Provider credits are not USD. Unknown is not free.
+        "cost_usd": None,
+    }
+
+
 def warm_up_ollama(model, defaults):
     print(
         f"Warming up {model['name']}...",
@@ -390,6 +472,9 @@ def execute(model, defaults, prompt, run_id, repeat):
                     defaults,
                     prompt['text']
                 )
+
+            elif model["provider"] == "gnani":
+                result = run_gnani(model, defaults, prompt["text"])
 
             else:
                 raise ValueError("Unsupported provider")
@@ -574,6 +659,8 @@ def main():
     )
 
     parser.add_argument("--config", type=Path, default=None, help="Path to experiment configuration YAML")
+    parser.add_argument("--allow-gnani", action="store_true",
+                        help="Explicitly allow Gnani API credit consumption")
     args = parser.parse_args()
 
     if args.limit is not None and args.limit <= 0:
@@ -646,8 +733,16 @@ def main():
         raise SystemExit("Timeout must be positive.")
 
     for model in models:
-        if model["provider"] not in {"google", "ollama", "lmstudio"}:
+        if model["provider"] not in {"google", "ollama", "lmstudio", "gnani"}:
             raise SystemExit("Unsupported provider.")
+
+        if model["provider"] == "gnani":
+            if not args.allow_gnani:
+                raise SystemExit("Gnani may consume credits; pass --allow-gnani explicitly.")
+            try:
+                validate_gnani(model, defaults)
+            except ValueError as error:
+                raise SystemExit(str(error)) from None
 
         if model["provider"] == "google":
             if not os.getenv(model["api_key_env"]):
@@ -760,6 +855,21 @@ def main():
                         "Settings changed. Use a new run ID."
                     )
 
+        # Cap planned requests per Gnani profile, including completed jobs.
+        # Recovery is a separate explicitly approved run, never an automatic retry.
+        for model in models:
+            if model["provider"] == "gnani":
+                planned = {
+                    (args.run_id, prompt["prompt_id"], model["name"], repeat)
+                    for prompt, selected, repeat, _ in jobs
+                    if selected["name"] == model["name"]
+                }
+                existing = {
+                    key for key in completed if key[2] == model["name"]
+                }
+                if len(planned | existing) > model["max_requests"]:
+                    raise SystemExit("Gnani request cap exceeded. Reduce --limit.")
+
         print(f"Runner version: {RUNNER_VERSION}")
         print(f"Run ID: {args.run_id}")
         print(f"Prompts: {len(prompts)}")
@@ -837,6 +947,11 @@ def main():
                         f"FAILED | {record['error_code']}",
                         flush=True
                     )
+                    # Avoid spending credits on repeated auth/quota failures.
+                    if model["provider"] == "gnani" and record["error_code"] in {
+                        "401", "402", "403", "429"
+                    }:
+                        raise SystemExit("Gnani authentication, billing or rate limit error; stopping run.")
 
                 else:
                     success += 1
