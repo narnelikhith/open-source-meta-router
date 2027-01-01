@@ -1,0 +1,369 @@
+{
+  "added_at_parent_threshold": [],
+  "changed_vectors": 10,
+  "configuration_sha256": "9e6d175695eab659141c451b04a4bfe1b8e74d850c7b80d696f4e339a3dfcb02",
+  "confirmed_leakage_count": null,
+  "corrected_report_file_sha256": {
+    "comparison": "2778eb313c402aa928ea9a1998c2c2d384e27c34c3640c5bc87244ab73b41e01",
+    "configuration": "db0dc72ad02da35cdd3398eb85060ac90daf36b909c8df34b0c0d4e46fa513ff",
+    "report": "b3f31475ab957f94da1a2e3e96831d0e7a1f3765c82b18701c2264ce211f4747",
+    "review_queue": "57e6d3efcd6a1530662f3fd52035efac25c4dd7753c80c3de5bdd2c0be135383",
+    "summary": "36f897043fcd373daa52eac9c08ce30b0be93e9966c9f978764beaafe031d9ac"
+  },
+  "dataset_frozen": false,
+  "dataset_sha256": "a16c65781bb4d9e6b5a0ba893fe326b1c4573b27cc05ad803a26ee22691c9849",
+  "exact_parent_reuse": 1730,
+  "full_screening_candidates": 3173,
+  "independent_human_verification": false,
+  "intent_pairs": 6408,
+  "matrix_sha256": {
+    "full": "bb9b976133f092ebd96fd359f32bb9a85dbe944f10b8329e8092da3f17b2ef2a",
+    "instruction": "77a7ef1a1ee0a7af52cf6a27073d1f3be9661ea22fed689b6d0a72772351a804",
+    "payload": "f63983104c58a92e2f5485a1ce886ddbc9abc383f38c775521e107c32a8f2334"
+  },
+  "model_revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "parent_dataset_sha256": "6511e25c9cdcfa0865ec8c3d9dd63e9095e831077616149271fa6a69e97fb406",
+  "payload_screening_candidates": 3,
+  "priority_counts": {
+    "P1": 189,
+    "P2": 225,
+    "P3": 2784,
+    "P4": 3210
+  },
+  "priority_pairs_same_ids_and_priorities": 414,
+  "remaining_priority_pairs_without_new_targeted_assessment": 398,
+  "removed_at_parent_threshold": [
+    [
+      "INT009",
+      "INT142"
+    ],
+    [
+      "INT083",
+      "INT142"
+    ],
+    [
+      "INT131",
+      "INT142"
+    ]
+  ],
+  "revised_control_assessments": [
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe"
+      ],
+      "evidence": "INT057: Reverse the characters of a string. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT057",
+        "INT142"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "8c6f8317b29205e3dba96430c844c20cc517c8bdbcdc391c84ded480efb29e9b",
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe"
+      ],
+      "evidence": "INT059: Find a target index in a sorted distinct integer list by binary search, or return -1. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT059",
+        "INT142"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea",
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe"
+      ],
+      "evidence": "INT060: Test primality of an integer, including the less-than-two case. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT060",
+        "INT142"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe"
+      ],
+      "evidence": "INT065: Find the length of a longest unique-character contiguous substring using a sliding window. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT065",
+        "INT142"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289",
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe"
+      ],
+      "evidence": "INT141: Count ASCII vowels in a string, case-insensitively. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT141",
+        "INT142"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603"
+      ],
+      "evidence": "INT144: Count nonempty whitespace-separated words using Python split semantics. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT144"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "511b4aae68c19cea8e9bee4c8945a7ccc9d1e4a36001f0408a3abb00f871728a"
+      ],
+      "evidence": "INT145: Sum the main diagonal of a square integer matrix. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT145"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01"
+      ],
+      "evidence": "INT147: Run-length encode consecutive characters, preserving order and case. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT147"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "5cf628e35c59896116a3927c9b4fceaafcb0b9c743d775ea6f48c09800663f52"
+      ],
+      "evidence": "INT148: Transpose a nonempty rectangular matrix without mutation. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT148"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069"
+      ],
+      "evidence": "INT150: Return the first unique character index in linear time, or -1. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT150"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "16853da27c820610d73bcd8c6ad7d6172304541a1d4208af96874319a6551a29"
+      ],
+      "evidence": "INT151: Compute minimum directed unweighted path length with BFS. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT151"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204"
+      ],
+      "evidence": "INT152: Count ordered sequences of size-one and size-two moves summing to n. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT152"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    },
+    {
+      "assessment": "different_control_requirements_shared_coding_template",
+      "control_sha256": [
+        "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+        "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7"
+      ],
+      "evidence": "INT153: Return a valid topological order, or an empty list for a cycle or zero vertices. INT142 converts a finite real Celsius input to Fahrenheit using 9*c/5+32, for finite-range results, returning a float without decimal-place rounding. Different functions, inputs/outputs or algorithms; shared Python function template does not establish equivalence.",
+      "intents": [
+        "INT142",
+        "INT153"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted current English-control comparison; multilingual variant-level verdict not covered"
+    }
+  ],
+  "targeted_payload_assessments": [
+    {
+      "assessment": "distinct_payload_meanings",
+      "control_sha256": [
+        "78bb8734377f955b245d70b342e33d713de077ae64049b9cacfc3b44675c7d14",
+        "08e3c62b0aadc59c108698eaa0936ceee87cb82b6319222ce990438d8d277522"
+      ],
+      "evidence": "INT102 requests parcel collection from reception before 5 pm today (English to Hindi); INT105 arranges a 6 pm bus-stop meeting and a message if delayed (Hindi to Tamil). Different actions, places, conditions, times and translation directions.",
+      "intents": [
+        "INT102",
+        "INT105"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted source/reference meaning comparison; shared payload fields verified across all ten instruction variants per intent; instruction wording not independently approved",
+      "witness": {
+        "cosine": 0.8828094797262167,
+        "forms": [
+          "reference",
+          "reference"
+        ],
+        "ids": [
+          "INT102.reference",
+          "INT105.reference"
+        ],
+        "languages": [
+          "hi",
+          "ta"
+        ],
+        "splits": [
+          "test",
+          "train"
+        ],
+        "tasks": [
+          "translate",
+          "translate"
+        ],
+        "texts": [
+          "कृपया आज शाम 5 बजे से पहले स्वागत कक्ष से अपना पार्सल ले लीजिए।",
+          "மாலை 6 மணிக்குப் பேருந்து நிறுத்தத்தில் சந்திப்போம்; உனக்குத் தாமதமானால் எனக்குச் செய்தி அனுப்பு."
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "assessment": "distinct_payload_meanings",
+      "control_sha256": [
+        "e0af08e0daed7e98909655a7c89e03b36bd3c68c58a79d04e4fd25c2492d940f",
+        "78bb8734377f955b245d70b342e33d713de077ae64049b9cacfc3b44675c7d14"
+      ],
+      "evidence": "INT030 asks to close a window before leaving a room. INT102 asks to collect a parcel from reception before 5 pm today. Both Hindi references use polite requests and a before-clause, but the action, object, place and deadline differ.",
+      "intents": [
+        "INT030",
+        "INT102"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted source/reference meaning comparison; shared payload fields verified across all ten instruction variants per intent; instruction wording not independently approved",
+      "witness": {
+        "cosine": 0.8806795400038224,
+        "forms": [
+          "reference",
+          "reference"
+        ],
+        "ids": [
+          "INT030.reference",
+          "INT102.reference"
+        ],
+        "languages": [
+          "hi",
+          "hi"
+        ],
+        "splits": [
+          "train",
+          "test"
+        ],
+        "tasks": [
+          "translate",
+          "translate"
+        ],
+        "texts": [
+          "कृपया कमरे से बाहर जाने से पहले खिड़की बंद कर दीजिए।",
+          "कृपया आज शाम 5 बजे से पहले स्वागत कक्ष से अपना पार्सल ले लीजिए।"
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "assessment": "distinct_payload_meanings",
+      "control_sha256": [
+        "53a193182af99046bf61a421e1b5788ef3da3bfba3122ede81f9473ef87220dc",
+        "2bb502eecbd097620c1bb77f99581bc1ed62b3f21dd96faa15a99277434e6a1f"
+      ],
+      "evidence": "INT035 concerns reporting a lost identity card at an office and using a temporary pass until replacement. INT107 concerns changing a delivery address only before dispatch, providing the order number and checking confirmation. Telugu reference/source witness shares procedural language but not the procedure.",
+      "intents": [
+        "INT035",
+        "INT107"
+      ],
+      "leakage_verdict": "unadjudicated",
+      "scope": "AI-assisted source/reference meaning comparison; shared payload fields verified across all ten instruction variants per intent; instruction wording not independently approved",
+      "witness": {
+        "cosine": 0.8784869293769925,
+        "forms": [
+          "reference",
+          "source_text"
+        ],
+        "ids": [
+          "INT035.reference",
+          "INT107.source_text"
+        ],
+        "languages": [
+          "te",
+          "te"
+        ],
+        "splits": [
+          "val",
+          "train"
+        ],
+        "tasks": [
+          "translate",
+          "translate"
+        ],
+        "texts": [
+          "మీ గుర్తింపు కార్డు పోయినట్లయితే, ఆ విషయాన్ని కార్యాలయంలో తెలియజేయండి. కొత్త గుర్తింపు కార్డు అందే వరకు మీరు తాత్కాలిక ప్రవేశ పత్రాన్ని ఉపయోగించాలి.",
+          "పార్సిల్ పంపే ముందు మాత్రమే డెలివరీ చిరునామాను మార్చవచ్చు. కొత్త చిరునామాను ఆర్డర్ సంఖ్యతో పాటు పంపండి. మార్పు నమోదైనట్లు నిర్ధారణ సందేశం అందిందో లేదో చూసుకోండి."
+        ],
+        "truncated": false
+      }
+    }
+  ],
+  "truncated_inputs": 0,
+  "vectors_verified": 1740,
+  "verification_scope": "Read-only recomputation with supplied owner-generated caches and previously verified parent cache; no independent encoder rerun or human verification.",
+  "view_counts": {
+    "full": 1500,
+    "instruction": 200,
+    "payload": 40
+  }
+}

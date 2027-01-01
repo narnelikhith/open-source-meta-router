@@ -104,3 +104,67 @@ Neither cosine similarity nor priority proves leakage, absence of leakage,
 linguistic correctness or equivalent task constraints. The historical
 control screen is not exhaustive variant-level adjudication. No independent
 human verification, final leakage verdict or dataset freeze is claimed.
+
+## Actual corrected run verification (1 January 2027 IST)
+
+The owner supplied all five JSON reports and all three corrected NPZ caches.
+The previous pending-inference note describes the development checkpoint,
+not the latest run. The read-only verifier recomputed the complete numerical
+report, queue and comparison from those supplied matrices and the verified
+parent matrices. No inference was repeated and no paid API was used.
+All 1,740 inputs match their snapshot IDs and cache digests; 1,730 rows'
+vector values and token lengths exactly match the parent, while precisely
+the ten INT142 rows differ. No input exceeded the configured length limit.
+All report comparisons reproduce within the existing 1e-9 tolerance.
+
+```cmd
+python -m src.verify_corrected_embedding_results
+```
+
+The command uses the existing parent and corrected run directories, or the
+explicit `--parent-dir` and `--corrected-dir` options. It checks the
+five original report byte hashes against
+`data/reviews/corrected_embedding_verification.json`. Keep the original
+files; regenerated or reformatted JSON must not replace this evidence.
+The NPZ matrices, raw run reports and private review history stay outside Git.
+The saved compact evidence includes control fingerprints, not human labels.
+
+| Result | Parent | Corrected |
+| --- | ---: | ---: |
+| Full-prompt candidate intent pairs | 3176 | 3173 |
+| Payload candidate intent pairs | 3 | 3 |
+| P1 | 189 | 189 |
+| P2 | 225 | 225 |
+| P3 | 2787 | 2784 |
+| P4 | 3207 | 3210 |
+
+All 414 priority IDs and their levels are unchanged. At the unchanged
+full-prompt threshold of approximately 0.881887, three pairs with INT142
+drop below cutoff (INT009, INT083, INT131); no new candidates appear.
+All 6,408 cross-split intent pairs and 640,800 full-prompt comparisons
+remain in scope. Payload screening covers 432 comparisons. No decrease
+in cosine is clearance.
+
+A targeted AI-assisted meaning comparison of the three flagged payload
+pairs found distinct requests: window closing versus parcel collection
+(INT030/INT102), lost ID versus delivery-address changes (INT035/INT107),
+and parcel collection versus a bus-stop meeting (INT102/INT105).
+The three comparisons use actual source/reference fields and shared
+payload consistency across the variants, not an independent translation
+review of all instructions. The 13 priority pairs touching revised
+INT142 were rechecked at English-control level: they share coding
+boilerplate but the required functions differ. All 16 targeted notes are
+bound to current controls, and the other 398 priority pairs have no new
+targeted note in this checkpoint. Historical control notes are retained,
+not automatically upgraded to final decisions. All 414 priority pairs
+still require disposition under the chosen leakage policy, including
+variant-level evidence where relevant.
+
+The original provisional calibration achieved 69.51% balanced accuracy
+(25 true positives of 42, 31 true negatives of 39). Romanized matches
+are particularly susceptible to high cross-intent scores; neither a
+single cutoff nor a high score proves duplicate intent. The cache
+verification confirms consistency with the reported owner execution,
+not independent proof of model inference or human linguistic quality.
+The corrected candidate remains unfrozen and no confirmed leakage count
+is asserted.

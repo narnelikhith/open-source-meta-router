@@ -1,6 +1,6 @@
 # Project status and next actions
 
-**As of 31 December 2026 (IST).** This ledger supplements
+**As of 1 January 2027 (IST).** This ledger supplements
 [project_roadmap.md](project_roadmap.md). Update it after each checkpoint,
 including the exact latest commit hash and supporting terminal results.
 Do not equate passing tests with completed research.
@@ -10,7 +10,7 @@ Do not equate passing tests with completed research.
 - Active milestone: DS06 — corrected dataset candidate, independent review
   and expansion.
 - Repository: `narnelikhith/open-source-meta-router`, main branch.
-- Latest owner-confirmed GitHub checkpoint: `ab373b7` (embedding audit and triage, 842/842 Windows tests); `1f1dc23` (quality audit, 818/818 Windows tests); `71713ba` (full consolidation,
+- Latest owner-confirmed GitHub checkpoint: `ddc445e` (Gnani pilot documentation, following 924 passing Windows tests at the integration checkpoint); `ab373b7` (embedding audit and triage, 842/842 Windows tests); `1f1dc23` (quality audit, 818/818 Windows tests); `71713ba` (full consolidation,
   797/797 Windows tests); `2a0f655` (coding expansion,
   770/770 Windows tests); `0b13d7d` (mathematics expansion,
   724/724 Windows tests); `00bfc42` (reasoning expansion,
@@ -201,19 +201,23 @@ smoke test does not replace the corrected candidate semantic screening.
 ## 4. Immediate next steps (PyCharm on Windows)
 
 The owner pushed `8206d5a` after 873 passing Windows tests, a clean lexical
-audit and the 414-pair control screen. The follow-on
-[corrected embedding audit](embedding_revision_audit.md) verifies the
-parent report/cache and reuses 1,730 exact encoder inputs, with ten text
-inputs requiring fresh inference. The real parent cache was checked in
-development; corrected model inference remains pending on the owner machine.
+audit and the 414-pair control screen. The owner subsequently supplied all
+five corrected embedding reports and three NPZ files. All 1,740 vectors
+were verified against report metadata and the parent cache: exactly 1,730
+reused and ten changed INT142 inputs. Complete numerical report, queue
+and comparison recomputation succeeded. All 414 priority pairs retain
+their prior priority; three payload candidate pairs remain. See
+[corrected embedding audit](embedding_revision_audit.md) and the compact
+`data/reviews/corrected_embedding_verification.json` evidence.
+No independent human verification, confirmed leakage count or freeze.
 
-1. The owner applied the version-specific embedding driver, verified the
-   parent cache and passed 884 tests; its corrected offline inference is
-   still pending. Run `python -m src.audit_corrected_embeddings --run`
-   against the original cache and environment (no API expenditure).
-2. Review the resulting comparison, continue variant-level review of
-   prioritized pairs, and resolve open linguistic and protocol limitations.
-   Preserve the parent and all historical evidence.
+1. Apply and verify the corrected result verification checkpoint using
+   `python -m src.verify_corrected_embedding_results` (no API expenditure).
+2. Continue the final leakage and linguistic review. Three payload pairs
+   and thirteen changed-context control pairs have scoped AI-assisted
+   notes; their final decisions remain open, as do all other priority
+   dispositions and the independent review limitation. Preserve all
+   historical evidence and do not transfer approval by similarity alone.
 3. Freeze only after the quality gate has been completed and documented.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
