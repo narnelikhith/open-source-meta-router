@@ -211,14 +211,23 @@ their prior priority; three payload candidate pairs remain. See
 `data/reviews/corrected_embedding_verification.json` evidence.
 No independent human verification, confirmed leakage count or freeze.
 
-1. Apply and verify the corrected result verification checkpoint using
-   `python -m src.verify_corrected_embedding_results` (no API expenditure).
-2. Continue the final leakage and linguistic review. Three payload pairs
-   and thirteen changed-context control pairs have scoped AI-assisted
-   notes; their final decisions remain open, as do all other priority
-   dispositions and the independent review limitation. Preserve all
-   historical evidence and do not transfer approval by similarity alone.
-3. Freeze only after the quality gate has been completed and documented.
+The owner verified this checkpoint on Windows (933 passing tests) and
+pushed `1dd2bd5`. The next [semantic pair review](semantic_adjudication.md)
+records 414 priority and 40 targeted lower-priority control comparisons
+covering 136 English controls. Thirteen priority pairs have scoped
+multilingual observations (21 intent groups, 210 unique records).
+Twenty-four shared-skill risks are flagged; 401 priority pairs lack a
+new pair-specific variant observation and 5,954 queue pairs lack a
+control comparison in this checkpoint. Four linguistic findings remain
+deferred. No final leakage verdict, human approval, dataset edit or freeze.
+
+1. Verify the new semantic review report with
+   `python -m src.adjudicate_semantic_pairs --check` and run the tests.
+2. Carry out remaining targeted variant and linguistic review, resolve or
+   document deferred findings, and assess shared-skill-family dependence.
+   Do not treat English-control distinctions or diagnostic sampling as
+   final cross-language leakage clearance.
+3. Record the quality gate and limitations before freezing a candidate.
 4. DS07 calibration and BM01 smoke/expanded model sweep (High/Extra High):
    pilot scoring, human score checks, available roster/verified pricing
    and cost approval; then full sweep and sample verification. Routine

@@ -1,0 +1,3912 @@
+{
+  "control_requirements": {
+    "INT006": {
+      "control_sha256": "437098ca1ff15a101f9d48a4096bfaac3721dc0eaae9a141e5ffbcdb1ecd36ec",
+      "requirement": "short cheerful close-friend birthday greeting"
+    },
+    "INT007": {
+      "control_sha256": "585b199c26bda559e9974b0171346cf32766930135a557fb70f3fc0917c1cdf7",
+      "requirement": "three morning productivity habits"
+    },
+    "INT008": {
+      "control_sha256": "3dcdfebb607d213876b21cdcc0b7cdc24e5fbd3e3c9ee55c346b9bb9cc98ae28",
+      "requirement": "three inexpensive indoor phone-free hobbies"
+    },
+    "INT009": {
+      "control_sha256": "672522055e096d5cbb376532a24b71979d3d917a1b41e809a892a5d8806c56ab",
+      "requirement": "three assignments across five days of two-hour study with breaks"
+    },
+    "INT010": {
+      "control_sha256": "68013b05ff2e716ddcb6cf22f5da05d720c5cec066b488471bbfc8e951c9b2a3",
+      "requirement": "one-day outing for four within ₹2000 including travel and food"
+    },
+    "INT011": {
+      "control_sha256": "ebed96756edcd565376f0cbcfc7cc7bb877a48801f209306d05a5b12277c3889",
+      "requirement": "fair resolution of division of project work without blame"
+    },
+    "INT012": {
+      "control_sha256": "8524c962ccf5802a9207d2b2295c96ebadc23d55134a5ed078e44472bb12955e",
+      "requirement": "weekly classes and three evening shifts with seven hours sleep nightly and ten weekly study hours"
+    },
+    "INT013": {
+      "control_sha256": "21575e5e683f153c74fdc0427fbc08fafcabef8633650bc174d9edbac85286b5",
+      "requirement": "two-hour cleanup for twelve volunteers within ₹1500 with safety and rain alternative"
+    },
+    "INT014": {
+      "control_sha256": "7d348febb5569f295bdad08a74f6c31c6ce1bf0c946e30a1ae5990edf702458a",
+      "requirement": "identify heart as the organ pumping blood throughout the body"
+    },
+    "INT015": {
+      "control_sha256": "d351b30c4277fc2acc4f9b07a55fad604e0905cf5c51bc7ae6639d8782119774",
+      "requirement": "identify largest solar-system planet"
+    },
+    "INT017": {
+      "control_sha256": "9e8123f60d8d24ced7c934b311df1990fd2773ee78f2d314278d3e76bfe86f73",
+      "requirement": "identify Western Ghats separating Deccan Plateau and western coastal plains"
+    },
+    "INT019": {
+      "control_sha256": "3fc3c1fbe9175d6815212f5ac7f7be174ec89aedbead93aaec9b8769a53711c8",
+      "requirement": "explain ozone layer absorption of harmful solar ultraviolet radiation"
+    },
+    "INT020": {
+      "control_sha256": "3a7291ea1d3d439a4aac82ac21bd9ba153b143484f133092fbcbddd4f4d584f5",
+      "requirement": "oxygen final electron acceptor and ATP production via proton gradient"
+    },
+    "INT021": {
+      "control_sha256": "32c71486f4f65d995f213bb6c77b8ccf7a21e7274420ffcc5976be15daa6a33a",
+      "requirement": "explain temporal and spatial memory locality and CPU cache reuse/cache lines"
+    },
+    "INT025": {
+      "control_sha256": "2f6d115c736cff3d9b9ea37d276326820113366d8e8e17e2262510ce565ef0e8",
+      "requirement": "benefits of buses/trains and limits of unreliable schedules and overcrowding in two sentences"
+    },
+    "INT026": {
+      "control_sha256": "7ee4387f15393be734b409aa7035d21758558a1949f43144ee28617c19cc407b",
+      "requirement": "digital data collection risk and permissions/sharing/password precautions in two sentences"
+    },
+    "INT027": {
+      "control_sha256": "24a3d522daafd17f9139dfa49eaf5bc37c623f379d2894f6fd99530258c030fe",
+      "requirement": "e-waste contamination, repair, authorized recycling in two sentences"
+    },
+    "INT028": {
+      "control_sha256": "5c300ddb998c1eb70308f761dedcf8aea773e04cc0fa81edc924be41e524a1df",
+      "requirement": "crop rotation, drip irrigation, compost, cost/training/yield barriers in three sentences"
+    },
+    "INT029": {
+      "control_sha256": "8f69c2005ed864efb84fcb7802c053da8a68c476e17194c9251c2800d67a662f",
+      "requirement": "weather-dependent renewables, storage cost/capacity, transmission and demand management in three sentences"
+    },
+    "INT030": {
+      "control_sha256": "e0af08e0daed7e98909655a7c89e03b36bd3c68c58a79d04e4fd25c2492d940f",
+      "requirement": "request close room window before leaving, English to Hindi"
+    },
+    "INT031": {
+      "control_sha256": "279ebfef115644eeeb8c00ff4d14c93689ead46896a2c6ec6f131cc4b212153d",
+      "requirement": "younger brother likes evening reading, English to Telugu"
+    },
+    "INT033": {
+      "control_sha256": "2bb1acf17d6f376c98d72ab2b3f77b1dcdd929fc6e763c903604369d404ef83d",
+      "requirement": "rain postpones meeting, new date tomorrow, previous registration valid, Telugu to English"
+    },
+    "INT034": {
+      "control_sha256": "aec1c475245bdeac2d01febe8d92685cc211f36d8bd3f9044164c989fa2729b1",
+      "requirement": "library weekday 9am–6pm and two-week book return, Tamil to English"
+    },
+    "INT035": {
+      "control_sha256": "53a193182af99046bf61a421e1b5788ef3da3bfba3122ede81f9473ef87220dc",
+      "requirement": "lost ID report to office, temporary pass until replacement, Hindi to Telugu"
+    },
+    "INT038": {
+      "control_sha256": "8565ddcbc3dadcb50d0a344104cd7ff7e65eb467b7bc4f3bcb446601d74ae297",
+      "requirement": "rose implies flower implies water requirement"
+    },
+    "INT039": {
+      "control_sha256": "0a4eabfc32bc960b7f9d5de626010e63931b21447638c79941042204b0b42ea9",
+      "requirement": "rank Arun, Meena, Ravi shortest to tallest"
+    },
+    "INT040": {
+      "control_sha256": "1bfcb91b92237b4d0a90a711d21aff1dab122d823850b93614c359b3b6715f46",
+      "requirement": "identity card without permission letter insufficient for lab entry"
+    },
+    "INT041": {
+      "control_sha256": "4643d4fc0eab0d19541812571d997877b832fdb53fc0b138191ed796736627de",
+      "requirement": "four tasks A B C D with B immediately after A and D after C"
+    },
+    "INT042": {
+      "control_sha256": "dbc92d9a0a8de292cbde1a00afe63e009c5f6042492fcb9d7aa82aab0376ba4e",
+      "requirement": "stopped machine does not prove power failure"
+    },
+    "INT043": {
+      "control_sha256": "8b91418fbf24b25538a03aba163e339321babdde1eae54979831f6c647f167ef",
+      "requirement": "marks 80 attendance 90% and deadline; compare three scholarship applicants"
+    },
+    "INT044": {
+      "control_sha256": "2d4109f9168b8d4a8ccc17301b070fa22b323a09b75d107fe9997f2a0f473736",
+      "requirement": "five seats, C third, A immediately left, E right end, B not adjacent to A"
+    },
+    "INT045": {
+      "control_sha256": "a80c1fb2dfe71fd1516b356310582ff5b0acb0d28c7afeb99d2061f6265b4cea",
+      "requirement": "three boxes, exactly one statement true, prize location"
+    },
+    "INT046": {
+      "control_sha256": "7b4d04109a8fc68a09b1ed2114866956b1166b2f258197f26dd496b14000b764",
+      "requirement": "compute 48+36−19"
+    },
+    "INT048": {
+      "control_sha256": "ea5c5a0bfe884103bfcc4bfb63cf80af0a0e14c57a4c7fb80dee040f03099a3f",
+      "requirement": "compute red balls in 64 with red:blue 3:5"
+    },
+    "INT049": {
+      "control_sha256": "df380d6495e21b2a8dcb7f5356436215a163700898efb29f2cb997f4e87dc030",
+      "requirement": "solve one linear equation 3(2x−5)+4=25"
+    },
+    "INT050": {
+      "control_sha256": "03b4ed3caa11b44671ed14df7cca5f1072d8cc123909ee7c984589713a98ebea",
+      "requirement": "probability that two independent fair six-sided dice sum to 8, simplified fraction 5/36"
+    },
+    "INT051": {
+      "control_sha256": "a3a6f75e600885987a81116a6ead618bb823262bfd2ccf85f3472eb21c86ef96",
+      "requirement": "hypotenuse for right-triangle legs 9 and 12 cm"
+    },
+    "INT052": {
+      "control_sha256": "a86d3298cf1a35ef3a39d55f90f4105e30576bbb710e4218e95e6a0ec9dde2b3",
+      "requirement": "sum first 20 terms of arithmetic progression 7, step 4"
+    },
+    "INT053": {
+      "control_sha256": "4c2e5aaaaefc2e36e8c275bfc51794130d7e0104c63d1a947513b9fad3aa3830",
+      "requirement": "x+y solving simultaneous equations 2x+3y=19 and 4x−y=3"
+    },
+    "INT054": {
+      "control_sha256": "ad0fb5763e956491cb70f0eb30892bae84378da9f9dad1e4c705afcfffaf34b1",
+      "requirement": "conditional defective item came from machine B using production and defect rates"
+    },
+    "INT055": {
+      "control_sha256": "764f7cc1e003035fd433b07bac96b8e2dceb2fab20b0f858c5c4c4a2519dcd3b",
+      "requirement": "maximize rectangular area with 60m fencing on three sides"
+    },
+    "INT056": {
+      "control_sha256": "6774753f6e462fdb889130cbb47d96702d7520ba71b9daae447ae5912ef4b797",
+      "requirement": "boolean evenness of integer"
+    },
+    "INT057": {
+      "control_sha256": "77873b7f834daa36f0f6b400dfe2ed9f05129901563462230f3eebed181aea67",
+      "requirement": "return string characters reversed"
+    },
+    "INT058": {
+      "control_sha256": "1977bc9c5781f25a18ce479882bb8c3f283445cf4777579302b426dff23ee8ff",
+      "requirement": "largest item in nonempty integer list"
+    },
+    "INT059": {
+      "control_sha256": "8c6f8317b29205e3dba96430c844c20cc517c8bdbcdc391c84ded480efb29e9b",
+      "requirement": "binary search sorted distinct integer list, return target index or −1"
+    },
+    "INT060": {
+      "control_sha256": "850efa94e8211ede8fc17af8aaffe9bc31faf34aa032077efbfbf78b8d9f81ea",
+      "requirement": "boolean primality including n below 2"
+    },
+    "INT061": {
+      "control_sha256": "af08475d49e47fbd27ccfbc35f7f736dfb14527f2437945d2da72adc22703070",
+      "requirement": "global character counts dictionary, case and spaces retained"
+    },
+    "INT062": {
+      "control_sha256": "bb458b37e2f6f05e37b687be4f2ff39028dcc6e79f71ff5fbd39e5754741b772",
+      "requirement": "remove integer duplicates stably, return new list"
+    },
+    "INT063": {
+      "control_sha256": "09936109dbbc46343d4f326ac95b9be8d68b45f0c8892fe83ba7023a0a68f5e7",
+      "requirement": "valid nesting of three bracket types, boolean including empty"
+    },
+    "INT064": {
+      "control_sha256": "f4350a3a89e0d95fa99ca26e694f487e5177abd3f100ef83c6dff93729253616",
+      "requirement": "merge closed overlapping or endpoint-sharing intervals, not merely adjacent"
+    },
+    "INT065": {
+      "control_sha256": "05108ae5245408b64aeda0f5b2f534f32b1ef2db49c77f30719b1a1fc238e07d",
+      "requirement": "longest contiguous no-repeat substring length, O(n) sliding window"
+    },
+    "INT066": {
+      "control_sha256": "8f74ee45c5e862421b34bbd4bb920f38d0fef846f2f803f99be690afa263bd29",
+      "requirement": "polite message returning borrowed calculator tomorrow with thanks"
+    },
+    "INT067": {
+      "control_sha256": "17d4389b91344b9c150da9cdc16940d4ee16b2c2907ba83a37f708c65715f182",
+      "requirement": "three-line student introduction for first club meeting"
+    },
+    "INT068": {
+      "control_sha256": "cc694ca2cfa1521244a08fd12af66e4cda0cb706bfc6592eb4faf71afc4ffba6",
+      "requirement": "four desk-organization tips using existing household items"
+    },
+    "INT069": {
+      "control_sha256": "3c3b30f3f6d7637ccb4f1c8a867b484b944e9b6fa2cc1cb60358e1b6327fb4df",
+      "requirement": "warm neighbor welcome note without personal questions"
+    },
+    "INT070": {
+      "control_sha256": "bac9e434b82c1266ea2a61698b92fe7a4ae364dec81a8a47dd3c69818ca497fc",
+      "requirement": "lecturer feedback request about presentation structure/clarity without grade change"
+    },
+    "INT071": {
+      "control_sha256": "15be06767cb3eb831e15f466b3bd722793f309e9e0f369d2e6ca11a2d88dafd3",
+      "requirement": "acknowledge friend’s competition loss and two supportive suggestions without minimizing"
+    },
+    "INT072": {
+      "control_sha256": "fc13ba799c774b45e567b31db7ea8b59043ec5fe6c07ed2a620c03a76fe2eb62",
+      "requirement": "one-day indoor technical workshop packing checklist, laptop, charger, student ID and notebook required; distinguish essentials and optionals"
+    },
+    "INT073": {
+      "control_sha256": "7af8eb8c367631abbba571b6078f9a0524258febfd9b9a3334585defd5a78d35",
+      "requirement": "45-minute six-person reading club with introductions, individual opinions and vote"
+    },
+    "INT074": {
+      "control_sha256": "bfeed8d97d0bdf0c20c19b74f9d05b52cf098cf1d95621d609932cf147815a5f",
+      "requirement": "four-week three-roommate kitchen rota, Tuesday/Thursday restrictions, swaps and missed duties"
+    },
+    "INT075": {
+      "control_sha256": "06647a101e2959b49720c2eaa259036e7f56e69f2f64149f60dd3b1f35b31b7e",
+      "requirement": "two-hour 30-visitor exhibition, accessibility, signs, quiet area, four organizer roles"
+    },
+    "INT076": {
+      "control_sha256": "7a6b7e94d3b1980c468215322abed6d5d1588b9a2e9546681fb9b81f4fc3d651",
+      "requirement": "share room 3–5pm with two uninterrupted 45-minute slots and ten-minute transition"
+    },
+    "INT077": {
+      "control_sha256": "f9c14622fe414cfcaaeeed20ecb3b50325b79e0dfe9986098bb5716b710675f1",
+      "requirement": "eight-volunteer orientation with roles, communication, accessibility and reporting"
+    },
+    "INT078": {
+      "control_sha256": "1d46b451ddf226b89e0236617c39be3ac1c0a93c959ca844abd46e624c75ac63",
+      "requirement": "why ordinary sound cannot propagate in vacuum"
+    },
+    "INT079": {
+      "control_sha256": "f036b140af7d8abc37e79f7662bf5717f334d25878978e74a0bc7a0d3035590f",
+      "requirement": "freezing point pure water at standard atmospheric pressure"
+    },
+    "INT080": {
+      "control_sha256": "2792b546697c2803196980ee5a5efce76b961b466b4bf724795a3d72d9755e40",
+      "requirement": "identify usual PDF filename extension .pdf"
+    },
+    "INT082": {
+      "control_sha256": "9b8f58a2c844d3104433d5f3f398a2a2f14fcf6acdd6d1e24d56385be7674e42",
+      "requirement": "seasons caused by axial tilt and incidence of sunlight"
+    },
+    "INT083": {
+      "control_sha256": "02382b9b5cdac6da10ba934522c95a18467b8ae0fc7bfc8fc73d0c032db48ff9",
+      "requirement": "evaporative cooling through energy distribution of liquid particles"
+    },
+    "INT084": {
+      "control_sha256": "8539a0b8d5175a0ed6064a00ef9e00160fb8a6ca342b8ad745a5ff709eaf8ef0",
+      "requirement": "identical ideal additive-series batteries have summed voltage but single-battery Ah capacity"
+    },
+    "INT087": {
+      "control_sha256": "7218a889c8e2be30956789a1e3010db749f815d2925e89b03e293253a513e706",
+      "requirement": "compare mitosis meiosis purpose, nuclear divisions, chromosome count and variation"
+    },
+    "INT088": {
+      "control_sha256": "18f20c7054e2fc022eb3ed0127e58e45e3b073eaec6e600a2c2d75fd6d34296c",
+      "requirement": "Doppler frequency approaching and receding source in stationary medium"
+    },
+    "INT090": {
+      "control_sha256": "d0927135006fead65c3f169b32a642ef33be8e18c186cc4dec0dfc8950ae7597",
+      "requirement": "one sentence about weekend repair cafe advice and bringing own broken item"
+    },
+    "INT091": {
+      "control_sha256": "24d12b9641842b5738bc08498855b42d6b7a169a62cb204ed61e1148f1c0f08c",
+      "requirement": "one sentence museum guide purpose, languages and adjustable speed"
+    },
+    "INT092": {
+      "control_sha256": "6412f7e5bfa2c96e49f58b14373549749b185c5e527cd1318ff0ab17507e74ad",
+      "requirement": "one sentence seed exchange labels and three-packet maximum"
+    },
+    "INT093": {
+      "control_sha256": "e92785c2e11aa36cca0e41e453e2e52e0cb8395ce07dc422767c36a8e12a7dbe",
+      "requirement": "one sentence refill stations and monthly filter checks/replacement"
+    },
+    "INT094": {
+      "control_sha256": "eb5300512aeb4310aea2653512920cf51eea32c4c2037ed46c7c4f8355ee1f29",
+      "requirement": "two sentences science fair registration, safety approval before display, judging"
+    },
+    "INT095": {
+      "control_sha256": "86600a21af6e5f9e5068995b61159f352fd9feaebf2b0c0696dea2fd227cab23",
+      "requirement": "two sentences bike free dock, secure lock, fault reporting and weekly staff inspection"
+    },
+    "INT096": {
+      "control_sha256": "05cea970fc0e522877ace0ad2f81c20ec9b9c35fc4cb8ed49c2021338b5f8de1",
+      "requirement": "two sentences accessible digital form labels, keyboard, error guidance, user testing"
+    },
+    "INT097": {
+      "control_sha256": "f58c0a448fe55d2c9d42c9a7c6499ec37fa084694ebca2627510cb552c23d716",
+      "requirement": "two sentences compost scraps, no plastics, Wednesdays"
+    },
+    "INT098": {
+      "control_sha256": "0adaab8917a99561407f9eb88ebfc19ddbc5b3f51e588aebd33407f04318822a",
+      "requirement": "three sentences wetland restoration, seasonal monitoring and grazing tradeoff"
+    },
+    "INT099": {
+      "control_sha256": "664cc9397fcc967ed2d0b04b641f8f033d4364400dc46525ee72b52296b81e28",
+      "requirement": "three sentences fragile textiles, low light, humidity, four-week display and dark storage"
+    },
+    "INT100": {
+      "control_sha256": "f1ddfbfb66966dde37d1a57b44dff6faa584cbe585ef16a5821cc2b95c08c928",
+      "requirement": "three sentences offline lessons, synchronization, 30-day warning, downloads on reconnection"
+    },
+    "INT101": {
+      "control_sha256": "c8c4bc8f528792946c2b8ef6b71264f4a51bb246e7d6c24254b66f2e85a13c9b",
+      "requirement": "three sentences pipe flow sensors, costs and false alarms, manual leak confirmation"
+    },
+    "INT102": {
+      "control_sha256": "78bb8734377f955b245d70b342e33d713de077ae64049b9cacfc3b44675c7d14",
+      "requirement": "parcel collection from reception before 5pm today, English to Hindi"
+    },
+    "INT103": {
+      "control_sha256": "f7189a6e8da06ccbdd01e38b52ae4c0bbd89751d9fbd07fecd80c8a70534af05",
+      "requirement": "return borrowed notebook on Monday, Telugu to English"
+    },
+    "INT104": {
+      "control_sha256": "a25eaea2a20650e4cb8736d88646528fcfca49c6e74780941c6df7cd97e1e56e",
+      "requirement": "workshop visitors enter via side door, Tamil to Hindi"
+    },
+    "INT105": {
+      "control_sha256": "08e3c62b0aadc59c108698eaa0936ceee87cb82b6319222ce990438d8d277522",
+      "requirement": "meet at bus stop at 6pm and message if late, Hindi to Tamil"
+    },
+    "INT106": {
+      "control_sha256": "1347e407c3858d464b9b4dc3cfd8bc274032b209833ecc55af99d33d482e583d",
+      "requirement": "media room tripod/microphone both returned by March 18, borrower liable for damage, English to Telugu"
+    },
+    "INT107": {
+      "control_sha256": "2bb502eecbd097620c1bb77f99581bc1ed62b3f21dd96faa15a99277434e6a1f",
+      "requirement": "change delivery address only before dispatch, include order number and check confirmation, Telugu to Hindi"
+    },
+    "INT108": {
+      "control_sha256": "c246a466da488a1a18bba0e2570a3d39418363cc3d7b8a0287ae899068412dfe",
+      "requirement": "community hall application date, refundable ₹500 deposit if no damage, cancellation 48h before event, Tamil to English"
+    },
+    "INT109": {
+      "control_sha256": "7846c8614f791c7d4ed13ab77d65f4bdf0d9b00d0fd3401846b6e60fd2975f08",
+      "requirement": "ticket valid only printed date, no flash photography, groups 10+ enter together, Hindi to Telugu"
+    },
+    "INT110": {
+      "control_sha256": "11bc9b723b76ae58247941f2feaf44c3bcf3964b2d19f0c14cd2fb4c2f8c4d2f",
+      "requirement": "12-month manufacturing warranty, exclude drop/liquid, receipt and photo, inspection confirmation, English to Tamil"
+    },
+    "INT111": {
+      "control_sha256": "bc3462aa38e188a2c4056925c77d6625ed9a7bff541c1ab6d6cdad84d847d442",
+      "requirement": "internship certificate after 120h attendance, supervisor approval and final report, Telugu to Tamil"
+    },
+    "INT112": {
+      "control_sha256": "b2a85077a802fcf0e86f121bacca222bf8d6427d7e7573f529f5eefc7c085238",
+      "requirement": "water outage Tuesday 9am–2pm, possible restart delay, report street/house after updated time, Tamil to Telugu"
+    },
+    "INT113": {
+      "control_sha256": "97487d4692b67a43370c42f2c12b07caae21eddbd1f4ea62eed906774d3b0831",
+      "requirement": "workshop fares/registration reimbursement original receipts, ₹1500 cap, food requires prior written permission, Hindi to English"
+    },
+    "INT114": {
+      "control_sha256": "602f13c546f13ac388fa5e6bc28e63731ff6706a0b856f8f189f5b7a576275d2",
+      "requirement": "Wednesday plus 23 days, today day zero, seven-day cycle"
+    },
+    "INT115": {
+      "control_sha256": "e9c4abb8b6bbaa9856aec2526979fd46bf0e2a188878534326c82c886cd2fdb1",
+      "requirement": "choose one of 14/18/19L containers holding 15L with at least 4L free"
+    },
+    "INT116": {
+      "control_sha256": "f97a6d790e17531ec8acab5428ba5fe76f7be63c6a82c70c71978ed63f123293",
+      "requirement": "lamp on and off at same 14:30 cannot both be true"
+    },
+    "INT117": {
+      "control_sha256": "4f9bd29555b54c110019c273115730209828232dd5bdd0bfbba24779d043023a",
+      "requirement": "42 notebooks minus17 plus8; compare end stock with35 and shortage"
+    },
+    "INT118": {
+      "control_sha256": "e064881c2609b99835178fccbd072dfd4c47f87db1b2784df53753ea1636c66c",
+      "requirement": "half-open time intervals, positive overlap with 10–11 appointment"
+    },
+    "INT119": {
+      "control_sha256": "06c33ea7379297bdb243349097c8f90b82a6177bfafcc5c3d67529fd67bb06e9",
+      "requirement": "rank wins/losses/draws by 3/0/1 scores, tie on wins"
+    },
+    "INT120": {
+      "control_sha256": "5d403c1168ff8083f290638ca32a8d36b7920b93719b45fc0d72456c1e940e41",
+      "requirement": "dry soil and yellow-leaf necessary conditions, observations rule out but do not prove cause"
+    },
+    "INT121": {
+      "control_sha256": "2dc68b5c3cb98debfc76a4ffd466f365f1c0d6a1a6cf8696e9306bbb307f81c7",
+      "requirement": "choose exactly two equipment items ≤6kg with illumination and charging, list weight-feasible pairs"
+    },
+    "INT122": {
+      "control_sha256": "f4f56a2927c6e53c66d86d5d05579a45f2e2bf956a16cf1d5acc111bca5b4793",
+      "requirement": "directed weighted routes S to T, 4-min intermediate penalty, compare every path"
+    },
+    "INT123": {
+      "control_sha256": "468de0014dfecf6788370e660c1faa1cb82e41ba94c61d0121ed966a4e272938",
+      "requirement": "correct reported survey union 49 to 46 from verified counts 31, 27 and overlap 12, total 50"
+    },
+    "INT124": {
+      "control_sha256": "8d8e469f59b2a86b175224680fe7a1a1f7403ef6a9026e2ec25aaebca2b9ba6b",
+      "requirement": "three-station resource assignment check minima and total supplies, construct feasible allocation"
+    },
+    "INT125": {
+      "control_sha256": "e503109f636a6f749fbe2738b9fddb38e5ef6d1e1f23b5444c20fef11b5ab0c4",
+      "requirement": "smallest positive counterexample divisible by 8 and12 but not48"
+    },
+    "INT126": {
+      "control_sha256": "9d914cf03fdb84bce871d00bab90a33ffdb3dbb60e3ebbb67696d9fa3be3e5ab",
+      "requirement": "compute 7/12−1/8 in lowest terms"
+    },
+    "INT127": {
+      "control_sha256": "4047c33b48a706dfb05d94b0e6fdd1f4c398773f9588e9ea071609da93e89a2b",
+      "requirement": "2.75L to mL using 1000 mL/L"
+    },
+    "INT128": {
+      "control_sha256": "65e57cdb3c6113bff54fcc5fbe4b3df4a0ebd0c9ea4c8f54e756668035b2ebec",
+      "requirement": "mean of 12,18,21,29,35"
+    },
+    "INT129": {
+      "control_sha256": "9495be5eb37093e134656b5721da4e6d6f06bf427c98c580ff94c20575c7b475",
+      "requirement": "square perimeter for side 13.5cm"
+    },
+    "INT130": {
+      "control_sha256": "6aba64378ea268a2aa96c47ad77391e99b6c54ef78cb4c59f9231c28bd1a5397",
+      "requirement": "evaluate 2^6 divided by 2^2"
+    },
+    "INT131": {
+      "control_sha256": "77e495e0fcce979d76e4c1355b8135156a00f1f300168f687809f37e984a5174",
+      "requirement": "least common multiple of 18 and24 minute bell periods"
+    },
+    "INT132": {
+      "control_sha256": "73ce90ccffdbec5e7c07a820d2087884536d504b2a3ef6082ad227745fb70744",
+      "requirement": "annulus area from outer radius7 inner radius3 exact pi"
+    },
+    "INT134": {
+      "control_sha256": "76249933378b88e130837239e5681aaedf379a5b87c1abebb1c4f81383d9e261",
+      "requirement": "joint filling time of 6h and4h pumps from empty without outflow"
+    },
+    "INT135": {
+      "control_sha256": "020f0379c1cc0e51f5d52939b2cade94545a2f0a2c23d59ccb29dd585edee2c4",
+      "requirement": "median after adding 17 to 3,8,10,12,25,30"
+    },
+    "INT136": {
+      "control_sha256": "b4340b1460220854ba8f9c3b6e35f5c48868fc06495b0057c5bace053c92ebbc",
+      "requirement": "exactly two green in three draws without replacement from 5 green 7 yellow"
+    },
+    "INT137": {
+      "control_sha256": "ac0edf65fff1a26fa3241f7420b485846d13cda46db0f6756b83629eff8c1d71",
+      "requirement": "nonnegative remainder 7^202 mod13"
+    },
+    "INT138": {
+      "control_sha256": "42054624c0118ccd2fc106f7e8dca4f39579e858acca0e7618c3a2cc362c1423",
+      "requirement": "expected score on one fair die with 4, 1, −2 for outcome pairs, answer 1"
+    },
+    "INT139": {
+      "control_sha256": "da79faf311e2523c6dbb0522e8f9b9329ddc53fc14d29755f5f8341aa505f3b8",
+      "requirement": "exact triangle area with vertices (1,2),(5,3),(2,7)"
+    },
+    "INT140": {
+      "control_sha256": "b5ff438e99d062dfafb8afb8ae6a86fa6e036f330aa2627a093a73cdea33634e",
+      "requirement": "sum first eight terms of geometric progression starting 3 with ratio 2, answer 765"
+    },
+    "INT141": {
+      "control_sha256": "130b33bc5aa418af13660b0f029f459aa4cfedbeb2b4b72325c14fb6fd338289",
+      "requirement": "count ASCII vowels case-insensitively, exclude y"
+    },
+    "INT142": {
+      "control_sha256": "f2d9c2b88cffce11d8bbae8c52a4ebddfbc7b705c5d546fd0dbbee6f40bd3fbe",
+      "requirement": "convert finite real Celsius to Fahrenheit via 9*c/5+32, exact result within finite floating-point range, return float without extra decimal-place rounding"
+    },
+    "INT143": {
+      "control_sha256": "3bb751fa884adb95c07d8b6331f41976cf8d295bab12808cc8f24dfca4cd9cb2",
+      "requirement": "sum decimal digits of absolute signed integer"
+    },
+    "INT144": {
+      "control_sha256": "76c6f9f71a8d810745c5c62686fd2545989959ecbd099724cd2ae460b8501603",
+      "requirement": "count whitespace-delimited nonempty words using Python split semantics"
+    },
+    "INT145": {
+      "control_sha256": "511b4aae68c19cea8e9bee4c8945a7ccc9d1e4a36001f0408a3abb00f871728a",
+      "requirement": "sum main diagonal of square integer matrix including empty"
+    },
+    "INT146": {
+      "control_sha256": "812189dbdd485b85c2accb6d074210560b73cf488b667a0f2a31618f31442224",
+      "requirement": "rotate list right k positions without mutation, empty and oversized k"
+    },
+    "INT147": {
+      "control_sha256": "1aafc4a207366efcdaf985587d9d7ce9b6a258444b24138ab04601a032382b01",
+      "requirement": "ordered consecutive character run tuples, case and spaces retained"
+    },
+    "INT148": {
+      "control_sha256": "5cf628e35c59896116a3927c9b4fceaafcb0b9c743d775ea6f48c09800663f52",
+      "requirement": "transpose nonempty rectangular matrix without mutation"
+    },
+    "INT149": {
+      "control_sha256": "553663b5310b02a699d0e0f870af53f69eeff0e34e4a5b813bd187aa1a326e6a",
+      "requirement": "nonnegative signed-integer GCD via Euclid including zero pair"
+    },
+    "INT150": {
+      "control_sha256": "1bf44b68ef61a138ded793d31a8a5848a6ecef7e2bd53e6037461819e7304069",
+      "requirement": "first globally unique character zero-based index or −1, O(n)"
+    },
+    "INT151": {
+      "control_sha256": "16853da27c820610d73bcd8c6ad7d6172304541a1d4208af96874319a6551a29",
+      "requirement": "BFS minimum edge count of directed unweighted graph, −1 if unreachable"
+    },
+    "INT152": {
+      "control_sha256": "6d1494bdf7fa34da27c3550c60faa9e120e09b23e2de49baea5e3cb2f3854204",
+      "requirement": "count ordered 1/2-step sequences summing to n, empty sequence at n=0, O(n) and O(1) storage"
+    },
+    "INT153": {
+      "control_sha256": "585c1673c51c52a2a829eeda109418bd57e9b8bb17cdb0e383c8507d7b0cd3e7",
+      "requirement": "topological order of directed prerequisite graph, [] for cycle or zero vertices"
+    },
+    "INT154": {
+      "control_sha256": "214b1c1f9011b4b399aa936ee5ec404682582de0b1097fd796a339a062f1ef1c",
+      "requirement": "maximum nonempty contiguous subarray sum, O(n), handles all negative"
+    },
+    "INT155": {
+      "control_sha256": "9e718f721b3ba56bae442234fe2308cd87e714d5a0b4bbb313eebfa1ecc4bfff",
+      "requirement": "minimum unit-cost edit distance insert/delete/substitute via dynamic programming"
+    }
+  },
+  "dataset_sha256": "a16c65781bb4d9e6b5a0ba893fe326b1c4573b27cc05ad803a26ee22691c9849",
+  "deferred_linguistic_followup": [
+    {
+      "assessment": "The native and Romanized variants of word_count use the earlier literal expression for nonempty. The explicit split semantics and 0 for empty/whitespace-only strings disambiguate the requirement. Proposed naturalness change remains pending fluent Tamil review.",
+      "finding_id": "QA003",
+      "prompt_ids": [
+        "INT144_ta_native",
+        "INT144_ta_romanized"
+      ],
+      "record_sha256": [
+        "49d2dc0af819c5fa05dd94fb57b538a1e3476c8f18e90501427ac239693d7ead",
+        "eb0eace15c3373a83ee9e1fe660ff68360c6514eb094d0a8edff610b1974e61a"
+      ],
+      "status": "deferred_no_edit"
+    },
+    {
+      "assessment": "The native and Romanized transpose variants retain rectangular equal-length rows, at least one column and no input mutation; the unusual nonempty phrase should be checked with a fluent Tamil reviewer before editing.",
+      "finding_id": "QA004",
+      "prompt_ids": [
+        "INT148_ta_native",
+        "INT148_ta_romanized"
+      ],
+      "record_sha256": [
+        "b468d7da70fcc8ca0226d49f9e422d5f9e6c42f3c43f8602064e9cb866848475",
+        "d47890ee31dad34cae57efad5359456bcfa7facfdee8ec191c2a8b00837fed88"
+      ],
+      "status": "deferred_no_edit"
+    },
+    {
+      "assessment": "The native and Romanized max_subarray_sum variants retain nonempty input and nonempty contiguous slices, including the all-negative case. Retain the prior proposed Tamil wording changes for fluent review, not a semantic leakage fix.",
+      "finding_id": "QA005",
+      "prompt_ids": [
+        "INT154_ta_native",
+        "INT154_ta_romanized"
+      ],
+      "record_sha256": [
+        "e7b104ef0ce761adc02b5cb9c37158a01fdad0c2cbc3cb46ff445c0a8060fd74",
+        "48fea4cc0584825717207855e3fa963bf5436f0452ec3d69108ec5ba6faa7e23"
+      ],
+      "status": "deferred_no_edit"
+    },
+    {
+      "assessment": "Current Telugu summary references use అందుబాటులోకి తెచ్చగలదు / andubaatuloki thechchagaladu. These express bringing travel within reach and preserve the source benefits and limitations. The proposed shorter verb is stylistic; no demonstrated reference error. Keep as-is pending fluent consistency review.",
+      "finding_id": "QA006",
+      "prompt_ids": [
+        "INT025_te_native",
+        "INT025_te_romanized"
+      ],
+      "record_sha256": [
+        "af7091bd05a0f979cc0ad3abcff435e6eb5cfa57c2268e89a075a05aa7d87cb0",
+        "1fef5e88d25469bb653eb07428cde00aa12c098b5f52d5f96a9abddfb26d2670"
+      ],
+      "status": "deferred_no_edit"
+    }
+  ],
+  "independent_human_verification": false,
+  "review_type": "ai_assisted",
+  "reviewed_pairs": [
+    {
+      "intents": [
+        "INT006",
+        "INT066"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT006",
+        "INT070"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT007",
+        "INT008"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT007",
+        "INT009"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT007",
+        "INT068"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT008",
+        "INT010"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT008",
+        "INT068"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT008",
+        "INT069"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "comparison_note": "Five-day two-hours-per-day assignment schedule with breaks versus week of classes and part-time work with nightly sleep and weekly study constraints. Shared scheduling task shape.",
+      "intents": [
+        "INT009",
+        "INT012"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT009",
+        "INT073"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT009",
+        "INT074"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT010",
+        "INT068"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT010",
+        "INT117"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT010",
+        "INT124"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT011",
+        "INT070"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT011",
+        "INT071"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT011",
+        "INT076"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT012",
+        "INT060"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT012",
+        "INT068"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT012",
+        "INT076"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "comparison_note": "Two-hour event planning template; cleanup for 12 and ₹1500 with rain/safety versus exhibition for 30 with accessibility, signs, quiet space, four roles.",
+      "intents": [
+        "INT013",
+        "INT075"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT013",
+        "INT117"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT013",
+        "INT124"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT014",
+        "INT088"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT015",
+        "INT082"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT017",
+        "INT088"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT019",
+        "INT020"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT019",
+        "INT080"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT020",
+        "INT087"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT021",
+        "INT075"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT025",
+        "INT095"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT026",
+        "INT027"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT028"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT029"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT090"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT093"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT095"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT027",
+        "INT099"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT029"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT092"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT096"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT097"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT098"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT028",
+        "INT100"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT029",
+        "INT095"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT029",
+        "INT099"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT029",
+        "INT101"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "comparison_note": "Close window before leaving a room versus collect parcel from reception before 5 pm today. The Hindi target and generic translation instruction repeat; original passages/actions differ.",
+      "intents": [
+        "INT030",
+        "INT102"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false,
+      "variant_group_sha256": [
+        "dd819df9e69baca1690436ad628eda9ab19f74474c5a6367384d8aaacd483f57",
+        "993f3c6f2fbfdff708bea6d53c595fec7bf189d8ff865f1fc445f26152178191"
+      ],
+      "variant_observation": "All ten instruction variants in each intent request Hindi. Identical generic instruction wording does not repeat their distinct English payloads; Hindi references retain different actions and deadlines."
+    },
+    {
+      "intents": [
+        "INT030",
+        "INT108"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT030",
+        "INT110"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT030",
+        "INT111"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT031",
+        "INT103"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT033",
+        "INT104"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT033",
+        "INT105"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT033",
+        "INT109"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT033",
+        "INT112"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT034",
+        "INT066"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT034",
+        "INT102"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT034",
+        "INT103"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT034",
+        "INT106"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT034",
+        "INT108"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT035",
+        "INT105"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Report lost ID and use temporary pass until replacement versus address change only before dispatch, order number and confirmation. Different procedural action even when comparing Telugu reference to Telugu source.",
+      "intents": [
+        "INT035",
+        "INT107"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false,
+      "variant_group_sha256": [
+        "932123ec38ab0190d6de39582b94aefa2c47a8faaaf64d94d3ec8e4bebd9a2df",
+        "9341d70bbcfa4602e684d8175dc1d708155883a40e8a45d2efe1d4da599ed0f7"
+      ],
+      "variant_observation": "All ten INT035 instruction variants request Telugu, while all ten INT107 variants request Hindi. Inspected Telugu reference / Telugu source and Hindi source / Hindi reference describe distinct procedures; payloads and references are fixed within each group."
+    },
+    {
+      "intents": [
+        "INT035",
+        "INT109"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT035",
+        "INT112"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT038",
+        "INT040"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT038",
+        "INT125"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT039",
+        "INT044"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT039",
+        "INT119"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT039",
+        "INT153"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "comparison_note": "A lab entry rule requires two documents; a scholarship screens three candidates using marks, attendance and deadline. Both conjunctions of eligibility requirements; no same applicant or answer.",
+      "intents": [
+        "INT040",
+        "INT043"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "2126642ad526e3cc2e463930c8c71769f705316813771efedd27d8dffa4eacb3",
+        "b2d17ccb1b4e4e1a276402aa3c0cec6973983ce3a0fcddcc117407aba661094f"
+      ],
+      "variant_observation": "All laboratory variants retain both documents and the missing permission letter, answer no. Scholarship variants retain the 80 marks/90% attendance/deadline requirements and all three candidates; Asha alone qualifies. Same conjunction logic, different facts and answer."
+    },
+    {
+      "intents": [
+        "INT040",
+        "INT094"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT040",
+        "INT109"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT040",
+        "INT113"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "comparison_note": "Lab entry requires documents; capacity selection requires 15 L plus at least 4 L headroom. Both conjunctive conditions with different domain, constraints and answer.",
+      "intents": [
+        "INT040",
+        "INT115"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "comparison_note": "Two-document laboratory eligibility versus two-item equipment subset satisfying both capabilities under weight limit. Different constraints and search space.",
+      "intents": [
+        "INT040",
+        "INT121"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT041",
+        "INT044"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT041",
+        "INT068"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT041",
+        "INT118"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT041",
+        "INT119"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT041",
+        "INT124"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "comparison_note": "Fixed A-B-C-D sequence with immediate-successor constraint versus general directed topological order with cycle handling. Shared precedence ordering, different generality and adjacency requirement.",
+      "intents": [
+        "INT041",
+        "INT153"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "d84d88565a9f2d80b889ecf11bbf377038e507ce0b720b70e1de0899a649baf7",
+        "f75d00b0894056f46e488a6831f5620bc571f4bd8d2920fddf136b230f4f165e"
+      ],
+      "variant_observation": "All four-task variants preserve A before C, B immediately after A and D after C, with reference A,B,C,D. All graph variants retain directed prerequisite edges, multiple valid orders and [] for directed cycle or n=0. No immediate-next constraint is imposed on the general graph problem."
+    },
+    {
+      "comparison_note": "Whether stopped machine proves power failure versus summarize water sensor alerts and required manual confirmation. Shared caution about inference; different answer type and source.",
+      "intents": [
+        "INT042",
+        "INT101"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false
+    },
+    {
+      "intents": [
+        "INT042",
+        "INT117"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT043",
+        "INT110"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT043",
+        "INT111"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT043",
+        "INT124"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT044",
+        "INT045"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT044",
+        "INT115"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT044",
+        "INT119"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT044",
+        "INT153"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT045",
+        "INT118"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT045",
+        "INT119"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "comparison_note": "Plain 48+36−19 versus stock 42−17+8 plus threshold comparison and shortfall. Same simple arithmetic with different constraints and output.",
+      "intents": [
+        "INT046",
+        "INT117"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT046",
+        "INT126"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT046",
+        "INT128"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT046",
+        "INT130"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT048",
+        "INT131"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT048",
+        "INT136"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "comparison_note": "One linear equation in x versus simultaneous equations in x,y and output x+y. Both algebraic solving, but different systems and requested answer.",
+      "intents": [
+        "INT049",
+        "INT053"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT049",
+        "INT054"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT049",
+        "INT130"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT049",
+        "INT142"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT050",
+        "INT139"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT050",
+        "INT140"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT051",
+        "INT055"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT051",
+        "INT129"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT051",
+        "INT132"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT051",
+        "INT139"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT052",
+        "INT119"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT052",
+        "INT137"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT053",
+        "INT130"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT054",
+        "INT136"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT055",
+        "INT128"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT055",
+        "INT132"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT057"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT059"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Boolean divisibility tests on integers share a generic function header, but parity uses n mod 2 while primality requires trial divisors and an n<2 rule. Different predicates (n=4 and n=3 distinguish expected outputs).",
+      "intents": [
+        "INT056",
+        "INT060"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false,
+      "variant_group_sha256": [
+        "a8726319a1a8a2d7dafaab058fcc20f4e0866a1c4ade50ab8cdd669849c7f886",
+        "30bcf250eb570ce5c7620791f77afb725a0df675139f567c2338db3ca396f7df"
+      ],
+      "variant_observation": "Across English and the nine Indic forms for each intent, both specify Python 3 return not print, retaining is_even(n) versus is_prime(n). Prime variants retain the below-2 rule. Tamil native/Romanized add explicit negative/zero/positive integer clarification; no same predicate observed."
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT125"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT131"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT056",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT058"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT060"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT061"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT062"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT063"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT064"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT142"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT143"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Reversing all characters is not cyclic list rotation by k. Both can use slicing; input type, order operation and empty/k constraints differ.",
+      "intents": [
+        "INT057",
+        "INT146"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT057",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT059"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT060"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT058",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT060"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT061"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT062"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT063"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT064"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT142"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT143"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT151"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT059",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT061"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT062"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT063"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT064"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT131"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT142"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT143"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT149"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT060",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Global character histogram versus sliding-window longest no-repeat substring. Both track occurrences, but different state and output.",
+      "intents": [
+        "INT061",
+        "INT065"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "fef07f320f571878aa169eb7a2c3814ed0d65dfb4e07481430add7c9d2c9901e",
+        "9096a28da7f220f589a881d3b0c09e2d33ece3689f43ad3603191e6482a7174c"
+      ],
+      "variant_observation": "All global-frequency forms ask for the count map. All longest-substring forms retain contiguous, no repeat, length, empty 0 and O(n) sliding window. They cannot use the same output."
+    },
+    {
+      "comparison_note": "All characters frequency map versus scalar count restricted to ASCII vowels ignoring case. Similar counting primitive, different output and character conditions.",
+      "intents": [
+        "INT061",
+        "INT141"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Global counts per distinct character versus ordered contiguous runs; the input abba produces global counts a:2,b:2 but runs a:1,b:2,a:1.",
+      "intents": [
+        "INT061",
+        "INT147"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "fef07f320f571878aa169eb7a2c3814ed0d65dfb4e07481430add7c9d2c9901e",
+        "9f41e34e4ea1e3f309892628f5c8e7afca8e5fdcba2e524ff1ac8553e3337a92"
+      ],
+      "variant_observation": "All global-frequency forms include spaces and case and request a dictionary. All run-length forms instead request consecutive groups in original order, tuple list, and [] for empty. Shared per-character patterns do not change the required output."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "The first reference builds the character-frequency dictionary that the second reference also builds before a second pass for the first count-one index. This is direct subroutine reuse, not a duplicate answer; report as algorithm-family dependence.",
+      "intents": [
+        "INT061",
+        "INT150"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "fef07f320f571878aa169eb7a2c3814ed0d65dfb4e07481430add7c9d2c9901e",
+        "25a1054869b54c728150fa819087e01f8de83fc8431465cc7b7ede7cac32e59a"
+      ],
+      "variant_observation": "All ten char_frequency variants ask for a dictionary of global counts, including spaces and case; all ten first_unique_index variants specify first count-one character, 0-based index or -1, spaces/case and O(n). Code reference is identical within each intent, not between intents."
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT061",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Stable deduplication of integer list removes all later occurrences; longest no-repeat substring must stay contiguous and returns length. Same uniqueness concept but no substitutable solution.",
+      "intents": [
+        "INT062",
+        "INT065"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Stable global integer deduplication versus encoding consecutive runs of characters with counts. Repeated elements separated by another run distinguish tasks.",
+      "intents": [
+        "INT062",
+        "INT147"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Order-preserving removal of repeat list entries versus first character with total count exactly one, index or -1. Both track seen/frequency data; output rule differs.",
+      "intents": [
+        "INT062",
+        "INT150"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT062",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT063",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT065"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Closed integer interval merging, including shared endpoints, versus positive overlap of half-open time intervals against P. Touching endpoints are intentionally treated differently; only B overlaps P.",
+      "intents": [
+        "INT064",
+        "INT118"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "419dc0ac8eba9a041ca6964d354488450bf880b8c8085bc06fc80c83acda91be",
+        "08640a3c2cd8d19fd46d0369d904d0358d289f7b48cdda00811dd33af53d297b"
+      ],
+      "variant_observation": "All ten merge_intervals forms distinguish shared endpoint from integer adjacency and return sorted lists; all ten meeting forms specify half-open intervals and positive duration, preserving the table and B-only answer. The endpoint treatment is not interchangeable."
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT141"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT064",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT128"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT142"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT143"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Longest distinct contiguous substring length via sliding window versus globally first frequency-one character index via counts. Both concern uniqueness but global/contiguous definitions differ.",
+      "intents": [
+        "INT065",
+        "INT150"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "9096a28da7f220f589a881d3b0c09e2d33ece3689f43ad3603191e6482a7174c",
+        "25a1054869b54c728150fa819087e01f8de83fc8431465cc7b7ede7cac32e59a"
+      ],
+      "variant_observation": "All longest-substring forms are contiguous optimization with empty 0; all first-unique forms specify global count-one, 0-based index or -1 and O(n). These conditions remain distinct."
+    },
+    {
+      "comparison_note": "Two linear-time contiguous optimization problems, but maximum length subject to no repeated characters is not maximum sum over nonempty signed-integer slices.",
+      "intents": [
+        "INT065",
+        "INT154"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT065",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT066",
+        "INT067"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT066",
+        "INT069"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT066",
+        "INT106"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT067",
+        "INT070"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT067",
+        "INT118"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT068",
+        "INT072"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT069",
+        "INT070"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT071",
+        "INT147"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT073",
+        "INT075"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT073",
+        "INT076"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT074",
+        "INT076"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT074",
+        "INT090"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT075",
+        "INT077"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT075",
+        "INT091"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT075",
+        "INT094"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT075",
+        "INT096"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "comparison_note": "Allocate two clubs at least 45 minutes with ten-minute changeover versus identify fixed half-open meeting overlap with appointment P. Related time scheduling but different task and answer.",
+      "intents": [
+        "INT076",
+        "INT118"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT076",
+        "INT131"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT077",
+        "INT102"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT078",
+        "INT083"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT078",
+        "INT088"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT079",
+        "INT082"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT079",
+        "INT083"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT080",
+        "INT084"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT080",
+        "INT147"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT082",
+        "INT083"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT082",
+        "INT088"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT091"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT092"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT094"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT096"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT097"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT098"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT090",
+        "INT100"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT093"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT095"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT097"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT099"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT091",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT092",
+        "INT093"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT092",
+        "INT095"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT092",
+        "INT097"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT092",
+        "INT099"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT092",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT094"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT096"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT097"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT098"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT100"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT105"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT093",
+        "INT112"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT095"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT097"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT099"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT110"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT111"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT094",
+        "INT124"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT095",
+        "INT096"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT095",
+        "INT097"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT095",
+        "INT098"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT095",
+        "INT100"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT096",
+        "INT097"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT096",
+        "INT099"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT096",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT097",
+        "INT098"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT097",
+        "INT099"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT097",
+        "INT100"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT097",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT098",
+        "INT099"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT098",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT099",
+        "INT100"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT100",
+        "INT101"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT101",
+        "INT112"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "comparison_note": "Leak alerts require manual confirmation; dry soil/yellow leaf observations rule out hypotheses without proving cause. Shared evidentiary theme; summarization versus explicit deduction.",
+      "intents": [
+        "INT101",
+        "INT120"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false
+    },
+    {
+      "intents": [
+        "INT102",
+        "INT104"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "comparison_note": "Parcel pickup before 5 pm at reception versus 6 pm bus-stop meeting/message if late; different actions, times, conditions and translation direction.",
+      "intents": [
+        "INT102",
+        "INT105"
+      ],
+      "relationship": "shared_topic_or_format",
+      "skill_family_risk": false,
+      "variant_group_sha256": [
+        "993f3c6f2fbfdff708bea6d53c595fec7bf189d8ff865f1fc445f26152178191",
+        "5b025d6e3d9001c046cd561863c2d3ecd477ff0fc9f25751017ad6c1589baef6"
+      ],
+      "variant_observation": "Each of the ten INT102 forms requests Hindi and retains the same English parcel payload and Hindi reference; INT105 requests Tamil and retains Hindi meeting payload/Tamil reference. No substitution of 5 pm parcel collection for 6 pm meeting observed."
+    },
+    {
+      "intents": [
+        "INT102",
+        "INT106"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT102",
+        "INT107"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT103",
+        "INT105"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT103",
+        "INT106"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT104",
+        "INT108"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT105",
+        "INT108"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT107",
+        "INT108"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT107",
+        "INT110"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT107",
+        "INT111"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT108",
+        "INT109"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT108",
+        "INT112"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT108",
+        "INT113"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT109",
+        "INT110"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT109",
+        "INT111"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT109",
+        "INT124"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT110",
+        "INT113"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT110",
+        "INT115"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT110",
+        "INT121"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT111",
+        "INT113"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT111",
+        "INT115"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT111",
+        "INT121"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT113",
+        "INT117"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT113",
+        "INT124"
+      ],
+      "relationship": "shared_topic_or_format"
+    },
+    {
+      "intents": [
+        "INT114",
+        "INT116"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT114",
+        "INT118"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT114",
+        "INT120"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT115",
+        "INT117"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT115",
+        "INT118"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "comparison_note": "Single container capacity and residual volume test versus station-wise supply allocation with two resources and minimums. Related feasibility, not the same assignment.",
+      "intents": [
+        "INT115",
+        "INT124"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT115",
+        "INT136"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT116",
+        "INT118"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT116",
+        "INT131"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT117",
+        "INT121"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT117",
+        "INT143"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT118",
+        "INT119"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT118",
+        "INT121"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT118",
+        "INT122"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT118",
+        "INT124"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT118",
+        "INT137"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "comparison_note": "Enumerate two-item feasibility under one weight cap and two capabilities versus three-station X/Y allocation respecting supply and minima. Different optimization/search constraints.",
+      "intents": [
+        "INT121",
+        "INT124"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT122",
+        "INT124"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT122",
+        "INT141"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT122",
+        "INT150"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "comparison_note": "Enumerate all weighted directed paths with four-minute transfer costs versus BFS minimum edge count on unweighted directed graph with unreachable handling. Both path search but different objective and graph data.",
+      "intents": [
+        "INT122",
+        "INT151"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "a174fbf337fa79b3dbf39544baf92f0441f315d779ac6f4c55b57cc327f39164",
+        "9b4a1c06541286b227ec725ca2af4b246b4c313c21eb4fa20ee8115632b95dc5"
+      ],
+      "variant_observation": "All route variants retain the directed edge table, 4 minute penalty only per intermediate stop and all four adjusted path totals, with S-A-T fastest. All shortest-distance variants request BFS on directed unweighted adjacency lists with minimum edge count, -1 if unreachable and 0 for equal endpoints. Different graph objectives."
+    },
+    {
+      "intents": [
+        "INT122",
+        "INT152"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT122",
+        "INT153"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT123",
+        "INT125"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "comparison_note": "Both reduce to LCM: counterexample uses lcm(8,12)=24 and must disprove divisibility by 48; bells use lcm(18,24)=72 minutes. Related solution primitive; task and constraints differ. Not evidence of unseen-LCM generalization.",
+      "intents": [
+        "INT125",
+        "INT131"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true,
+      "variant_group_sha256": [
+        "e01a610d2dd90aff6b216a518bbf5dc06765201cd457845c5fd4d59c6b985a99",
+        "ac0c2b5d8ad34efafc6730afad97401df880c78abc39a3a6bd1dca267cb1f948"
+      ],
+      "variant_observation": "All ten counterexample forms preserve 8,12,48 and smallest positive counterexample 24 with proof; all ten bell forms preserve periods 18 and 24 and answer 72. Both use LCM but are not identical mathematical questions."
+    },
+    {
+      "intents": [
+        "INT125",
+        "INT149"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT126",
+        "INT127"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT126",
+        "INT134"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT126",
+        "INT139"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT126",
+        "INT143"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT127",
+        "INT130"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT127",
+        "INT144"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT128",
+        "INT134"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT128",
+        "INT135"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT129",
+        "INT130"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT129",
+        "INT132"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "comparison_note": "LCM periodic bells versus Euclidean GCD of signed integers with gcd(0,0)=0. GCD can support LCM, but response/function specification differs.",
+      "intents": [
+        "INT131",
+        "INT149"
+      ],
+      "relationship": "shared_skill",
+      "skill_family_risk": true
+    },
+    {
+      "intents": [
+        "INT132",
+        "INT139"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT136",
+        "INT139"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT138",
+        "INT155"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT139",
+        "INT150"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT139",
+        "INT153"
+      ],
+      "relationship": "distinct_requirements"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT142"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT143"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT144"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT150"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT141",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT142",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT144"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT143",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT145"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT148"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT144",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT145",
+        "INT146"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT145",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT145",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT145",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT145",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT147"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT148"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT146",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT150"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT147",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT148",
+        "INT149"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT148",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT148",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT148",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT149",
+        "INT150"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT149",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT149",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT149",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT151"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT152"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT153"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT150",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT151",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT151",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT152",
+        "INT154"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT152",
+        "INT155"
+      ],
+      "relationship": "shared_skill"
+    },
+    {
+      "intents": [
+        "INT153",
+        "INT154"
+      ],
+      "relationship": "shared_task_template"
+    },
+    {
+      "intents": [
+        "INT153",
+        "INT155"
+      ],
+      "relationship": "shared_task_template"
+    }
+  ]
+}
