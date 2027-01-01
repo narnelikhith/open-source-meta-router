@@ -138,7 +138,7 @@ pending = not established. This is not an overall completion percentage.
 | Dataset review / 1,500-prompt full benchmark | In progress | V4 AI-assisted coverage 600/600, zero independent human coverage; full allocation and 90 new intent briefs prepared; 900 expansion prompts authored; 1,500 complete candidate rows; deterministic consolidation owner-confirmed; quality screening implemented; detailed review, correction adjudication and freeze pending |
 | DS06 review infrastructure | Verified (owner checkpoint) | 43 regression cases; 620 total passing at b49311c; V4 read-only manifest verification added |
 | DS07 judge and rubric | Candidate | Existing scorer; independent human score verification and calibration missing |
-| BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot; Gnani Evon connectivity owner-confirmed and adapter implemented, controlled adapter smoke pending; unknown prices and full roster/sweep needed |
+| BM01 model sweep / token analysis | Pilot verified documented; full pending | Four-model pilot; Gnani Evon live smoke verified (10/10 requests, one training chat intent); comparative quality, verified pricing and full roster/sweep needed |
 | ML01 rule-based routing | Existing preliminary | `src/router_proto.py`; no demonstrated full-scale gain |
 | ML01/ML02 held-out learned router | Offline prototype | TF-IDF/Ridge, cost/latency and quality-tolerance, script/fixed/oracle comparison, bootstrap; separately tested on simulated outcomes, not confirmed on user's GitHub or real logs |
 | ML03 budget-aware routing | Pending | Cloud quotas and matched budget experiments |
@@ -189,8 +189,14 @@ The owner confirmed direct Gnani Evon v3.5 API calls. A separate
 [Gnani adapter and bounded pilot](gnani_integration.md) add explicit
 authentication, reasoning configuration, token and latency logging,
 credit opt-in and request limits without changing the default roster.
-Actual pilot execution, pricing and comparative quality remain pending.
-This does not replace the corrected candidate semantic screening.
+The owner pushed the adapter at `8e25e93` after 924 passing Windows tests.
+The first live pilot completed ten of ten requests with zero failures,
+truncations or retries. All ten records and settings hashes were verified;
+1,934 reported tokens, mean latency 1,520.4 ms. See
+[Gnani pilot results](gnani_pilot_results.md) for detailed language/form
+observations and evidence. USD pricing, exact pilot credits, comparative
+quality and independent human verification remain pending. This one-intent
+smoke test does not replace the corrected candidate semantic screening.
 
 ## 4. Immediate next steps (PyCharm on Windows)
 
@@ -201,8 +207,10 @@ parent report/cache and reuses 1,730 exact encoder inputs, with ten text
 inputs requiring fresh inference. The real parent cache was checked in
 development; corrected model inference remains pending on the owner machine.
 
-1. Apply and test the version-specific embedding driver, then execute its
-   check and offline run against the original cache and environment.
+1. The owner applied the version-specific embedding driver, verified the
+   parent cache and passed 884 tests; its corrected offline inference is
+   still pending. Run `python -m src.audit_corrected_embeddings --run`
+   against the original cache and environment (no API expenditure).
 2. Review the resulting comparison, continue variant-level review of
    prioritized pairs, and resolve open linguistic and protocol limitations.
    Preserve the parent and all historical evidence.

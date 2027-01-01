@@ -94,6 +94,8 @@ the official endpoint and authentication, explicit reasoning settings,
 token accounting, timeout, HTTP errors, unknown costs, preflight guards,
 resume safety, failure stopping and unchanged historical setting hashes.
 The owner's earlier manual calls verify connectivity, not execution through
-this new adapter. The adapter's live smoke test remains pending. The
-corrected dataset semantic audit, leakage adjudication, scoring protocol
-and final model roster remain open.
+this new adapter. The subsequent owner-run live smoke test is documented
+in [Gnani pilot results](gnani_pilot_results.md): ten of ten requests
+succeeded, on one easy training chat intent. The corrected dataset
+semantic audit, leakage adjudication, scoring protocol and final model
+roster remain open.
